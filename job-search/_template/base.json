@@ -1,0 +1,126 @@
+{
+  "name": "Ben Santiago",
+  "headline": "Creative Lead · AI Creative Systems · B2B SaaS",
+  "contact": [
+    "Fort Worth, TX",
+    "ben@gen1creative.com",
+    "860-830-4013",
+    "gen1creative.com",
+    "linkedin.com/in/ben-santiago"
+  ],
+  "footer": "Ben Santiago · ben@gen1creative.com · gen1creative.com",
+  "summary": "I'm a creative lead who builds the systems behind the work. I run creative for two B2B SaaS brands across brand, social, email, print, events and web. Over the past year I rebuilt that work around AI production systems: a machine-readable design system, self-serve template builders, and generative AI content creation pipelines. Most core deliverables now take 80–95% less hands-on time, and colleagues produce on-brand emails, one-pagers and slides without routing them through me. I'm hands-on in design, photo and video, and I decide where AI helps and where craft and human review have to win.",
+  "impactNote": "(conservative estimates, refined over 6–9 months of iteration)",
+  "impact": [
+    { "big": "3×", "text": "the email output in ¼ of the time: from about 10 emails a month (~40 hrs) to 30 a month (~10 hrs)" },
+    { "big": "40+", "text": "one-pagers rebranded in one month, saving more than 30 hours on one-pagers alone" },
+    { "big": "50–70", "text": "social carousels in a ~20-minute session, where each used to take 45+ minutes" },
+    { "big": "Minutes", "text": "Slide decks go from ~1 day of design to minutes, with turnaround from days to the same session" }
+  ],
+  "impactBank": [
+    { "id": "email", "big": "3×", "text": "the email output in ¼ of the time: from about 10 emails a month (~40 hrs) to 30 a month (~10 hrs)" },
+    { "id": "onepagers", "big": "40+", "text": "one-pagers rebranded in one month, saving more than 30 hours on one-pagers alone" },
+    { "id": "carousels", "big": "50–70", "text": "social carousels in a ~20-minute session, where each used to take 45+ minutes" },
+    { "id": "decks", "big": "Minutes", "text": "Slide decks go from ~1 day of design to minutes, with turnaround from days to the same session" },
+    { "id": "adsets", "big": "85%+", "text": "less time per Record360 ad set: from ~2 days to 1–2 hours" },
+    { "id": "ic26", "big": "~80%", "text": "less time on IC26 conference data and badges: from several weeks to 1–2 days with a Salesforce MCP connection" },
+    { "id": "mascot", "big": "15 min", "text": "per mascot post with a consistent AI character system, down from 2–3 hours" },
+    { "id": "selfserve", "big": "95–100%", "text": "done on the first pass: what colleagues hand in from my self-serve templates" },
+    { "id": "leads", "big": "100+", "text": "legitimate B2B leads in 2023 after rebuilding lead generation on a minimal budget" },
+    { "id": "podcast", "big": "12", "text": "video podcast episodes created, shot, edited and produced in 6 months" }
+  ],
+  "experience": [
+    {
+      "title": "Creative Lead",
+      "org": "Point of Rental Software (Point of Rental and Record360)",
+      "dates": "Jun 2025 – Present",
+      "bullets": [
+        "Lead creative for two B2B SaaS brands through a full rebrand. The work spans social (6 platforms), email, print and digital ads, web, tradeshows and an international customer conference (IC26).",
+        "Built a machine-readable brand design system in Claude Design, version-controlled in GitHub. Slides, one-pagers, mockups and social graphics now start from the brand instead of a blank page.",
+        "Built an email production system (a Claude Project feeding ActiveCampaign) with tokenized HTML templates and a voice-and-messaging knowledge base. Copy has to be approved before any HTML is generated.",
+        "Made creative self-serve: template builders and a four-part training program let product and marketing colleagues produce near-final one-pagers and conference slides. Most come back 95–100% done on the first pass.",
+        "Built code-based tools where output has to be exact: an HTML brand-pattern generator, a branded QR code generator built with Claude Code, and spreadsheet-to-print CMYK business cards.",
+        "Created a consistent AI mascot character system in Magnific for Rental Intelligence Suite social, cutting each post from 2–3 hours to about 15 minutes.",
+        "Enforce AI guardrails: no invented statistics or quotes, and human review before anything is published."
+      ]
+    },
+    {
+      "title": "Marketing & Sales Operations Manager",
+      "org": "Apptricity (enterprise supply chain SaaS, Irving, TX)",
+      "dates": "Aug 2018 – Apr 2019 · May 2022 – May 2024",
+      "bullets": [
+        "Led a two-person creative and marketing team through a brand overhaul. We redesigned the commercial and government websites, the email program, the sales deck and the sales demo, and the trade show presence. That repositioned Apptricity as a trusted SaaS vendor for commercial and government buyers.",
+        "Created the visual mockups that guided the UI team's redesign of the core software, for six months until a dedicated designer was hired.",
+        "Rebuilt lead generation on a minimal budget. I took over Salesforce, HubSpot and ZoomInfo and added Software Advice and Quartz Network partnerships. That produced 100+ legitimate B2B leads in 2023, replacing lead reports full of spam and personal email addresses.",
+        "Built industry-specific HubSpot drip campaigns and automated workflows, then took on leading the sales team as well.",
+        "Launched the brand's video presence. I created, shot, edited and produced the Supply Change video podcast (12 episodes in 6 months) and recorded 12 live product webinars with the product manager."
+      ]
+    },
+    {
+      "title": "Graphic Designer",
+      "org": "Point of Rental Software",
+      "dates": "Jul 2019 – May 2022",
+      "bullets": [
+        "Global content creator for tradeshows, advertising and sales collateral. Planned design strategy with the marketing team in Asana."
+      ]
+    }
+  ],
+  "page1Jobs": 1,
+  "additional": [
+    { "title": "COO (1-year contract),", "org": "Torch Runner Books", "dates": "May 2024 – May 2025", "text": "Launched the imprint's website, newsletter and blog. A lead-magnet summit I ran (interviews, ads and funnel) doubled the email list." },
+    { "title": "Live Broadcast Coordinator,", "org": "The Creek Church", "dates": "Jan 2021 – May 2022", "text": "Built and trained a team of 12+ volunteer videographers, most with little or no prior experience." }
+  ],
+  "closingTitle": "The Team Effect",
+  "closing": "Colleagues build their own emails. The product team drafts one-pagers from my templates, and most come back 95–100% done. Conference presenters hand in essentially finished slides; I updated 30+ slides for colleagues in one day. My time has moved from producing everything to building systems and doing final review.",
+  "skills": [
+    { "label": "AI creative systems", "text": "Claude (Projects, Design, skills, MCP connectors), Magnific / Nano Banana, prompt and character libraries, HTML/CSS templates, GitHub" },
+    { "label": "Design and production", "text": "Adobe Illustrator, Photoshop, InDesign, Premiere Pro, Figma, Canva, photography, video production and editing, print" },
+    { "label": "Marketing ops", "text": "HubSpot, Salesforce, ActiveCampaign, ZoomInfo, WordPress / Elementor, Stripo, Asana" }
+  ],
+  "education": {
+    "degrees": ["M.A., Practical Theology", "B.A., Evangelism & Outreach"],
+    "school": "Oral Roberts University"
+  },
+  "toolRouting": {
+    "intro": "I choose the tool by the job, not by novelty.",
+    "items": [
+      { "tool": "Claude Design", "use": "slides, one-pagers, mockups" },
+      { "tool": "Canva", "use": "batched social with the brand kit" },
+      { "tool": "Magnific", "use": "photographic and character images" },
+      { "tool": "Custom pointillism generator", "use": "Brand patterns that must be exact every time" },
+      { "tool": "Claude Project → ActiveCampaign", "use": "email" },
+      { "tool": "Illustrator", "use": "print finishing" },
+      { "tool": "Salesforce MCP", "use": "data matching" }
+    ]
+  },
+  "includeSystemsPage": true,
+  "systemsPage": {
+    "title": "AI Creative Systems: Selected Work & Results",
+    "subtitle": "Ben Santiago · Creative Lead, Point of Rental Software",
+    "intro": "I build systems that turn brand rules and creative judgment into something people and tools can use directly. Here's what that has looked like over the past year.",
+    "systems": [
+      { "h": "Machine-readable brand design system", "p": "The full post-rebrand palette, type, wordmarks and visual language, encoded in Claude Design and version-controlled in GitHub." },
+      { "h": "Email production system", "p": "A Claude Project with tokenized, mobile-tested HTML templates for ActiveCampaign and a voice-and-messaging knowledge base. Copy is approved before HTML is generated, and colleagues now build emails themselves." },
+      { "h": "Self-serve templates and training", "p": "Slide and one-pager template builders plus a four-part training series. The rules: start from the system, describe the job not the layout, refine in passes." },
+      { "h": "Exact-output tools", "p": "A deterministic brand-pattern generator, a branded QR code generator built with Claude Code, and spreadsheet-to-print business cards. I use code, not AI guesses, wherever every output has to match." },
+      { "h": "Character system", "p": "A locked-style mascot file in Magnific that exports consistent poses in one pass, ready for layout." }
+    ],
+    "guardrails": [
+      "No invented statistics or customer quotes. Placeholders stay until real data is confirmed.",
+      "Approved copy is pasted in, never regenerated.",
+      "Sample data is never presented as a real result.",
+      "Everything gets a human review pass before it's published."
+    ],
+    "beforeNow": [
+      ["Slide decks", "~1 day of design, 2–3 day turnaround", "~4 min from outline", "90%+", "less time"],
+      ["One-pagers", "1–3 hrs each", "~10 min with review", "80%+", "less time"],
+      ["Marketing emails", "~½ day each; 10/month", "Minutes each; up to 30/month", "3×", "output, ~90% less time"],
+      ["Social carousels", "45+ min each", "50–70 in ~20 min", "95%+", "less time"],
+      ["Social posts", "~40 min each", "50–70 in ~40 min", "95%+", "less time"],
+      ["Record360 ad sets", "~2 days per set", "1–2 hrs", "85%+", "less time"],
+      ["Print ad resizing", "1–3 hrs", "~5 min (automated)", "90%+", "less time"],
+      ["Conference data and badges (IC26)", "Several weeks", "1–2 days (Salesforce MCP)", "~80%", "less time"]
+    ],
+    "working": "My goal is a creative systems practice where one source idea becomes about ten assets across email, social, video, and static, with approval in Slack and automatic posting once approved. To get there, I'm learning more about automation workflows, AI agents, and AI video."
+  }
+}

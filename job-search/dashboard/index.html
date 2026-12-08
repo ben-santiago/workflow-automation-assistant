@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Job Search Board</title>
+<meta name="claude:search" content="A job search board for tracking creative director applications. Shows a pipeline of roles by stage, follow-ups that are due, and a step-by-step checklist for each role that the viewer ticks off. Styled like a production call sheet in orange and warm gray.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: a working production board; calm, direct, built for a weekly routine.
+   IDEA: a creative studio's call sheet: each role is a job on the board with its run of steps.
+   PICTURE: the pipeline strip of stage columns with counts, then role cards with progress meters.
+   COLOUR and TYPE: Ben's resume system: orange #F7941D accent, warm gray #F4F2EE fields, ink; Poppins + Inter.
+   LAYOUT: headline finding band, pipeline strip, due-now list, role cards with expanding checklists, the loop at the foot. */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#141413);--soft:light-dark(#F4F2EE,#1f1e1c);--soft2:light-dark(#ebe8e2,#2a2926);--ink:light-dark(#1d1d1b,#f2f0ec);--body:light-dark(#3a3936,#cfccc6);--muted:light-dark(#6b6a67,#9a978f);--line:light-dark(#dcd8d0,#37352f);--or:#F7941D;--ordk:light-dark(#b8620a,#F7941D);--ok:light-dark(#2f7d4f,#6fcf97);--warn:light-dark(#b3261e,#ff8a80)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--body);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,.num,.stage b,.tag,button{font-family:Poppins,system-ui,sans-serif}
+.band{padding:clamp(24px,4vw,56px) max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+header.band{background:var(--soft);border-bottom:3px solid var(--or)}
+.kick{color:var(--ordk);font-weight:600;font-size:14px;margin:0 0 6px}
+h1{font-size:clamp(30px,4.6vw,48px);line-height:1.08;color:var(--ink);margin:0;text-wrap:balance;font-weight:600}
+.sub{margin:12px 0 0;max-width:62ch;color:var(--body)}
+.meta{margin-top:10px;font-size:13px;color:var(--muted)}
+.pipe{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));gap:6px;margin-top:28px}
+.stage{background:var(--bg);border-top:3px solid var(--line);padding:10px 10px 12px;cursor:pointer;border-left:0;border-right:0;border-bottom:0;text-align:left;color:inherit;font:inherit;min-height:44px}
+.stage.on{border-top-color:var(--or);background:var(--soft2)}
+.stage .num{display:block;font-size:clamp(24px,3vw,34px);font-weight:600;color:var(--ink);line-height:1.1}
+.stage .num.zero{color:var(--muted)}
+.stage b{display:block;font-size:13px;font-weight:600;color:var(--body)}
+.stage:focus-visible,button:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid var(--or);outline-offset:2px}
+h2{font-size:22px;color:var(--ink);margin:0 0 14px;font-weight:600}
+.due{display:grid;gap:8px}
+.dueRow{display:flex;gap:14px;align-items:baseline;padding:12px 14px;background:var(--soft);border-left:4px solid var(--or);flex-wrap:wrap}
+.dueRow.late{border-left-color:var(--warn)}
+.dueRow .when{font-family:Poppins;font-weight:600;white-space:nowrap;color:var(--ink);min-width:7.5em}
+.dueRow .late-t{color:var(--warn)}
+.dueRow .what{flex:1 1 280px}
+.empty{color:var(--muted);padding:12px 0}
+.toolbar{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-bottom:16px}
+.toolbar input{font:16px Inter;padding:10px 12px;border:1px solid var(--line);background:var(--bg);color:var(--ink);flex:1 1 220px;min-height:44px}
+.chip{font-size:14px;font-weight:500;padding:9px 14px;min-height:44px;border:1px solid var(--line);background:var(--bg);color:var(--body);cursor:pointer}
+.chip.on{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.cards{display:grid;align-items:start;grid-template-columns:repeat(auto-fill,minmax(min(100%,360px),1fr));gap:14px}
+.card{background:var(--soft);padding:16px 16px 6px;display:flex;flex-direction:column}
+.card.closed{opacity:.72}
+.top{display:flex;justify-content:space-between;gap:10px;align-items:flex-start}
+.card h3{margin:0;font-size:18px;line-height:1.25;color:var(--ink);font-weight:600}
+.card .role{margin:2px 0 0;font-size:15px}
+.tag{font-size:12px;font-weight:600;padding:3px 8px;white-space:nowrap;background:var(--bg);color:var(--ink);border:1px solid var(--line)}
+.tag.A{background:var(--or);color:#1d1d1b;border-color:var(--or)}
+.facts{display:flex;flex-wrap:wrap;gap:4px 14px;font-size:13px;color:var(--muted);margin:8px 0 0}
+.facts span{white-space:nowrap}
+.next{margin:10px 0 0;font-size:14px;color:var(--ink)}
+.next b{font-weight:600}
+.bar{height:8px;background:var(--soft2);margin:12px 0 4px;position:relative}
+.bar i{position:absolute;inset:0 auto 0 0;background:var(--or);transition:width .35s ease}
+.prog{font-size:12px;color:var(--muted)}
+details{margin-top:8px;border-top:1px solid var(--line)}
+summary{cursor:pointer;padding:10px 0;font-family:Poppins;font-weight:600;font-size:14px;color:var(--ink);min-height:44px;display:flex;align-items:center}
+ol.steps{list-style:none;margin:0 0 10px;padding:0}
+.step{display:grid;grid-template-columns:28px 1fr;gap:8px;padding:8px 0;border-bottom:1px solid var(--line)}
+.step:last-child{border-bottom:0}
+.step input{width:22px;height:22px;margin:2px 0 0;accent-color:var(--or);cursor:pointer}
+.step label{cursor:pointer;color:var(--ink);font-weight:500;font-size:15px}
+.step.done label{color:var(--muted);text-decoration:line-through}
+.step p{grid-column:2;margin:2px 0 0;font-size:13px;color:var(--muted)}
+.links{display:flex;gap:14px;flex-wrap:wrap;font-size:13px;padding:0 0 10px}
+.links a{color:var(--ordk);font-weight:500}
+.loop{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px;counter-reset:s}
+.loop div{border-top:3px solid var(--ink);padding-top:10px}
+.loop b{font-family:Poppins;font-weight:600;color:var(--ink);display:block}
+.loop p{margin:4px 0 0;font-size:14px}
+.loop .d{font-size:12px;color:var(--ordk);font-weight:600;font-family:Poppins}
+.status{font-size:13px;color:var(--muted);margin-top:8px}
+footer{font-size:13px;color:var(--muted)}
+@media(max-width:900px){.pipe{grid-template-columns:repeat(4,minmax(0,1fr))}.loop{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:520px){.pipe{grid-template-columns:repeat(2,minmax(0,1fr))}.loop{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){.bar i{transition:none}}
+</style></head><body>
+<header class="band"><div class="wrap">
+  <p class="kick">Creative Director / AI Creative Director search · $150K+ base</p>
+  <h1 id="headline">Loading your board…</h1>
+  <p class="sub" id="subline">Pipeline, follow-ups and a checklist for every role. Tick steps as you go; your ticks are saved.</p>
+  <div class="pipe" id="pipe" role="group" aria-label="Filter by stage"></div>
+  <p class="meta" id="meta"></p>
+</div></header>
+
+<section class="band"><div class="wrap">
+  <h2>Due now</h2>
+  <div class="due" id="due"><p class="empty">Nothing due.</p></div>
+</div></section>
+
+<section class="band" style="padding-top:0"><div class="wrap">
+  <h2>Roles</h2>
+  <div class="toolbar">
+    <input id="q" type="search" placeholder="Search company or role" aria-label="Search roles">
+    <button class="chip on" data-f="active">Active</button>
+    <button class="chip" data-f="all">All</button>
+    <button class="chip" data-f="closed">Closed</button>
+  </div>
+  <div class="cards" id="cards"></div>
+  <p class="status" id="status"></p>
+</div></section>
+
+<section class="band" style="background:var(--soft)"><div class="wrap">
+  <h2>The weekly loop</h2>
+  <div class="loop">
+    <div><span class="d">Monday</span><b>Find</b><p>Claude sweeps for new CD / AI CD roles with a $150K+ top of range, remote US or DFW, scores them and adds them to the Sheet.</p></div>
+    <div><span class="d">Monday</span><b>Pick 3</b><p>Choose the week's three strongest A roles. They move to "Building".</p></div>
+    <div><span class="d">Tue–Wed</span><b>Build</b><p>Tailored resume, ATS text, cover letter, and a spec piece for A roles. Gaps are flagged for you, never filled in.</p></div>
+    <div><span class="d">Thu</span><b>Apply</b><p>You submit. Claude never submits or sends anything for you.</p></div>
+    <div><span class="d">Day 7 / 14</span><b>Follow up</b><p>Day 7: short note to the contact. Day 14: send the spec piece. Then mark it cold.</p></div>
+  </div>
+</div></section>
+
+<footer class="band"><div class="wrap">Source of truth: the Job Search Tracker Google Sheet. Claude refreshes this board from it each time you run the workflow. Files for each role live in the repo under job-search/&lt;company&gt;/.</div></footer>
+
+<script>
+{
+const STAGES=[["found","Found"],["building","Building"],["ready","Ready to apply"],["applied","Applied"],["followup","Following up"],["interview","Interviewing"],["networking","Networking"],["closed","Closed"]];
+const ACTIVE=new Set(["found","building","ready","applied","followup","interview","networking"]);
+const DEFAULT_STEPS=[
+ ["verify","Confirm it's open and pays enough","Open the posting. Check it's still live and the top of the base range is $150K+ (or unposted). Note the official application link."],
+ ["resume","Tailored resume (designed PDF)","Claude builds it in job-search/<company>/. Check the headline, summary and the 4 sidebar stats read right for this role."],
+ ["ats","Plain-text ATS resume","Use it for application forms that parse text. Paste, don't upload, if the form offers both."],
+ ["letter","Cover letter","One page. Read it out loud once; change anything that doesn't sound like you."],
+ ["spec","Spec piece (A roles)","1–2 pages in their brand: how you'd build their creative system, a 90-day plan and before → now proof."],
+ ["contact","Find the hiring contact","Claude names the likely title. Confirm the person on LinkedIn and add their name to the Sheet."],
+ ["apply","Submit the application","You submit. Then set Date Applied in the Sheet; the day-7 follow-up date follows from it."],
+ ["d7","Day 7: short note","Send Claude's drafted note to the contact on LinkedIn or email."],
+ ["d14","Day 14: value follow-up","Send the spec piece with a one-line ask. No reply after this? Mark it cold."]
+];
+const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const safeUrl=u=>/^https:\/\//.test(String(u||""))?esc(u):"";
+const $=id=>document.getElementById(id);
+let roles=[],checks={},filter="active",stageF=null,q="",db=null,loaded=false;
+try{const s=JSON.parse(localStorage.getItem("jsb-checks")||"{}");if(s&&typeof s==="object")checks=s}catch(e){}
+
+const today=()=>{const d=new Date();d.setHours(0,0,0,0);return d};
+const parse=s=>{const m=/^(\d{4})-(\d{2})-(\d{2})$/.exec(s||"");return m?new Date(+m[1],+m[2]-1,+m[3]):null};
+const fmt=d=>d.toLocaleDateString("en-US",{month:"short",day:"numeric"});
+const stepsOf=r=>Array.isArray(r.steps)&&r.steps.length?r.steps.map(s=>[s.id,s.label,s.how||""]):DEFAULT_STEPS;
+const doneOf=r=>(checks[r.id]&&checks[r.id].done)||{};
+
+function render(){
+  const t=today();
+  const counts=Object.fromEntries(STAGES.map(([k])=>[k,0]));
+  roles.forEach(r=>{if(counts[r.stage]!=null)counts[r.stage]++});
+  $("pipe").innerHTML=STAGES.map(([k,l])=>`<button class="stage${stageF===k?" on":""}" data-s="${k}" aria-pressed="${stageF===k}"><span class="num${counts[k]?"":" zero"}">${counts[k]}</span><b>${l}</b></button>`).join("");
+
+  const due=[];
+  roles.filter(r=>ACTIVE.has(r.stage)&&r.dueDate).forEach(r=>{const d=parse(r.dueDate);if(d&&d-t<=3*864e5)due.push([d,r])});
+  due.sort((a,b)=>a[0]-b[0]);
+  $("due").innerHTML=due.length?due.map(([d,r])=>{const late=d<t,isToday=+d===+t;return `<div class="dueRow${late?" late":""}"><span class="when ${late?"late-t":""}">${late?"Overdue · "+fmt(d):isToday?"Today":fmt(d)}</span><span class="what"><b>${esc(r.company)}</b> · ${esc(r.nextStep||"Follow up")}</span></div>`}).join(""):`<p class="empty">Nothing due in the next 3 days.</p>`;
+
+  const building=counts.building+counts.ready, dueNow=due.filter(([d])=>d<=t).length;
+  $("headline").textContent=loaded?`${dueNow} ${dueNow===1?"thing":"things"} due today, ${counts.found} ${counts.found===1?"role":"roles"} to pick from, ${building} in progress`:"Loading your board…";
+  const upd=roles.map(r=>r.updated).filter(Boolean).sort().pop();
+  $("meta").textContent=loaded?`${roles.length} roles tracked${upd?" · last synced from the Sheet "+upd:""}`:"";
+
+  let list=roles.filter(r=>filter==="all"||(filter==="closed"?!ACTIVE.has(r.stage):ACTIVE.has(r.stage)));
+  if(stageF)list=list.filter(r=>r.stage===stageF);
+  if(q)list=list.filter(r=>(r.company+" "+r.role).toLowerCase().includes(q));
+  const order=Object.fromEntries(STAGES.map(([k],i)=>[k,i]));
+  list.sort((a,b)=>(order[a.stage]-order[b.stage])||((b.fit||0)-(a.fit||0)));
+  $("cards").innerHTML=list.length?list.map(card).join(""):`<p class="empty">${loaded?"No roles match.":"Loading…"}</p>`;
+}
+
+function card(r){
+  const st=stepsOf(r),dn=doneOf(r),n=st.filter(([id])=>dn[id]).length,pct=Math.round(n/st.length*100);
+  const stage=(STAGES.find(([k])=>k===r.stage)||[,r.stage])[1];
+  const links=[[r.link,"Posting"],[r.apply,"Apply"],[r.contactUrl,"Contact"]].filter(([u])=>safeUrl(u)).map(([u,l])=>`<a href="${safeUrl(u)}" target="_blank" rel="noopener">${l}</a>`).join("");
+  return `<article class="card${ACTIVE.has(r.stage)?"":" closed"}">
+  <div class="top"><div><h3>${esc(r.company)}</h3><p class="role">${esc(r.role)}</p></div><span class="tag ${r.priority==="A"?"A":""}">${esc(r.priority||"–")}${r.fit?" · "+esc(r.fit):""}</span></div>
+  <div class="facts"><span>${esc(stage)}</span>${r.salary?`<span>${esc(r.salary)}</span>`:""}${r.location?`<span>${esc(r.location)}</span>`:""}</div>
+  ${r.nextStep?`<p class="next"><b>Next:</b> ${esc(r.nextStep)}</p>`:""}
+  <div class="bar" aria-hidden="true"><i style="width:${pct}%"></i></div><span class="prog">${n} of ${st.length} steps done</span>
+  <details><summary>Checklist</summary><ol class="steps">${st.map(([id,label,how])=>`<li class="step${dn[id]?" done":""}"><input type="checkbox" id="c-${esc(r.id)}-${esc(id)}" data-r="${esc(r.id)}" data-k="${esc(id)}"${dn[id]?" checked":""}><label for="c-${esc(r.id)}-${esc(id)}">${esc(label)}</label>${how?`<p>${esc(how)}</p>`:""}</li>`).join("")}</ol>
+  ${r.folder?`<p class="prog" style="margin:0 0 6px">Files: ${esc(r.folder)}</p>`:""}${links?`<div class="links">${links}</div>`:""}</details>
+  </article>`;
+}
+
+const open=new Set();
+function keepOpen(){document.querySelectorAll("#cards details").forEach(d=>{const id=d.querySelector("input")?.dataset.r;if(id&&open.has(id))d.open=true})}
+function rerender(){render();keepOpen()}
+
+$("cards").addEventListener("toggle",e=>{const d=e.target;if(d.tagName!=="DETAILS")return;const id=d.querySelector("input")?.dataset.r;if(id){d.open?open.add(id):open.delete(id)}},true);
+$("cards").addEventListener("change",async e=>{
+  const i=e.target;if(!i.dataset||!i.dataset.r)return;
+  const id=i.dataset.r,k=i.dataset.k;
+  const cur={...((checks[id]&&checks[id].done)||{})};
+  if(i.checked)cur[k]=true;else delete cur[k];
+  checks[id]={done:cur};
+  try{localStorage.setItem("jsb-checks",JSON.stringify(checks))}catch(err){}
+  rerender();
+  if(db){try{await db.doc("checks/"+id).set({done:cur,at:new Date().toISOString()});$("status").textContent=""}catch(err){$("status").textContent="Couldn't save that tick to the board; it's kept in this browser for now."}}
+});
+$("pipe").addEventListener("click",e=>{const b=e.target.closest(".stage");if(!b)return;stageF=stageF===b.dataset.s?null:b.dataset.s;if(stageF){filter="all";document.querySelectorAll(".chip").forEach(c=>c.classList.toggle("on",c.dataset.f==="all"))}rerender()});
+document.querySelectorAll(".chip").forEach(c=>c.addEventListener("click",()=>{filter=c.dataset.f;stageF=null;document.querySelectorAll(".chip").forEach(x=>x.classList.toggle("on",x===c));rerender()}));
+$("q").addEventListener("input",e=>{q=e.target.value.trim().toLowerCase();rerender()});
+
+render();
+
+(async()=>{
+  const timer=setTimeout(()=>{if(!loaded){$("status").textContent="The board's data is taking a while to load. Ticks still save in this browser."}},10000);
+  try{db=await window.claude?.use("db")}catch(e){db=null}
+  if(!db){clearTimeout(timer);loaded=true;$("status").textContent="Saved data isn't available in this view, so roles can't load here. Open the board on claude.ai.";render();return}
+  db.collection("roles").onSnapshot(s=>{clearTimeout(timer);roles=s.docs.map(d=>({id:d.id,...d.data()}));loaded=true;rerender()},()=>{clearTimeout(timer);loaded=true;$("status").textContent="Couldn't load roles. Try reloading the page.";render()});
+  db.collection("checks").onSnapshot(s=>{s.docs.forEach(d=>{checks[d.id]={done:{...(d.data().done||{})}}});rerender()},()=>{});
+})();
+}
+</script>
+</body></html>

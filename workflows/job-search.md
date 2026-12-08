@@ -1,0 +1,70 @@
+# Workflow: Job search (Creative Director / AI Creative Director, $150K+)
+
+## 1. Trigger
+- **Weekly, Monday:** search for new roles and pick the week's 3.
+- **Any time:** "build the package for <company>", "draft the follow-up for <company>".
+- **Daily glance:** the [Job Search Board](https://claude.ai/artifact/BBZEyugRy1iERALVErxde3) shows what's due.
+
+## 2. Steps
+1. **Find (Claude).** Search for Creative Director, AI Creative Director, Head of Creative,
+   Director of Brand/Creative, and Principal roles. Keep a role if the top of its posted base
+   range is $150K+ (no posted salary = "unknown", kept). Remote US, or hybrid/on-site DFW.
+   Score fit 0-100 and give an A/B/C priority, same as earlier rows. Add rows to the Sheet's
+   Opportunities tab with "Date Found".
+   - Limits: LinkedIn and most company sites are blocked from this environment, so the search
+     runs through web search and job aggregators. Ben's LinkedIn alerts cover the gaps.
+2. **Pick 3 (Ben).** Choose the week's strongest A roles. Claude moves them to "building" on the board.
+3. **Build (Claude)**, in `job-search/<company-slug>/`:
+   - `content.json`: tailoring for this role (see rules below), plus the cover letter text
+     and a `gaps` list for Ben.
+   - `node job-search/build.js job-search/<slug>` writes the designed resume PDF, the
+     plain-text ATS resume and the cover letter PDF.
+   - A roles: `spec.html` → `node job-search/render.js job-search/<slug>/spec.html <out>.pdf`.
+     1-2 pages: how Ben would build their creative system, a 90-day plan, before → now proof.
+     Research the company's public brand first and say when colors aren't verified.
+   - Every render warns if content runs into the footer. Fix it before calling it done.
+4. **Contact (Claude names the title, Ben confirms the person on LinkedIn).**
+5. **Apply (Ben).** Ben submits and sets Date Applied in the Sheet.
+6. **Follow up.** Day 7: short note. Day 14: send the spec piece. Then mark it cold.
+   Claude drafts each message in `job-search/<slug>/`; Ben sends.
+7. **Sync.** After any change, Claude updates the Sheet first, then the board's `roles`
+   docs (db_write on the board artifact). Ben's ticks live in the board's `checks` docs;
+   Claude reads them (db_list) before syncing so the Sheet reflects them.
+
+### Tailoring rules (resume)
+- May change: headline (aimed at the target title), summary, bullet order and emphasis
+  (`jobBullets`), the 4 sidebar stats (`impactPick` from `impactBank` in base.json), the
+  Tool Routing box, and whether page 3 is included.
+- Page 3 ("AI Creative Systems: Selected Work & Results") only for AI-heavy roles.
+- Never changes: job titles, employers, dates, degrees.
+- **Never adds** a number, tool or result that isn't in `job-search/_template/base.json`.
+  If the role needs something Ben doesn't have, it goes in `gaps` for him to answer.
+- Cover letter: one page, simple, same header and type as the resume.
+
+## 3. Inputs
+- Master resume content: `job-search/_template/base.json` (from Ben's 2026 resume PDF + ATS text).
+- Design: Ben's resume system (Poppins + Inter, orange #F7941D, warm gray #F4F2EE sidebar),
+  fonts and headshot in `job-search/_template/assets/`.
+- Data: the **Job Search Tracker** Google Sheet (tabs: Applications, Opportunities,
+  Local DFW, Wildcards). The older "Job Search Master Tracker" was merged in on Dec 8, 2026
+  and is retired.
+
+## 4. Output and "done"
+Per role: resume PDF, ATS .txt, cover letter PDF, spec PDF (A roles), drafted follow-ups,
+a Sheet row and a board card. Done = Ben has read each piece and nothing overflows.
+PDFs live in the repo; Ben uploads them to Drive himself (large uploads through the Drive
+connector are slow and costly).
+
+## 5. Judgment calls (Ben)
+- Which 3 roles each week.
+- Whether any tailored claim is fair to defend in an interview.
+- Who the contact is, and the final wording of anything sent.
+
+## 6. Never do
+- Submit an application, send a message or email, or connect on LinkedIn for Ben.
+- Invent statistics, quotes, tools, titles or results.
+- Delete Sheet rows (mark Closed instead).
+
+## 7. Examples
+- `job-search/_template/Ben_Santiago_Resume_master.pdf` (the untailored master).
+- `job-search/engine/` (spec piece + networking plan for a closed role).

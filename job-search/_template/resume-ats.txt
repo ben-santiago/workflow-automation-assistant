@@ -1,0 +1,63 @@
+BEN SANTIAGO
+Creative Lead | AI Creative Systems | B2B SaaS
+Fort Worth, TX | ben@gen1creative.com | 860-830-4013 | gen1creative.com | linkedin.com/in/ben-santiago
+
+SUMMARY
+I'm a creative lead who builds the systems behind the work. I run creative for two B2B SaaS brands across brand, social, email, print, events and web. Over the past year I rebuilt that work around AI production systems: a machine-readable design system, self-serve template builders, and generative AI content creation pipelines. Most core deliverables now take 80–95% less hands-on time, and colleagues produce on-brand emails, one-pagers and slides without routing them through me. I'm hands-on in design, photo and video, and I decide where AI helps and where craft and human review have to win.
+
+SELECTED IMPACT (conservative estimates)
+- 3× the email output in ¼ of the time: from about 10 emails a month (~40 hrs) to 30 a month (~10 hrs)
+- 40+ one-pagers rebranded in one month, saving more than 30 hours on one-pagers alone
+- 50–70 social carousels in a ~20-minute session, where each used to take 45+ minutes
+- Minutes Slide decks go from ~1 day of design to minutes, with turnaround from days to the same session
+
+EXPERIENCE
+
+Creative Lead
+Point of Rental Software (Point of Rental and Record360) | Jun 2025 – Present
+- Lead creative for two B2B SaaS brands through a full rebrand. The work spans social (6 platforms), email, print and digital ads, web, tradeshows and an international customer conference (IC26).
+- Built a machine-readable brand design system in Claude Design, version-controlled in GitHub. Slides, one-pagers, mockups and social graphics now start from the brand instead of a blank page.
+- Built an email production system (a Claude Project feeding ActiveCampaign) with tokenized HTML templates and a voice-and-messaging knowledge base. Copy has to be approved before any HTML is generated.
+- Made creative self-serve: template builders and a four-part training program let product and marketing colleagues produce near-final one-pagers and conference slides. Most come back 95–100% done on the first pass.
+- Built code-based tools where output has to be exact: an HTML brand-pattern generator, a branded QR code generator built with Claude Code, and spreadsheet-to-print CMYK business cards.
+- Created a consistent AI mascot character system in Magnific for Rental Intelligence Suite social, cutting each post from 2–3 hours to about 15 minutes.
+- Enforce AI guardrails: no invented statistics or quotes, and human review before anything is published.
+
+Marketing & Sales Operations Manager
+Apptricity (enterprise supply chain SaaS, Irving, TX) | Aug 2018 – Apr 2019 · May 2022 – May 2024
+- Led a two-person creative and marketing team through a brand overhaul. We redesigned the commercial and government websites, the email program, the sales deck and the sales demo, and the trade show presence. That repositioned Apptricity as a trusted SaaS vendor for commercial and government buyers.
+- Created the visual mockups that guided the UI team's redesign of the core software, for six months until a dedicated designer was hired.
+- Rebuilt lead generation on a minimal budget. I took over Salesforce, HubSpot and ZoomInfo and added Software Advice and Quartz Network partnerships. That produced 100+ legitimate B2B leads in 2023, replacing lead reports full of spam and personal email addresses.
+- Built industry-specific HubSpot drip campaigns and automated workflows, then took on leading the sales team as well.
+- Launched the brand's video presence. I created, shot, edited and produced the Supply Change video podcast (12 episodes in 6 months) and recorded 12 live product webinars with the product manager.
+
+Graphic Designer
+Point of Rental Software | Jul 2019 – May 2022
+- Global content creator for tradeshows, advertising and sales collateral. Planned design strategy with the marketing team in Asana.
+
+COO (1-year contract)
+Torch Runner Books | May 2024 – May 2025
+- Launched the imprint's website, newsletter and blog. A lead-magnet summit I ran (interviews, ads and funnel) doubled the email list.
+
+Live Broadcast Coordinator
+The Creek Church | Jan 2021 – May 2022
+- Built and trained a team of 12+ volunteer videographers, most with little or no prior experience.
+
+SKILLS & TOOLS
+AI creative systems: Claude (Projects, Design, skills, MCP connectors), Magnific / Nano Banana, prompt and character libraries, HTML/CSS templates, GitHub
+Design and production: Adobe Illustrator, Photoshop, InDesign, Premiere Pro, Figma, Canva, photography, video production and editing, print
+Marketing ops: HubSpot, Salesforce, ActiveCampaign, ZoomInfo, WordPress / Elementor, Stripo, Asana
+
+EDUCATION
+M.A., Practical Theology | Oral Roberts University
+B.A., Evangelism & Outreach | Oral Roberts University
+
+AI CREATIVE SYSTEMS: SELECTED RESULTS (conservative estimates)
+- Slide decks: ~1 day of design, 2–3 day turnaround to ~4 min from outline (90%+ less time)
+- One-pagers: 1–3 hrs each to ~10 min with review (80%+ less time)
+- Marketing emails: ~½ day each; 10/month to Minutes each; up to 30/month (3× output, ~90% less time)
+- Social carousels: 45+ min each to 50–70 in ~20 min (95%+ less time)
+- Social posts: ~40 min each to 50–70 in ~40 min (95%+ less time)
+- Record360 ad sets: ~2 days per set to 1–2 hrs (85%+ less time)
+- Print ad resizing: 1–3 hrs to ~5 min (automated) (90%+ less time)
+- Conference data and badges (IC26): Several weeks to 1–2 days (Salesforce MCP) (~80% less time)

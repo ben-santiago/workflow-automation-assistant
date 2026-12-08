@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Beautiful on a Budget Launch</title>
+<meta name="claude:search" content="A shared launch checklist for an online home-decor course. People tick off steps grouped into phases, see a timeline of every phase from planning to launch week, filter by who owns each step, and add or edit steps with notes. It looks like a renovation punch list pinned beside a gantt chart.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Work+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE work: a punch list two people and Claude tick through together
+   IDEA a renovation punch list pinned to a beadboard wall
+   PICTURE true-scale timeline of the eight phases, each bar filling as its steps are done, a line for today
+   COLOUR white ground, dusty cottage blue field, butter yellow for today and progress, charcoal ink
+   TYPE DM Serif Display + Work Sans
+   LAYOUT blue band: title + progress figures, timeline full width beneath; then filter row and phase lists in one column */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#14181d);--ink:light-dark(#22262b,#eceef0);--mut:light-dark(#5d656e,#a3abb4);--blue:light-dark(#4f6f8f,#2c4156);--blue2:light-dark(#dfe7ef,#223142);--line:light-dark(#e3e6ea,#2a3038);--sun:#f2c94c;--ok:light-dark(#3f7a5a,#7cc49c);--card:light-dark(#fafbfc,#1a1f25)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.55 "Work Sans",system-ui,sans-serif;overflow-x:clip}
+.band{padding:clamp(24px,4vw,56px) max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+header.band{background:var(--blue);color:#fff;background-image:repeating-linear-gradient(90deg,transparent 0 46px,rgba(255,255,255,.07) 46px 48px)}
+h1{font:400 clamp(32px,5vw,50px)/1.05 "DM Serif Display",Georgia,serif;letter-spacing:-.02em;margin:0 0 6px;text-wrap:balance}
+.sub{margin:0;opacity:.9;max-width:60ch}
+.top{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:24px;align-items:end}
+.figs{display:flex;gap:28px;flex-wrap:wrap}
+.fig1 b{display:block;font:400 clamp(34px,5vw,48px)/1 "DM Serif Display",Georgia,serif;white-space:nowrap}
+.fig1 span{font-size:14px;opacity:.9}
+.tl{margin-top:28px;background:var(--bg);color:var(--ink);border-radius:10px;padding:18px 18px 12px;position:relative}
+.tl-in{position:relative}
+.row{display:grid;grid-template-columns:150px minmax(0,1fr);gap:12px;align-items:center;height:30px}
+.row .lab{font-size:14px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.track{position:relative;height:16px}
+.bar{position:absolute;top:0;height:16px;border-radius:4px;background:var(--blue2);overflow:hidden;cursor:pointer;border:0;padding:0}
+.bar i{position:absolute;inset:0 auto 0 0;background:var(--blue)}
+.months{display:grid;grid-template-columns:150px minmax(0,1fr);gap:12px;font-size:13px;color:var(--mut)}
+.mk{position:relative;height:20px}.mk span{position:absolute;white-space:nowrap}
+.today{position:absolute;top:-6px;bottom:0;width:2px;background:var(--sun);pointer-events:none}
+.today b{position:absolute;top:-16px;left:4px;font-size:12px;white-space:nowrap;color:var(--ink);font-weight:600}
+.bar-tracks{position:relative}
+.tools{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:20px}
+.chip{font:500 15px "Work Sans",sans-serif;min-height:44px;padding:0 16px;border-radius:22px;border:1px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer}
+.chip[aria-pressed=true]{background:var(--blue);border-color:var(--blue);color:#fff}
+.chip:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid var(--sun);outline-offset:2px}
+.status{margin-left:auto;font-size:14px;color:var(--mut)}
+section.ph{margin-bottom:36px;scroll-margin-top:16px}
+.ph h2{font:400 28px/1.1 "DM Serif Display",Georgia,serif;margin:0;display:flex;gap:12px;align-items:baseline;flex-wrap:wrap}
+.ph h2 small{font:500 14px "Work Sans",sans-serif;color:var(--mut);white-space:nowrap}
+.ph .meter{height:6px;background:var(--blue2);border-radius:3px;margin:10px 0 8px;overflow:hidden}.ph .meter i{display:block;height:100%;background:var(--ok)}
+ul.tasks{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
+li.t{border-bottom:1px solid var(--line)}
+.tr{display:grid;grid-template-columns:44px minmax(0,1fr) auto auto;gap:10px;align-items:center;padding:6px 0}
+.ck{width:44px;height:44px;display:grid;place-items:center;cursor:pointer}
+.ck input{width:22px;height:22px;accent-color:var(--ok);cursor:pointer}
+.tt{background:none;border:0;color:inherit;font:inherit;text-align:left;padding:8px 0;cursor:pointer}
+li.done .tt{text-decoration:line-through;color:var(--mut)}
+.own{font-size:13px;padding:3px 10px;border-radius:12px;background:var(--blue2);white-space:nowrap}
+.due{font-size:14px;color:var(--mut);white-space:nowrap;font-variant-numeric:tabular-nums}
+.due.late{color:#c0392b;font-weight:600}
+.doing{display:inline-block;font-size:12px;font-weight:600;background:var(--sun);color:#22262b;padding:1px 8px;border-radius:10px;margin-left:8px;vertical-align:2px}
+.note{font-size:14px;color:var(--mut);margin:-4px 0 8px 54px;white-space:pre-wrap}
+form.ed{display:grid;grid-template-columns:repeat(auto-fit,minmax(11em,1fr));gap:10px;padding:12px;margin:0 0 12px 54px;background:var(--card);border:1px solid var(--line);border-radius:8px}
+form.ed label{display:grid;gap:4px;font-size:13px;color:var(--mut)}
+form.ed .wide{grid-column:1/-1}
+input[type=text],input[type=date],select,textarea{font:16px "Work Sans",sans-serif;padding:10px;border:1px solid var(--line);border-radius:6px;background:var(--bg);color:var(--ink);width:100%}
+textarea{min-height:70px;resize:vertical}
+.acts{grid-column:1/-1;display:flex;gap:8px;flex-wrap:wrap}
+.btn{font:600 15px "Work Sans",sans-serif;min-height:44px;padding:0 18px;border-radius:6px;border:1px solid var(--blue);background:var(--blue);color:#fff;cursor:pointer}
+.btn.ghost{background:transparent;color:var(--ink);border-color:var(--line)}
+.btn.del{background:transparent;color:#c0392b;border-color:transparent;margin-left:auto}
+.add{margin-top:8px}
+.empty{padding:16px 0;color:var(--mut)}
+details.dec{border-top:1px solid var(--line);padding-top:16px}
+details.dec summary{font:400 24px "DM Serif Display",Georgia,serif;cursor:pointer;min-height:44px}
+.decs{display:grid;grid-template-columns:repeat(auto-fit,minmax(16em,1fr));gap:4px 32px;margin:12px 0 0;padding:0;list-style:none}
+.decs li{padding:8px 0;border-bottom:1px solid var(--line);font-size:15px}.decs b{font-weight:600}
+@media(max-width:600px){.top{grid-template-columns:1fr}.row,.months{grid-template-columns:96px minmax(0,1fr)}.row .lab{font-size:13px}.tr{grid-template-columns:44px minmax(0,1fr) auto}.tr .own{display:none}.note,form.ed{margin-left:0}.status{margin-left:0;width:100%}}
+@media(prefers-reduced-motion:no-preference){.bar i,.ph .meter i{transition:width .5s ease}}
+</style>
+</head>
+<body>
+<header class="band"><div class="wrap">
+  <div class="top">
+    <div>
+      <h1>Beautiful on a Budget launch</h1>
+      <p class="sub">Shannon Santiago Home's first course. Launch week Feb 22, 2027, then 30 days to see if it sells.</p>
+    </div>
+    <div class="figs">
+      <div class="fig1"><b id="fDone">–</b><span>steps done</span></div>
+      <div class="fig1"><b id="fDays">–</b><span>days to launch</span></div>
+    </div>
+  </div>
+  <div class="tl" aria-label="Timeline of phases">
+    <div class="months"><span></span><div class="mk" id="mk"></div></div>
+    <div class="tl-in" id="tl"></div>
+  </div>
+</div></header>
+
+<main class="band"><div class="wrap">
+  <div class="tools" role="toolbar" aria-label="Filter steps">
+    <button class="chip" data-f="all" aria-pressed="true">Everyone</button>
+    <button class="chip" data-f="Ben" aria-pressed="false">Ben</button>
+    <button class="chip" data-f="Shannon" aria-pressed="false">Shannon</button>
+    <button class="chip" data-f="Claude" aria-pressed="false">Claude</button>
+    <button class="chip" id="hideDone" aria-pressed="false">Hide done</button>
+    <span class="status" id="status" role="status">Loading steps…</span>
+  </div>
+  <div id="phases"></div>
+
+  <details class="dec">
+    <summary>What we decided</summary>
+    <ul class="decs">
+      <li><b>Goal:</b> cheap 30-day test, about $500–$1,000 in ads, aim for 15+ sales</li>
+      <li><b>Product:</b> mini-course, 5–7 modules, 60–90 minutes of video</li>
+      <li><b>Name:</b> Beautiful on a Budget: Make Your Builder-Grade Home Feel Custom</li>
+      <li><b>Price:</b> $67, or $47 founding price during launch week</li>
+      <li><b>Guarantee:</b> 14-day money-back</li>
+      <li><b>Structure:</b> Shannon's budget method, then real rooms: living room, kitchen, beadboard lesson, small spaces</li>
+      <li><b>Filming:</b> before-and-afters with voiceover, a small beadboard demo, one new project filmed start to finish</li>
+      <li><b>Shannon's time:</b> 4 half-day shoots plus review</li>
+      <li><b>Bonuses:</b> Cozy Cottage Blueprint, budget sourcing guide with LTK links, room-planning worksheet</li>
+      <li><b>Brands:</b> LTK links on one resources page; Artza as a course-only discount code</li>
+      <li><b>Platform:</b> Stan Creator Pro for the course, checkout, free guide, emails and Meta Pixel</li>
+      <li><b>Sales page:</b> Stan's own page, made custom with designed graphics</li>
+      <li><b>Funnel:</b> followers get the course link; ads offer the free budget guide, then 5 welcome emails</li>
+      <li><b>Free guide:</b> 10 Under-$50 Fixes That Make a Room Look Expensive (plant guide stays up too)</li>
+      <li><b>Warm-up:</b> 3 budget and small-space reels a week, cut from course shoots</li>
+      <li><b>Ads:</b> about 70% free guide to new people, 30% course to warm audiences</li>
+      <li><b>Format tests:</b> talking to camera, before-and-after, "under $X" lists; a Stan link for each</li>
+      <li><b>Early group:</b> 15–20 followers (public reviews) plus 5–8 friends and family (private feedback)</li>
+      <li><b>Not now:</b> marketplaces like Etsy, virtual design upsell, custom sales page on the website</li>
+    </ul>
+  </details>
+</div></main>
+
+<script>
+{
+const PH=[
+ {id:1,name:"Plan & write",s:"2026-12-08",e:"2026-12-19"},
+ {id:2,name:"Shoot",s:"2026-12-14",e:"2027-01-23"},
+ {id:3,name:"Free guide funnel",s:"2026-12-15",e:"2027-01-05"},
+ {id:4,name:"Warm-up & ads",s:"2027-01-05",e:"2027-02-21"},
+ {id:5,name:"Build course",s:"2027-01-12",e:"2027-01-31"},
+ {id:6,name:"Early group",s:"2027-01-19",e:"2027-02-20"},
+ {id:7,name:"Launch week",s:"2027-02-22",e:"2027-02-28"},
+ {id:8,name:"30-day results",s:"2027-03-01",e:"2027-03-22"}
+];
+const OWN=["Ben","Shannon","Claude","Ben + Shannon","Ben + Claude","Everyone"];
+const T0=pd("2026-12-08"),T1=pd("2027-03-22"),LAUNCH=pd("2027-02-22");
+const MON=["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"];
+let tasks=[],filter="all",hide=false,open=null,adding=null,db=null;
+const $=id=>document.getElementById(id);
+function pd(s){const [y,m,d]=String(s).split("-").map(Number);return new Date(y,(m||1)-1,d||1)}
+function today(){const n=new Date();return new Date(n.getFullYear(),n.getMonth(),n.getDate())}
+function iso(d){return d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0")}
+function esc(v){return String(v??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]))}
+function fmt(s){if(!s)return"";const d=pd(s);return MON[d.getMonth()]+" "+d.getDate()}
+function pct(d){return Math.max(0,Math.min(100,(d-T0)/(T1-T0)*100))}
+function vis(t){return(filter==="all"||String(t.owner||"").includes(filter))&&!(hide&&t.status==="done")}
+
+function drawTL(){
+  let mk="";for(let d=new Date(T0.getFullYear(),T0.getMonth()+1,1);d<=T1;d=new Date(d.getFullYear(),d.getMonth()+1,1))mk+=`<span style="left:${pct(d)}%">${MON[d.getMonth()]} 1</span>`;
+  $("mk").innerHTML=mk;
+  const td=today(),tp=pct(td),show=td>=T0&&td<=T1;
+  $("tl").innerHTML=PH.map(p=>{const ts=tasks.filter(t=>t.phase===p.id),dn=ts.filter(t=>t.status==="done").length,f=ts.length?dn/ts.length*100:0,l=pct(pd(p.s)),w=Math.max(1.5,pct(pd(p.e))-l);
+    return`<div class="row"><span class="lab">${esc(p.name)}</span><div class="track"><button class="bar" data-go="${p.id}" style="left:${l}%;width:${w}%" aria-label="${esc(p.name)}: ${dn} of ${ts.length} done, ${fmt(p.s)} to ${fmt(p.e)}"><i style="width:${f}%"></i></button>${show?`<span class="today" style="left:${tp}%"></span>`:""}</div></div>`}).join("")
+   +(show?`<div class="row" style="height:22px"><span></span><div class="track"><span class="today" style="left:${tp}%;top:0;height:0"><b>Today</b></span></div></div>`:"");
+  const done=tasks.filter(t=>t.status==="done").length;
+  $("fDone").textContent=tasks.length?done+" / "+tasks.length:"0";
+  const dl=Math.round((LAUNCH-td)/864e5);$("fDays").textContent=dl>0?dl:"Live";
+}
+
+function taskRow(t){
+  const late=t.status!=="done"&&t.due&&pd(t.due)<today();
+  let h=`<li class="t ${t.status==="done"?"done":""}"><div class="tr">
+   <label class="ck"><input type="checkbox" data-ck="${esc(t.id)}" ${t.status==="done"?"checked":""} aria-label="Done: ${esc(t.title)}"></label>
+   <button class="tt" data-op="${esc(t.id)}" aria-expanded="${open===t.id}">${esc(t.title)}${t.status==="doing"?'<span class="doing">In progress</span>':""}</button>
+   <span class="own">${esc(t.owner)}</span><span class="due ${late?"late":""}">${esc(fmt(t.due))}</span></div>`;
+  if(t.notes&&open!==t.id)h+=`<div class="note">${esc(t.notes)}</div>`;
+  if(open===t.id)h+=form(t);
+  return h+"</li>";
+}
+function form(t,ph){
+  const n=!t,v=t||{title:"",owner:"Ben",due:"",notes:"",status:"todo"};
+  return`<form class="ed" data-id="${n?"":esc(v.id)}" data-ph="${ph||v.phase}">
+   <label class="wide">Step<input type="text" name="title" id="f-title-${n?"new"+ph:esc(v.id)}" value="${esc(v.title)}" required></label>
+   <label>Who<select name="owner" id="f-own-${n?"new"+ph:esc(v.id)}">${OWN.map(o=>`<option ${o===v.owner?"selected":""}>${o}</option>`).join("")}</select></label>
+   <label>Due<input type="date" name="due" id="f-due-${n?"new"+ph:esc(v.id)}" value="${esc(v.due)}"></label>
+   <label>Status<select name="status" id="f-st-${n?"new"+ph:esc(v.id)}">${[["todo","To do"],["doing","In progress"],["done","Done"]].map(([k,l])=>`<option value="${k}" ${k===v.status?"selected":""}>${l}</option>`).join("")}</select></label>
+   <label>Phase<select name="phase" id="f-ph-${n?"new"+ph:esc(v.id)}">${PH.map(p=>`<option value="${p.id}" ${p.id===(ph||v.phase)?"selected":""}>${esc(p.name)}</option>`).join("")}</select></label>
+   <label class="wide">Notes<textarea name="notes" id="f-nt-${n?"new"+ph:esc(v.id)}">${esc(v.notes)}</textarea></label>
+   <div class="acts"><button class="btn" type="submit">${n?"Add step":"Save"}</button><button class="btn ghost" type="button" data-cancel>Cancel</button>${n?"":`<button class="btn del" type="button" data-del="${esc(v.id)}">Delete</button>`}</div></form>`;
+}
+function render(){
+  drawTL();
+  $("phases").innerHTML=PH.map(p=>{const all=tasks.filter(t=>t.phase===p.id).sort((a,b)=>(a.due||"9").localeCompare(b.due||"9")||(a.order||0)-(b.order||0)),ts=all.filter(vis),dn=all.filter(t=>t.status==="done").length;
+   return`<section class="ph" id="ph${p.id}"><h2>${esc(p.name)} <small>${fmt(p.s)} – ${fmt(p.e)} · ${dn} of ${all.length} done</small></h2>
+   <div class="meter"><i style="width:${all.length?dn/all.length*100:0}%"></i></div>
+   <ul class="tasks">${ts.map(taskRow).join("")||`<li class="empty">${all.length?"Nothing here for this filter.":"No steps yet."}</li>`}</ul>
+   ${adding===p.id?form(null,p.id):`<button class="chip add" data-add="${p.id}">+ Add a step</button>`}</section>`}).join("");
+}
+function say(m){$("status").textContent=m}
+async function save(id,data){if(!db){say("Can't save: not connected");return}
+  try{say("Saving…");if(id)await db.collection("tasks").doc(id).update(data);else await db.collection("tasks").doc("t"+Date.now().toString(36)).set(data);say("Saved")}catch(e){say("Couldn't save. Try again.")}}
+
+document.addEventListener("click",async e=>{
+  const c=e.target.closest("[data-f]");if(c){filter=c.dataset.f;document.querySelectorAll("[data-f]").forEach(b=>b.setAttribute("aria-pressed",b===c));render();return}
+  if(e.target.closest("#hideDone")){hide=!hide;$("hideDone").setAttribute("aria-pressed",hide);render();return}
+  const g=e.target.closest("[data-go]");if(g){$("ph"+g.dataset.go).scrollIntoView({behavior:"smooth"});return}
+  const o=e.target.closest("[data-op]");if(o){open=open===o.dataset.op?null:o.dataset.op;adding=null;render();return}
+  const a=e.target.closest("[data-add]");if(a){adding=+a.dataset.add;open=null;render();return}
+  if(e.target.closest("[data-cancel]")){open=null;adding=null;render();return}
+  const d=e.target.closest("[data-del]");if(d){if(d.dataset.sure){const id=d.dataset.del;open=null;tasks=tasks.filter(t=>t.id!==id);render();try{await db.collection("tasks").doc(id).delete();say("Deleted")}catch(_){say("Couldn't delete")}}else{d.dataset.sure="1";d.textContent="Tap again to delete"}}
+});
+document.addEventListener("change",e=>{const k=e.target.closest("[data-ck]");if(!k)return;const t=tasks.find(x=>x.id===k.dataset.ck);if(!t)return;
+  t.status=k.checked?"done":"todo";render();save(t.id,{status:t.status,doneAt:k.checked?iso(today()):""})});
+document.addEventListener("submit",e=>{e.preventDefault();const f=e.target,fd=new FormData(f),id=f.dataset.id;
+  const data={title:String(fd.get("title")).trim(),owner:fd.get("owner"),due:fd.get("due")||"",status:fd.get("status"),phase:+fd.get("phase"),notes:String(fd.get("notes")||"").trim()};
+  if(!data.title)return;if(!id)data.order=Date.now();
+  open=null;adding=null;if(id){Object.assign(tasks.find(t=>t.id===id)||{},data)}render();save(id,data)});
+
+render();
+(async()=>{const timer=setTimeout(()=>say("Still connecting… the checklist needs you signed in to claude.ai"),10000);
+  try{db=await window.claude?.use?.("db")}catch(_){db=null}
+  if(!db){clearTimeout(timer);say("Not connected: open this page on claude.ai to see and save steps");return}
+  db.collection("tasks").onSnapshot(s=>{clearTimeout(timer);tasks=s.docs.map(d=>({id:d.id,...d.data()}));if(open||adding)drawTL();else render();say(tasks.length?"Up to date":"No steps yet")},
+   ()=>{clearTimeout(timer);say("Couldn't load steps. Reload the page.")});
+})();
+}
+</script>
+</body>
+</html>

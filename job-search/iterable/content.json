@@ -1,0 +1,25 @@
+{
+  "role": "Lead Brand Designer",
+  "company": "Iterable",
+  "source": "Board notes only; posting text not yet pasted (Greenhouse blocked from this session)",
+  "headline": "Brand Design Lead · AI Creative Systems · B2B SaaS",
+  "summary": "I'm a brand designer who builds the systems behind the work. I lead creative for two B2B SaaS brands through a full rebrand, across brand, social, email, print, events and web. Over the past year I turned that brand into a machine-readable design system and AI production pipelines, including an email system with tokenized HTML templates. Most core deliverables now take 80–95% less hands-on time, and colleagues produce on-brand emails, one-pagers and slides without routing them through me. I'm hands-on in design, photo and video, and I decide where AI helps and where craft and human review have to win.",
+  "impactPick": ["email", "selfserve", "decks", "carousels"],
+  "includeSystemsPage": true,
+  "coverLetter": {
+    "re": "Re: Lead Brand Designer, Iterable",
+    "greeting": "Dear Iterable Hiring Team,",
+    "paragraphs": [
+      "Iterable helps brands send the right message at the right moment, at scale. I've spent the past year doing a version of that for my own brand: building a design system and AI production pipelines so the brand holds up no matter who is making the asset or how many get made.",
+      "I lead creative for two B2B SaaS brands through a full rebrand. I encoded the brand in a machine-readable design system, version-controlled in GitHub, and built an email production system with tokenized HTML templates and a voice-and-messaging knowledge base. Email output tripled in a quarter of the time, and colleagues now build emails, one-pagers and slides that come back 95–100% done.",
+      "I'm still hands-on in the craft, and I'm strict about guardrails: no invented stats or quotes, approved copy stays approved, and everything gets a human review. I'd bring that mix of brand care and systems thinking to Iterable's brand.",
+      "I'd love to talk about where Iterable's brand system is today and where you want it to go."
+    ],
+    "signoff": "Thank you,"
+  },
+  "gaps": [
+    "DRAFT: built without the posting text. Paste the Iterable job description and I'll re-tailor bullets and keywords.",
+    "Pay listed on the board as about $140K–$200K: confirm the top is at least $150K (it is, per board).",
+    "Title is senior IC (Lead Brand Designer), not director. Fine for the pay, but note it's a step sideways in title."
+  ]
+}

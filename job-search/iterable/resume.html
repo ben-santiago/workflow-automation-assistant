@@ -1,0 +1,123 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><style>
+@font-face{font-family:'Poppins';font-weight:400;src:url('file:///home/user/workflow-automation-assistant/job-search/_template/assets/fonts/poppins-latin-400-normal.woff2') format('woff2')}
+@font-face{font-family:'Poppins';font-weight:500;src:url('file:///home/user/workflow-automation-assistant/job-search/_template/assets/fonts/poppins-latin-500-normal.woff2') format('woff2')}
+@font-face{font-family:'Poppins';font-weight:600;src:url('file:///home/user/workflow-automation-assistant/job-search/_template/assets/fonts/poppins-latin-600-normal.woff2') format('woff2')}
+@font-face{font-family:'Poppins';font-weight:700;src:url('file:///home/user/workflow-automation-assistant/job-search/_template/assets/fonts/poppins-latin-700-normal.woff2') format('woff2')}
+@font-face{font-family:'Inter';font-weight:400;src:url('file:///home/user/workflow-automation-assistant/job-search/_template/assets/fonts/inter-latin-400-normal.woff2') format('woff2')}
+@font-face{font-family:'Inter';font-weight:500;src:url('file:///home/user/workflow-automation-assistant/job-search/_template/assets/fonts/inter-latin-500-normal.woff2') format('woff2')}
+@font-face{font-family:'Inter';font-weight:600;src:url('file:///home/user/workflow-automation-assistant/job-search/_template/assets/fonts/inter-latin-600-normal.woff2') format('woff2')}
+@font-face{font-family:'Inter';font-weight:700;src:url('file:///home/user/workflow-automation-assistant/job-search/_template/assets/fonts/inter-latin-700-normal.woff2') format('woff2')}
+:root{--orange:#F7941D;--side:#F4F2EE;--ink:#1d1d1b;--body:#2b2b2a;--muted:#6b6a67;--rule:#d9d6d0}
+@page{size:8.5in 11in;margin:0}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Inter,sans-serif;color:var(--body);font-size:9.3pt;line-height:1.38;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.page{width:8.5in;height:11in;position:relative;overflow:hidden;page-break-after:always;display:flex}
+.page:last-child{page-break-after:auto}
+.side{width:2.8in;background:var(--side);padding:.55in .35in .5in .49in;flex:none}
+.main{flex:1;padding:.52in .55in .9in .39in;position:relative}
+.h,.job h3,.big,.lbl,h1,h2,.sys h4{font-family:Poppins,sans-serif}
+h1{font-size:28pt;font-weight:600;color:var(--ink);line-height:1.1;letter-spacing:-.01em}
+.headline{font-family:Poppins;font-weight:600;font-size:10.5pt;color:var(--ink);margin-top:4pt;padding-bottom:9pt;border-bottom:2.2pt solid var(--orange)}
+.lbl{font-size:8.8pt;font-weight:600;color:var(--orange);letter-spacing:.16em;text-transform:uppercase;margin:18pt 0 7pt}
+.lbl .cont{letter-spacing:0;text-transform:none;color:var(--muted);font-weight:400;font-size:10pt}
+.lbl.ruled{padding-bottom:9pt;border-bottom:1.6pt solid var(--orange);margin-top:0}
+.photo{width:1.96in;height:1.96in;object-fit:cover;display:block}
+.side .lbl:first-of-type{margin-top:26pt}
+.side p,.side li{font-size:9.3pt;line-height:1.5}
+.note{color:var(--muted);line-height:1.5!important}
+.stat{margin-top:13pt}
+.big{font-size:23pt;font-weight:600;color:var(--orange);line-height:1.15}
+.stat p{line-height:1.5!important}
+.job{margin-top:12pt}
+.job h3{font-size:12pt;font-weight:600;color:var(--ink)}
+.meta{display:flex;justify-content:space-between;gap:14pt;margin:1pt 0 6pt}
+.meta .dates{white-space:nowrap}
+ul{padding-left:12pt}
+li{margin-bottom:4pt}
+.foot{position:absolute;left:.39in;right:.55in;bottom:.5in;border-top:.6pt solid var(--rule);padding-top:7pt;font-size:8.6pt;color:var(--muted)}
+.skill b,.route b{font-weight:600;color:var(--ink)}
+.skill{margin-bottom:8pt}
+.route p{margin-bottom:2pt;line-height:1.4!important}
+.add{margin-top:12pt}
+.add .row{display:flex;justify-content:space-between;align-items:baseline}
+.add h3{font-family:Poppins;font-size:11.5pt;font-weight:600;color:var(--ink);line-height:1.3}
+/* systems page */
+.full .lbl{margin:13pt 0 6pt}
+.full .guard .lbl{margin:0 0 5pt}
+.full{display:block;padding:.5in .55in .9in}
+.full .grid{row-gap:6pt}
+.full .sub{padding-bottom:9pt}
+.full .foot{left:.55in}
+h2{font-size:21pt;font-weight:600;color:var(--ink)}
+.sub{font-family:Poppins;font-weight:600;font-size:10.5pt;color:var(--ink);margin:3pt 0 0;padding-bottom:12pt;border-bottom:1.6pt solid var(--orange)}
+.intro{margin:10pt 0 0;font-size:10pt;max-width:6.6in}
+.grid{display:grid;grid-template-columns:1fr 1fr;column-gap:.28in;row-gap:9pt}
+.sys{border-top:.8pt solid var(--ink);padding-top:6pt}
+.sys h4{font-size:10pt;font-weight:600;color:var(--ink);margin-bottom:3pt}
+.sys p{font-size:9pt;line-height:1.35}
+.guard{background:var(--side);padding:9pt 12pt;grid-row:span 1}
+.guard .lbl{margin:0 0 5pt}
+.guard li{font-size:9pt;margin-bottom:2pt}
+table{width:100%;border-collapse:collapse;font-size:8.8pt;line-height:1.3}col.a{width:20%}col.b{width:28%}col.c{width:26%}
+th{text-align:left;font-weight:600;color:var(--ink);padding:3pt 6pt 3pt 0;border-bottom:1.2pt solid var(--ink)}
+td{padding:2.5pt 6pt 2.5pt 0;border-bottom:.6pt solid var(--rule);vertical-align:middle}
+td:first-child{font-weight:600;color:var(--ink)}
+td .chg{font-family:Poppins;font-weight:600;color:var(--orange);font-size:11pt}
+td .chg small{font-size:8.6pt}
+.working{display:grid;grid-template-columns:1.55in 1fr;gap:.2in;margin-top:10pt;align-items:start}
+.working .lbl{margin:0;line-height:1.6}
+/* cover letter */
+.letter{display:block;padding:.6in .9in .9in}
+.letter .foot{left:.9in;right:.9in}
+.letter h1{font-size:24pt}
+.letter .contact{font-size:9pt;color:var(--muted);margin-top:6pt}
+.letter .body{margin-top:24pt;font-size:10.2pt;line-height:1.55}
+.letter .body p{margin-bottom:10pt}
+.letter .re{font-family:Poppins;font-weight:600;color:var(--orange);font-size:9pt;letter-spacing:.16em;text-transform:uppercase;margin-bottom:12pt}
+</style></head><body><section class="page">
+  <aside class="side">
+    <img class="photo" src="file:///home/user/workflow-automation-assistant/job-search/_template/assets/headshot.jpg">
+    <div class="lbl">Contact</div><p>Fort Worth, TX</p><p>ben@gen1creative.com</p><p>860-830-4013</p><p>gen1creative.com</p><p>linkedin.com/in/ben-santiago</p>
+    <div class="lbl">Selected Impact</div><p class="note">(conservative estimates, refined over 6–9 months of iteration)</p>
+    <div class="stat"><div class="big">3×</div><p>the email output in ¼ of the time: from about 10 emails a month (~40 hrs) to 30 a month (~10 hrs)</p></div><div class="stat"><div class="big">95–100%</div><p>done on the first pass: what colleagues hand in from my self-serve templates</p></div><div class="stat"><div class="big">Minutes</div><p>Slide decks go from ~1 day of design to minutes, with turnaround from days to the same session</p></div><div class="stat"><div class="big">50–70</div><p>social carousels in a ~20-minute session, where each used to take 45+ minutes</p></div>
+  </aside>
+  <main class="main">
+    <h1>Ben Santiago</h1><div class="headline">Brand Design Lead · AI Creative Systems · B2B SaaS</div>
+    <div class="lbl">Summary</div><p>I'm a brand designer who builds the systems behind the work. I lead creative for two B2B SaaS brands through a full rebrand, across brand, social, email, print, events and web. Over the past year I turned that brand into a machine-readable design system and AI production pipelines, including an email system with tokenized HTML templates. Most core deliverables now take 80–95% less hands-on time, and colleagues produce on-brand emails, one-pagers and slides without routing them through me. I'm hands-on in design, photo and video, and I decide where AI helps and where craft and human review have to win.</p>
+    <div class="lbl">Experience</div>
+    <div class="job"><h3>Creative Lead</h3>
+  <div class="meta"><span>Point of Rental Software (Point of Rental and Record360)</span><span class="dates">Jun 2025 – Present</span></div>
+  <ul><li>Lead creative for two B2B SaaS brands through a full rebrand. The work spans social (6 platforms), email, print and digital ads, web, tradeshows and an international customer conference (IC26).</li><li>Built a machine-readable brand design system in Claude Design, version-controlled in GitHub. Slides, one-pagers, mockups and social graphics now start from the brand instead of a blank page.</li><li>Built an email production system (a Claude Project feeding ActiveCampaign) with tokenized HTML templates and a voice-and-messaging knowledge base. Copy has to be approved before any HTML is generated.</li><li>Made creative self-serve: template builders and a four-part training program let product and marketing colleagues produce near-final one-pagers and conference slides. Most come back 95–100% done on the first pass.</li><li>Built code-based tools where output has to be exact: an HTML brand-pattern generator, a branded QR code generator built with Claude Code, and spreadsheet-to-print CMYK business cards.</li><li>Created a consistent AI mascot character system in Magnific for Rental Intelligence Suite social, cutting each post from 2–3 hours to about 15 minutes.</li><li>Enforce AI guardrails: no invented statistics or quotes, and human review before anything is published.</li></ul></div>
+    <div class="foot">Ben Santiago · ben@gen1creative.com · gen1creative.com</div>
+  </main></section><section class="page">
+  <aside class="side">
+    <div class="lbl ruled">Skills &amp; Tools</div>
+    <div class="skill"><p><b>AI creative systems</b><br>Claude (Projects, Design, skills, MCP connectors), Magnific / Nano Banana, prompt and character libraries, HTML/CSS templates, GitHub</p></div><div class="skill"><p><b>Design and production</b><br>Adobe Illustrator, Photoshop, InDesign, Premiere Pro, Figma, Canva, photography, video production and editing, print</p></div><div class="skill"><p><b>Marketing ops</b><br>HubSpot, Salesforce, ActiveCampaign, ZoomInfo, WordPress / Elementor, Stripo, Asana</p></div>
+    <div class="lbl">Education</div><p>M.A., Practical Theology</p><p>B.A., Evangelism &amp; Outreach</p><p><b style="font-weight:600;color:var(--ink)">Oral Roberts University</b></p>
+    <div class="lbl">Tool Routing</div><div class="route"><p style="margin-bottom:7pt">I choose the tool by the job, not by novelty.</p>
+    <p><b>Claude Design:</b> slides, one-pagers, mockups</p><p><b>Canva:</b> batched social with the brand kit</p><p><b>Magnific:</b> photographic and character images</p><p><b>Custom pointillism generator:</b> Brand patterns that must be exact every time</p><p><b>Claude Project → ActiveCampaign:</b> email</p><p><b>Illustrator:</b> print finishing</p><p><b>Salesforce MCP:</b> data matching</p></div>
+  </aside>
+  <main class="main">
+    <div class="lbl ruled">Experience <span class="cont">(continued)</span></div>
+    <div class="job" style="margin-top:6pt"><h3>Marketing &amp; Sales Operations Manager</h3>
+  <div class="meta"><span>Apptricity (enterprise supply chain SaaS, Irving, TX)</span><span class="dates">Aug 2018 – Apr 2019 · May 2022 – May 2024</span></div>
+  <ul><li>Led a two-person creative and marketing team through a brand overhaul. We redesigned the commercial and government websites, the email program, the sales deck and the sales demo, and the trade show presence. That repositioned Apptricity as a trusted SaaS vendor for commercial and government buyers.</li><li>Created the visual mockups that guided the UI team's redesign of the core software, for six months until a dedicated designer was hired.</li><li>Rebuilt lead generation on a minimal budget. I took over Salesforce, HubSpot and ZoomInfo and added Software Advice and Quartz Network partnerships. That produced 100+ legitimate B2B leads in 2023, replacing lead reports full of spam and personal email addresses.</li><li>Built industry-specific HubSpot drip campaigns and automated workflows, then took on leading the sales team as well.</li><li>Launched the brand's video presence. I created, shot, edited and produced the Supply Change video podcast (12 episodes in 6 months) and recorded 12 live product webinars with the product manager.</li></ul></div><div class="job"><h3>Graphic Designer</h3>
+  <div class="meta"><span>Point of Rental Software</span><span class="dates">Jul 2019 – May 2022</span></div>
+  <ul><li>Global content creator for tradeshows, advertising and sales collateral. Planned design strategy with the marketing team in Asana.</li></ul></div>
+    <div class="lbl">Additional Experience</div>
+    <div class="add"><div class="row"><h3>COO (1-year contract),<br>Torch Runner Books</h3><span>May 2024 – May 2025</span></div><p style="margin-top:3pt">Launched the imprint's website, newsletter and blog. A lead-magnet summit I ran (interviews, ads and funnel) doubled the email list.</p></div><div class="add"><div class="row"><h3>Live Broadcast Coordinator,<br>The Creek Church</h3><span>Jan 2021 – May 2022</span></div><p style="margin-top:3pt">Built and trained a team of 12+ volunteer videographers, most with little or no prior experience.</p></div>
+    <div class="lbl">The Team Effect</div><p>Colleagues build their own emails. The product team drafts one-pagers from my templates, and most come back 95–100% done. Conference presenters hand in essentially finished slides; I updated 30+ slides for colleagues in one day. My time has moved from producing everything to building systems and doing final review.</p>
+    <div class="foot">Ben Santiago · ben@gen1creative.com · gen1creative.com</div>
+  </main></section><section class="page full">
+  <h2>AI Creative Systems: Selected Work &amp; Results</h2><div class="sub">Ben Santiago · Creative Lead, Point of Rental Software</div>
+  <p class="intro">I build systems that turn brand rules and creative judgment into something people and tools can use directly. Here's what that has looked like over the past year.</p>
+  <div class="lbl">Systems I've Built</div>
+  <div class="grid">
+    <div class="sys"><h4>Machine-readable brand design system</h4><p>The full post-rebrand palette, type, wordmarks and visual language, encoded in Claude Design and version-controlled in GitHub.</p></div><div class="sys"><h4>Email production system</h4><p>A Claude Project with tokenized, mobile-tested HTML templates for ActiveCampaign and a voice-and-messaging knowledge base. Copy is approved before HTML is generated, and colleagues now build emails themselves.</p></div><div class="sys"><h4>Self-serve templates and training</h4><p>Slide and one-pager template builders plus a four-part training series. The rules: start from the system, describe the job not the layout, refine in passes.</p></div><div class="sys"><h4>Exact-output tools</h4><p>A deterministic brand-pattern generator, a branded QR code generator built with Claude Code, and spreadsheet-to-print business cards. I use code, not AI guesses, wherever every output has to match.</p></div><div class="sys"><h4>Character system</h4><p>A locked-style mascot file in Magnific that exports consistent poses in one pass, ready for layout.</p></div>
+    <div class="guard"><div class="lbl">AI Guardrails</div><ul><li>No invented statistics or customer quotes. Placeholders stay until real data is confirmed.</li><li>Approved copy is pasted in, never regenerated.</li><li>Sample data is never presented as a real result.</li><li>Everything gets a human review pass before it's published.</li></ul></div>
+  </div>
+  <div class="lbl">Before <span style="font-family:Inter">→</span> Now <span class="cont">(conservative estimates)</span></div>
+  <table><colgroup><col class=a><col class=b><col class=c><col></colgroup><tr><th>Deliverable</th><th>Before</th><th>Now</th><th>Change</th></tr>
+  <tr><td>Slide decks</td><td>~1 day of design, 2–3 day turnaround</td><td>~4 min from outline</td><td><span class="chg">90%+ <small>less time</small></span></td></tr><tr><td>One-pagers</td><td>1–3 hrs each</td><td>~10 min with review</td><td><span class="chg">80%+ <small>less time</small></span></td></tr><tr><td>Marketing emails</td><td>~½ day each; 10/month</td><td>Minutes each; up to 30/month</td><td><span class="chg">3× <small>output, ~90% less time</small></span></td></tr><tr><td>Social carousels</td><td>45+ min each</td><td>50–70 in ~20 min</td><td><span class="chg">95%+ <small>less time</small></span></td></tr><tr><td>Social posts</td><td>~40 min each</td><td>50–70 in ~40 min</td><td><span class="chg">95%+ <small>less time</small></span></td></tr><tr><td>Record360 ad sets</td><td>~2 days per set</td><td>1–2 hrs</td><td><span class="chg">85%+ <small>less time</small></span></td></tr><tr><td>Print ad resizing</td><td>1–3 hrs</td><td>~5 min (automated)</td><td><span class="chg">90%+ <small>less time</small></span></td></tr><tr><td>Conference data and badges (IC26)</td><td>Several weeks</td><td>1–2 days (Salesforce MCP)</td><td><span class="chg">~80% <small>less time</small></span></td></tr></table>
+  <div class="working"><div class="lbl">What I'm<br>Working<br>Toward</div><p>My goal is a creative systems practice where one source idea becomes about ten assets across email, social, video, and static, with approval in Slack and automatic posting once approved. To get there, I'm learning more about automation workflows, AI agents, and AI video.</p></div>
+  <div class="foot">Ben Santiago · ben@gen1creative.com · gen1creative.com</div></section></body></html>

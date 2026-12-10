@@ -66,6 +66,13 @@ a board card. Done = Ben has read each piece and nothing overflows.
 PDFs live in the repo; Ben uploads them to Drive himself (large uploads through the Drive
 connector are slow and costly).
 
+### Closing a role
+Ben can update or close any role on the board himself (Update → stage / next step, or
+Close with a reason: Listing removed, Culture red flag, Rejected by them, Pay or level too
+low, Not a strong fit, I withdrew, Other). Closed roles keep their reason and date and can
+be reopened. Every role gets a culture check (recent Glassdoor/Blind reviews) before any
+building; a red flag closes it.
+
 ## 5. Judgment calls (Ben)
 - Which 3 roles each week.
 - Whether any tailored claim is fair to defend in an interview.

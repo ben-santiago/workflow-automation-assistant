@@ -85,6 +85,13 @@ footer{font-size:13px;color:var(--muted)}
 .msg{white-space:pre-wrap;background:var(--soft);padding:10px;font-size:14px;color:var(--ink);margin:4px 0 6px}
 .copy{font-size:13px;font-weight:600;padding:8px 12px;min-height:40px;border:1px solid var(--ink);background:var(--ink);color:var(--bg);cursor:pointer}
 .copy.ok{background:var(--ok);border-color:var(--ok)}
+.edit{display:grid;gap:10px;padding:4px 0 12px}
+.edit label{display:grid;gap:4px;font-size:13px;font-weight:600;color:var(--ink)}
+.edit select,.edit input,.edit textarea{font:16px Inter;padding:8px 10px;border:1px solid var(--line);background:var(--bg);color:var(--ink);min-height:44px;width:100%}
+.edit hr{border:0;border-top:1px solid var(--line);margin:4px 0;width:100%}
+.act{justify-self:start;font-size:14px;font-weight:600;padding:9px 14px;min-height:44px;border:1px solid var(--ink);background:var(--ink);color:var(--bg);cursor:pointer}
+.act.warn{background:var(--bg);color:var(--warn);border-color:var(--warn)}
+.closedwhy b{color:var(--warn)}
 @media(max-width:900px){.pipe{grid-template-columns:repeat(4,minmax(0,1fr))}.loop{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:520px){.pipe{grid-template-columns:repeat(2,minmax(0,1fr))}.loop{grid-template-columns:1fr}}
 @media(prefers-reduced-motion:reduce){.bar i{transition:none}}
@@ -108,7 +115,7 @@ footer{font-size:13px;color:var(--muted)}
     <input id="q" type="search" placeholder="Search company or role" aria-label="Search roles">
     <button class="chip on" data-f="active">Active</button>
     <button class="chip" data-f="all">All</button>
-    <button class="chip" data-f="closed">Closed</button>
+    <button class="chip" data-f="closed">Closed / rejected</button>
   </div>
   <div class="cards" id="cards"></div>
   <p class="status" id="status"></p>
@@ -117,8 +124,8 @@ footer{font-size:13px;color:var(--muted)}
 <section class="band" style="background:var(--soft)"><div class="wrap">
   <h2>The weekly loop</h2>
   <div class="loop">
-    <div><span class="d">Monday</span><b>Find</b><p>Claude sweeps for new CD / AI CD roles with a $150K+ top of range, remote US or DFW, scores them and adds them to the Sheet.</p></div>
-    <div><span class="d">Monday</span><b>Pick 3</b><p>Choose the week's three strongest A roles. They move to "Building".</p></div>
+    <div><span class="d">Monday</span><b>Find</b><p>Claude sweeps for new CD / AI CD roles with a $150K+ top of range, remote US or DFW, scores them and adds them to this board. Under 70 never makes the board.</p></div>
+    <div><span class="d">Monday</span><b>Pick 3</b><p>Choose the week's three strongest roles; run the culture check first. They move to "Building".</p></div>
     <div><span class="d">Tue–Wed</span><b>Build</b><p>Tailored resume, ATS text, cover letter, and a spec piece for A roles. Gaps are flagged for you, never filled in.</p></div>
     <div><span class="d">Thu</span><b>Apply</b><p>You submit. Claude never submits or sends anything for you.</p></div>
     <div><span class="d">Day 7 / 14</span><b>Follow up</b><p>Day 7: short note to the contact. Day 14: send the spec piece. Then mark it cold.</p></div>
@@ -129,10 +136,11 @@ footer{font-size:13px;color:var(--muted)}
 
 <script>
 {
-const STAGES=[["found","Found"],["building","Building"],["ready","Ready to apply"],["applied","Applied"],["followup","Following up"],["interview","Interviewing"],["networking","Networking"],["closed","Closed"]];
+const STAGES=[["found","Found"],["building","Building"],["ready","Ready to apply"],["applied","Applied"],["followup","Following up"],["interview","Interviewing"],["networking","Networking"],["closed","Closed / rejected"]];
 const ACTIVE=new Set(["found","building","ready","applied","followup","interview","networking"]);
 const DEFAULT_STEPS=[
  ["verify","Confirm it's open and pays enough","Open the posting. Check it's still live and the top of the base range is $150K+ (or unposted). Note the official application link."],
+ ["culture","Culture check","Skim recent Glassdoor and Blind reviews (last 12 months), especially about leadership. A red flag means close the role with reason 'Culture red flag'."],
  ["resume","Tailored resume (designed PDF)","Claude builds it in job-search/<company>/. Check the headline, summary and the 4 sidebar stats read right for this role."],
  ["ats","Plain-text ATS resume","Use it for application forms that parse text. Paste, don't upload, if the form offers both."],
  ["letter","Cover letter","One page. Read it out loud once; change anything that doesn't sound like you."],
@@ -168,7 +176,7 @@ function render(){
   const building=counts.building+counts.ready, dueNow=due.filter(([d])=>d<=t).length;
   $("headline").textContent=loaded?`${dueNow} ${dueNow===1?"thing":"things"} due today, ${counts.found} ${counts.found===1?"role":"roles"} to pick from, ${building} in progress`:"Loading your board…";
   const upd=roles.map(r=>r.updated).filter(Boolean).sort().pop();
-  $("meta").textContent=loaded?`${roles.length} roles tracked${upd?" · last synced from the Sheet "+upd:""}`:"";
+  $("meta").textContent=loaded?`${roles.length} roles tracked${upd?" · last updated "+upd:""}`:"";
 
   let list=roles.filter(r=>filter==="all"||(filter==="closed"?!ACTIVE.has(r.stage):ACTIVE.has(r.stage)));
   if(stageF)list=list.filter(r=>r.stage===stageF);
@@ -185,12 +193,41 @@ function card(r){
   return `<article class="card${ACTIVE.has(r.stage)?"":" closed"}" data-id="${esc(r.id)}">
   <div class="top"><div><h3>${esc(r.company)}</h3><p class="role">${esc(r.role)}</p></div><span class="tag ${r.priority==="A"?"A":""}">${esc(r.priority||"–")}${r.fit?" · "+esc(r.fit):""}</span></div>
   <div class="facts"><span>${esc(stage)}</span>${r.salary?`<span>${esc(r.salary)}</span>`:""}${r.location?`<span>${esc(r.location)}</span>`:""}</div>
-  ${r.nextStep?`<p class="next"><b>Next:</b> ${esc(r.nextStep)}</p>`:""}
+  ${r.stage==="closed"&&r.closedReason?`<p class="next closedwhy"><b>Closed:</b> ${esc(r.closedReason)}${r.closedNote?` · ${esc(r.closedNote)}`:""}${r.closedAt?` <span class="src">(${esc(r.closedAt)})</span>`:""}</p>`:(r.nextStep?`<p class="next"><b>Next:</b> ${esc(r.nextStep)}</p>`:"")}
   <div class="bar" aria-hidden="true"><i style="width:${pct}%"></i></div><span class="prog">${n} of ${st.length} steps done</span>
   ${reach(r)}
   <details><summary>Checklist</summary><ol class="steps">${st.map(([id,label,how])=>`<li class="step${dn[id]?" done":""}"><input type="checkbox" id="c-${esc(r.id)}-${esc(id)}" data-r="${esc(r.id)}" data-k="${esc(id)}"${dn[id]?" checked":""}><label for="c-${esc(r.id)}-${esc(id)}">${esc(label)}</label>${how?`<p>${esc(how)}</p>`:""}</li>`).join("")}</ol>
   ${r.folder?`<p class="prog" style="margin:0 0 6px">Files: ${esc(r.folder)}</p>`:""}${links?`<div class="links">${links}</div>`:""}</details>
+  ${editor(r)}
   </article>`;
+}
+
+const REASONS=["Listing removed","Culture red flag","Rejected by them","Pay or level too low","Not a strong fit","I withdrew","Other"];
+const todayStr=()=>new Date().toLocaleDateString("en-US",{month:"short",day:"numeric"});
+function editor(r){
+  const id=esc(r.id);
+  if(r.stage==="closed")return `<details class="ed"><summary>Update</summary><div class="edit"><button class="act" data-act="reopen" data-id="${id}">Reopen this role</button></div></details>`;
+  const opts=STAGES.filter(([k])=>k!=="closed").map(([k,l])=>`<option value="${k}"${k===r.stage?" selected":""}>${l}</option>`).join("");
+  return `<details class="ed"><summary>Update</summary><div class="edit">
+    <label>Stage<select id="st-${id}">${opts}</select></label>
+    <label>Next step<textarea id="nx-${id}" rows="2">${esc(r.nextStep||"")}</textarea></label>
+    <button class="act" data-act="save" data-id="${id}">Save</button>
+    <hr>
+    <label>Close this role because<select id="rs-${id}">${REASONS.map(x=>`<option>${x}</option>`).join("")}</select></label>
+    <label>Note (optional)<input id="nt-${id}" type="text" placeholder="e.g. Glassdoor reviews about leadership"></label>
+    <button class="act warn" data-act="close" data-id="${id}">Close and move to Closed</button>
+  </div></details>`;
+}
+async function act(kind,id){
+  const v=x=>document.getElementById(x+"-"+id);
+  let f;
+  if(kind==="save")f={stage:v("st").value,nextStep:v("nx").value.trim(),updated:todayStr()};
+  else if(kind==="close")f={stage:"closed",closedReason:v("rs").value,closedNote:v("nt").value.trim(),closedAt:todayStr(),updated:todayStr()};
+  else f={stage:"found",closedReason:"",closedNote:"",nextStep:"Reopened "+todayStr(),updated:todayStr()};
+  const i=roles.findIndex(x=>x.id===id);if(i>=0)roles[i]={...roles[i],...f};
+  rerender();
+  if(!db){$("status").textContent="Saved data isn't available here, so that change wasn't kept.";return}
+  try{await db.doc("roles/"+id).update(f);$("status").textContent=""}catch(err){$("status").textContent="Couldn't save that change. Reload and try again."}
 }
 
 function reach(r){
@@ -206,11 +243,12 @@ function reach(r){
 }
 
 const open=new Set();
-const key=d=>{const c=d.closest(".card");const id=c&&c.dataset.id;return id?id+(d.classList.contains("rd")?":r":":c"):null};
+const key=d=>{const c=d.closest(".card");const id=c&&c.dataset.id;return id?id+(d.classList.contains("rd")?":r":d.classList.contains("ed")?":e":":c"):null};
 function keepOpen(){document.querySelectorAll("#cards details").forEach(d=>{const k=key(d);if(k&&open.has(k))d.open=true})}
 function rerender(){render();keepOpen()}
 
 $("cards").addEventListener("toggle",e=>{const d=e.target;if(d.tagName!=="DETAILS")return;const k=key(d);if(k){d.open?open.add(k):open.delete(k)}},true);
+$("cards").addEventListener("click",e=>{const b=e.target.closest(".act");if(!b)return;act(b.dataset.act,b.dataset.id)});
 $("cards").addEventListener("click",async e=>{const b=e.target.closest(".copy");if(!b)return;const m=document.getElementById("m-"+b.dataset.copy);if(!m)return;try{await navigator.clipboard.writeText(m.textContent);b.textContent="Copied";b.classList.add("ok")}catch(err){const r=document.createRange();r.selectNodeContents(m);const sel=getSelection();sel.removeAllRanges();sel.addRange(r);b.textContent="Selected: press Ctrl/Cmd+C"}setTimeout(()=>{b.textContent="Copy message";b.classList.remove("ok")},2500)});
 $("cards").addEventListener("change",async e=>{
   const i=e.target;if(!i.dataset||!i.dataset.r)return;

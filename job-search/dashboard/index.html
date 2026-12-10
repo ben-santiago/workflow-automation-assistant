@@ -75,6 +75,16 @@ ol.steps{list-style:none;margin:0 0 10px;padding:0}
 .loop .d{font-size:12px;color:var(--ordk);font-weight:600;font-family:Poppins}
 .status{font-size:13px;color:var(--muted);margin-top:8px}
 footer{font-size:13px;color:var(--muted)}
+.reach{margin:0 0 10px;padding:12px;background:var(--bg);border-left:3px solid var(--or)}
+.reach h4{font-family:Poppins;font-weight:600;font-size:13px;color:var(--ordk);margin:10px 0 4px}
+.reach h4:first-child{margin-top:0}
+.reach p,.reach li{font-size:14px;margin:0 0 4px}
+.reach ul{margin:0;padding-left:18px}
+.reach .who b{color:var(--ink);font-weight:600}
+.reach .src{font-size:12px;color:var(--muted)}
+.msg{white-space:pre-wrap;background:var(--soft);padding:10px;font-size:14px;color:var(--ink);margin:4px 0 6px}
+.copy{font-size:13px;font-weight:600;padding:8px 12px;min-height:40px;border:1px solid var(--ink);background:var(--ink);color:var(--bg);cursor:pointer}
+.copy.ok{background:var(--ok);border-color:var(--ok)}
 @media(max-width:900px){.pipe{grid-template-columns:repeat(4,minmax(0,1fr))}.loop{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:520px){.pipe{grid-template-columns:repeat(2,minmax(0,1fr))}.loop{grid-template-columns:1fr}}
 @media(prefers-reduced-motion:reduce){.bar i{transition:none}}
@@ -82,7 +92,7 @@ footer{font-size:13px;color:var(--muted)}
 <header class="band"><div class="wrap">
   <p class="kick">Creative Director / AI Creative Director search · $150K+ base</p>
   <h1 id="headline">Loading your board…</h1>
-  <p class="sub" id="subline">Pipeline, follow-ups and a checklist for every role. Tick steps as you go; your ticks are saved.</p>
+  <p class="sub" id="subline">Pipeline, follow-ups, who to reach out to, and a checklist for every role. Tick steps as you go; your ticks are saved.</p>
   <div class="pipe" id="pipe" role="group" aria-label="Filter by stage"></div>
   <p class="meta" id="meta"></p>
 </div></header>
@@ -115,7 +125,7 @@ footer{font-size:13px;color:var(--muted)}
   </div>
 </div></section>
 
-<footer class="band"><div class="wrap">Source of truth: the Job Search Tracker Google Sheet. Claude refreshes this board from it each time you run the workflow. Files for each role live in the repo under job-search/&lt;company&gt;/.</div></footer>
+<footer class="band"><div class="wrap">This board is the source of truth. The Job Search Tracker Google Sheet is a frozen archive of everything before Dec 10, 2026. Files for each role live in the repo under job-search/&lt;company&gt;/.</div></footer>
 
 <script>
 {
@@ -172,21 +182,36 @@ function card(r){
   const st=stepsOf(r),dn=doneOf(r),n=st.filter(([id])=>dn[id]).length,pct=Math.round(n/st.length*100);
   const stage=(STAGES.find(([k])=>k===r.stage)||[,r.stage])[1];
   const links=[[r.link,"Posting"],[r.apply,"Apply"],[r.contactUrl,"Contact"]].filter(([u])=>safeUrl(u)).map(([u,l])=>`<a href="${safeUrl(u)}" target="_blank" rel="noopener">${l}</a>`).join("");
-  return `<article class="card${ACTIVE.has(r.stage)?"":" closed"}">
+  return `<article class="card${ACTIVE.has(r.stage)?"":" closed"}" data-id="${esc(r.id)}">
   <div class="top"><div><h3>${esc(r.company)}</h3><p class="role">${esc(r.role)}</p></div><span class="tag ${r.priority==="A"?"A":""}">${esc(r.priority||"–")}${r.fit?" · "+esc(r.fit):""}</span></div>
   <div class="facts"><span>${esc(stage)}</span>${r.salary?`<span>${esc(r.salary)}</span>`:""}${r.location?`<span>${esc(r.location)}</span>`:""}</div>
   ${r.nextStep?`<p class="next"><b>Next:</b> ${esc(r.nextStep)}</p>`:""}
   <div class="bar" aria-hidden="true"><i style="width:${pct}%"></i></div><span class="prog">${n} of ${st.length} steps done</span>
+  ${reach(r)}
   <details><summary>Checklist</summary><ol class="steps">${st.map(([id,label,how])=>`<li class="step${dn[id]?" done":""}"><input type="checkbox" id="c-${esc(r.id)}-${esc(id)}" data-r="${esc(r.id)}" data-k="${esc(id)}"${dn[id]?" checked":""}><label for="c-${esc(r.id)}-${esc(id)}">${esc(label)}</label>${how?`<p>${esc(how)}</p>`:""}</li>`).join("")}</ol>
   ${r.folder?`<p class="prog" style="margin:0 0 6px">Files: ${esc(r.folder)}</p>`:""}${links?`<div class="links">${links}</div>`:""}</details>
   </article>`;
 }
 
+function reach(r){
+  const cs=Array.isArray(r.contacts)?r.contacts:[];
+  if(!cs.length&&!r.firstMessage&&!r.positioning)return "";
+  const who=cs.map(c=>`<li class="who"><b>${esc(c.name||c.title)}</b>${c.name&&c.title?", "+esc(c.title):""}${c.why?` · ${esc(c.why)}`:""}${c.source?` <span class="src">(${esc(c.source)})</span>`:""}</li>`).join("");
+  return `<details class="rd"><summary>Reach out</summary><div class="reach">
+    ${who?`<h4>Who</h4><ul>${who}</ul>`:""}
+    ${r.touchpoint?`<h4>Touchpoint</h4><p>${esc(r.touchpoint)}</p>`:""}
+    ${r.positioning?`<h4>How you fit, and the gaps</h4><p>${esc(r.positioning)}</p>`:""}
+    ${r.firstMessage?`<h4>First message</h4><div class="msg" id="m-${esc(r.id)}">${esc(r.firstMessage)}</div><button class="copy" data-copy="${esc(r.id)}">Copy message</button>`:""}
+  </div></details>`;
+}
+
 const open=new Set();
-function keepOpen(){document.querySelectorAll("#cards details").forEach(d=>{const id=d.querySelector("input")?.dataset.r;if(id&&open.has(id))d.open=true})}
+const key=d=>{const c=d.closest(".card");const id=c&&c.dataset.id;return id?id+(d.classList.contains("rd")?":r":":c"):null};
+function keepOpen(){document.querySelectorAll("#cards details").forEach(d=>{const k=key(d);if(k&&open.has(k))d.open=true})}
 function rerender(){render();keepOpen()}
 
-$("cards").addEventListener("toggle",e=>{const d=e.target;if(d.tagName!=="DETAILS")return;const id=d.querySelector("input")?.dataset.r;if(id){d.open?open.add(id):open.delete(id)}},true);
+$("cards").addEventListener("toggle",e=>{const d=e.target;if(d.tagName!=="DETAILS")return;const k=key(d);if(k){d.open?open.add(k):open.delete(k)}},true);
+$("cards").addEventListener("click",async e=>{const b=e.target.closest(".copy");if(!b)return;const m=document.getElementById("m-"+b.dataset.copy);if(!m)return;try{await navigator.clipboard.writeText(m.textContent);b.textContent="Copied";b.classList.add("ok")}catch(err){const r=document.createRange();r.selectNodeContents(m);const sel=getSelection();sel.removeAllRanges();sel.addRange(r);b.textContent="Selected: press Ctrl/Cmd+C"}setTimeout(()=>{b.textContent="Copy message";b.classList.remove("ok")},2500)});
 $("cards").addEventListener("change",async e=>{
   const i=e.target;if(!i.dataset||!i.dataset.r)return;
   const id=i.dataset.r,k=i.dataset.k;

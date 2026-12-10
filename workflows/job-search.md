@@ -5,15 +5,19 @@
 - **Any time:** "build the package for <company>", "draft the follow-up for <company>".
 - **Daily glance:** the [Job Search Board](https://claude.ai/artifact/BBZEyugRy1iERALVErxde3) shows what's due.
 
+**Source of truth (from Dec 10, 2026): the Job Search Board.** Every role, its status,
+contacts, touchpoint, positioning, first message and checklist live in the board's
+database (`roles` and `checks` collections). The Google Sheet is a frozen archive; don't
+update it unless Ben asks for an export.
+
 ## 2. Steps
 1. **Find (Claude).** Search for Creative Director, AI Creative Director, Head of Creative,
    Director of Brand/Creative, and Principal roles. Keep a role if the top of its posted base
    range is $150K+ (no posted salary = "unknown", kept). Remote US, or hybrid/on-site DFW.
    Score fit 0-100 and give an A/B/C priority, same as earlier rows.
-   **Fit floor: 70.** Anything scored under 70 is marked "Scrapped (<70)" in the Sheet
-   and Closed on the board (Ben's rule, Dec 10). Roles below the pay floor are marked
-   "Below pay floor". Add rows to the Sheet's
-   Opportunities tab with "Date Found".
+   **Fit floor: 70.** Anything scored under 70 is set to Closed on the board (Ben's rule, Dec 10). Roles below the pay floor are marked
+   "Below pay floor". Add each role to the board
+   (stage "found").
    - Limits: LinkedIn and most company sites are blocked from this environment, so the search
      runs through web search and job aggregators. Ben's LinkedIn alerts cover the gaps.
 2. **Pick 3 (Ben).** Choose the week's strongest A roles. Claude moves them to "building" on the board.
@@ -27,12 +31,16 @@
      Research the company's public brand first and say when colors aren't verified.
    - Every render warns if content runs into the footer. Fix it before calling it done.
 4. **Contact (Claude names the title, Ben confirms the person on LinkedIn).**
-5. **Apply (Ben).** Ben submits and sets Date Applied in the Sheet.
+5. **Apply (Ben).** Ben submits and tells Claude; Claude moves the role to "applied" on the board with a day-7 due date.
 6. **Follow up.** Day 7: short note. Day 14: send the spec piece. Then mark it cold.
    Claude drafts each message in `job-search/<slug>/`; Ben sends.
-7. **Sync.** After any change, Claude updates the Sheet first, then the board's `roles`
-   docs (db_write on the board artifact). Ben's ticks live in the board's `checks` docs;
-   Claude reads them (db_list) before syncing so the Sheet reflects them.
+7. **Update the board only.** One db_write (merge) per change on the board artifact.
+   Each role doc holds: company, role, salary, location, fit, priority, stage, dueDate,
+   nextStep, link/apply, contacts [{name,title,why,source}], touchpoint, positioning,
+   firstMessage (under 300 characters for a LinkedIn note), optional steps. Ben's ticks
+   are in `checks/<roleId>`; read them (db_list) before changing a role's steps.
+   Contacts come from public sources only and are named with their source; Ben confirms
+   each person on LinkedIn before sending anything.
 
 ### Tailoring rules (resume)
 - May change: headline (aimed at the target title), summary, bullet order and emphasis
@@ -48,13 +56,13 @@
 - Master resume content: `job-search/_template/base.json` (from Ben's 2026 resume PDF + ATS text).
 - Design: Ben's resume system (Poppins + Inter, orange #F7941D, warm gray #F4F2EE sidebar),
   fonts and headshot in `job-search/_template/assets/`.
-- Data: the **Job Search Tracker** Google Sheet (tabs: Applications, Opportunities,
+- Data: the Job Search Board's database. Archive: the **Job Search Tracker** Google Sheet (tabs: Applications, Opportunities,
   Local DFW, Wildcards). The older "Job Search Master Tracker" was merged in on Dec 8, 2026
   and is retired.
 
 ## 4. Output and "done"
 Per role: resume PDF, ATS .txt, cover letter PDF, spec PDF (A roles), drafted follow-ups,
-a Sheet row and a board card. Done = Ben has read each piece and nothing overflows.
+a board card. Done = Ben has read each piece and nothing overflows.
 PDFs live in the repo; Ben uploads them to Drive himself (large uploads through the Drive
 connector are slow and costly).
 
@@ -66,7 +74,7 @@ connector are slow and costly).
 ## 6. Never do
 - Submit an application, send a message or email, or connect on LinkedIn for Ben.
 - Invent statistics, quotes, tools, titles or results.
-- Delete Sheet rows (mark Closed instead).
+- Delete roles from the board (set stage to Closed instead).
 
 ## 7. Examples
 - `job-search/_template/Ben_Santiago_Resume_master.pdf` (the untailored master).

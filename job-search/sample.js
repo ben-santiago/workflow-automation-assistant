@@ -1,0 +1,377 @@
+// Build a company's interactive sample-work page.
+//   node job-search/sample.js job-search/<slug>
+// Reads <slug>/sample.json (+ <slug>/images/*, <slug>/brand/logo files) and
+// writes <slug>/page/ (index.html, fonts/, img/), ready to preview or upload.
+// Sample kinds: adset, postcard, landing, brandsheet, emails, deck.
+const fs = require('fs');
+const path = require('path');
+
+const dir = process.argv[2];
+if (!dir) { console.error('usage: node job-search/sample.js job-search/<slug>'); process.exit(1); }
+const d = JSON.parse(fs.readFileSync(path.join(dir, 'sample.json'), 'utf8'));
+const base = JSON.parse(fs.readFileSync(path.join(__dirname, '_template/base.json'), 'utf8'));
+const out = path.join(dir, 'page');
+fs.rmSync(out, { recursive: true, force: true });
+fs.mkdirSync(path.join(out, 'fonts'), { recursive: true });
+fs.mkdirSync(path.join(out, 'img'), { recursive: true });
+
+const B = d.brand, C = B.colors;
+const esc = s => String(s ?? '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+// *words* become the brand's highlight (swoosh underline or italic accent).
+const hi = s => esc(s).replace(/\*(.+?)\*/g, '<span class="hl">$1</span>');
+
+// Fonts: copy only the files this brand uses.
+const faces = [];
+for (const role of ['head', 'body']) {
+  for (const f of B.fonts[role].files) {
+    fs.copyFileSync(path.join(__dirname, 'sample/fonts', f.file), path.join(out, 'fonts', f.file));
+    faces.push(`@font-face{font-family:"${B.fonts[role].family}";src:url(fonts/${f.file}) format("woff2");font-weight:${f.weight};font-style:${f.style || 'normal'};font-display:swap}`);
+  }
+}
+// Images and logos.
+const copyImg = rel => {
+  if (!rel) return null;
+  const src = path.join(dir, rel);
+  if (!fs.existsSync(src)) return null;
+  const name = path.basename(rel);
+  fs.copyFileSync(src, path.join(out, 'img', name));
+  return 'img/' + name;
+};
+const logo = copyImg(B.logo), logoWhite = copyImg(B.logoWhite);
+const prompts = d.imagePrompts || {};
+let promptNo = 0;
+const promptIds = Object.keys(prompts);
+// An image slot: the real image if Ben has made it, else a labeled placeholder.
+const img = (id, cls = '') => {
+  const file = prompts[id] && copyImg(`images/${id}.jpg`) || copyImg(`images/${id}.png`) || copyImg(`images/${id}.webp`);
+  if (file) return `<div class="img ${cls}"><img src="${file}" alt=""></div>`;
+  const n = promptIds.indexOf(id) + 1;
+  return `<div class="img ${cls} ph"><span>Image ${n || ++promptNo}<br><small>${esc(id)}</small></span></div>`;
+};
+const brandMark = (white) => (white ? logoWhite : logo)
+  ? `<img class="logo" src="${white ? logoWhite : logo}" alt="${esc(B.name)} logo">`
+  : `<b class="wordmark">${esc(B.name)}</b>`;
+
+// ---------- sample renderers ----------
+const render = {
+  adset(s) {
+    const tabs = s.variants.map((v, i) => `<button class="tab${i ? '' : ' on'}" data-i="${i}">${esc(v.label)}</button>`).join('');
+    const cards = s.variants.map((v, i) => `
+      <div class="ad${i ? '' : ' on'}" data-i="${i}">
+        <div class="ad-top">${brandMark(false)}<div><b>${esc(B.name)}</b><small>Sponsored</small></div></div>
+        <p class="ad-hook">${esc(v.hook)}</p>
+        ${img(v.image, 'shape')}
+        <div class="ad-foot"><div><small>${esc(s.domain || '')}</small><b>${esc(v.headline)}</b></div><span class="btn">${esc(v.cta)}</span></div>
+        ${v.note ? `<p class="fine">${esc(v.note)}</p>` : ''}
+      </div>`).join('');
+    const notes = s.variants.map((v, i) => `<div class="vnote${i ? '' : ' on'}" data-i="${i}"><b>${esc(v.label)}</b><p>${esc(v.why)}</p></div>`).join('');
+    return `<div class="adset"><div class="tabs">${tabs}</div><div class="ad-wrap"><div class="phone">${cards}</div><div class="vnotes">${notes}<p class="fine">${esc(s.platform || '')}</p></div></div></div>`;
+  },
+  postcard(s) {
+    return `<div class="postcard-wrap"><div class="postcard"><div class="pc-inner">
+      <div class="pc-face pc-front">
+        <div class="pc-copy">${brandMark(false)}<h4>${hi(s.front.headline)}</h4><p>${esc(s.front.sub)}</p><span class="btn">${esc(s.front.cta)}</span></div>
+        ${img(s.front.image, 'shape')}
+      </div>
+      <div class="pc-face pc-back">
+        <div class="pc-left"><div><h4>${hi(s.back.headline)}</h4><ol>${s.back.steps.map(x => `<li>${esc(x)}</li>`).join('')}</ol></div>
+          <div class="qr"><div class="qr-box"></div><small>${esc(s.back.qr)}</small></div>
+          <div class="disclose">${esc(s.back.disclosure)}</div></div>
+        <div class="pc-right"><div class="stamp">${esc(s.back.stamp || 'PRSRT STD')}</div><div class="addr"><i></i><i></i><i></i></div><small class="code">${esc(s.back.code)}</small></div>
+      </div></div></div>
+      <button class="flip">Flip the postcard ↻</button></div>`;
+  },
+  landing(s) {
+    return `<div class="browser"><div class="bar"><i></i><i></i><i></i><span>${esc(s.url)}</span></div>
+      <div class="lp"><div class="lp-nav">${brandMark(false)}<span>${esc(s.nav || '')}</span></div>
+        <div class="lp-hero"><div class="lp-imgs">${(s.images || []).map(i => img(i, 'shape')).join('')}</div>
+          <h4>${hi(s.headline)}</h4><p>${esc(s.sub)}</p>
+          <div class="lp-form"><div class="field">${esc(s.field)}</div><span class="btn wide">${esc(s.cta)}</span><small>${esc(s.proof)}</small></div>
+        </div></div></div>
+      ${s.match ? `<p class="match">↳ ${esc(s.match)}</p>` : ''}`;
+  },
+  brandsheet(s) {
+    return `<div class="sheet">
+      <div class="sw-row">${s.colors.map(c => `<div class="sw"><i style="background:${c.hex}"></i><b>${esc(c.name)}</b><small>${esc(c.hex)} · ${esc(c.use)}</small></div>`).join('')}</div>
+      <div class="type-row">${s.type.map(t => `<div class="ty"><small>${esc(t.role)}</small><div class="${t.cls}">${hi(t.sample)}</div><small>${esc(t.note)}</small></div>`).join('')}</div>
+      <div class="rules"><div><h5>Keep</h5><ul>${s.keep.map(x => `<li>${esc(x)}</li>`).join('')}</ul></div><div><h5>Avoid</h5><ul>${s.avoid.map(x => `<li>${esc(x)}</li>`).join('')}</ul></div></div></div>`;
+  },
+  emails(s) {
+    const tabs = s.items.map((v, i) => `<button class="tab${i ? '' : ' on'}" data-i="${i}">${esc(v.label)}</button>`).join('');
+    const mails = s.items.map((v, i) => `<div class="mail${i ? '' : ' on'}" data-i="${i}">
+        <div class="mail-head"><b>${esc(v.subject)}</b><small>${esc(v.preheader)}</small></div>
+        <div class="mail-body">${brandMark(false)}${v.image ? img(v.image) : ''}<h4>${hi(v.headline)}</h4><p>${esc(v.body)}</p><span class="btn">${esc(v.cta)}</span></div></div>`).join('');
+    const notes = s.items.map((v, i) => `<div class="vnote${i ? '' : ' on'}" data-i="${i}"><b>${esc(v.label)}</b><p>${esc(v.why)}</p></div>`).join('');
+    return `<div class="adset"><div class="tabs">${tabs}</div><div class="ad-wrap"><div class="inbox">${mails}</div><div class="vnotes">${notes}</div></div></div>`;
+  },
+  deck(s) {
+    return `<div class="deck">${s.slides.map(sl => `<div class="slide"><small>${esc(sl.kicker)}</small><h4>${hi(sl.title)}</h4><p>${esc(sl.text)}</p></div>`).join('')}</div>`;
+  }
+};
+
+// ---------- page ----------
+const proofRows = (d.proof.rows || []).map(i => base.systemsPage.beforeNow[i]);
+const section = (id, kicker, title, body, cls = '') => `<section id="${id}" class="${cls}"><div class="wrap"><p class="kicker">${esc(kicker)}</p><h2>${hi(title)}</h2>${body}</div></section>`;
+
+const html = `<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>${esc(d.pageTitle)}</title><meta name="robots" content="noindex">
+<style>
+${faces.join('\n')}
+:root{--ink:${C.ink};--primary:${C.primary};--accent:${C.accent};--accent-ink:${C.accentInk || C.ink};--bg:${C.bg};--soft:${C.soft};--line:${C.line};--muted:${C.muted};--dark:${C.dark || C.ink};--on-dark:${C.onDark || '#fff'};--ben:#F7941D;
+--head:"${B.fonts.head.family}",${B.fonts.head.fallback};--body:"${B.fonts.body.family}",${B.fonts.body.fallback};--hw:${B.fonts.head.weight || 400};--r:${B.radius || '12px'}}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--body);color:var(--ink);background:var(--bg);font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased}
+.wrap{max-width:1080px;margin:0 auto;padding:0 28px}
+h1,h2,h4{font-family:var(--head);font-weight:var(--hw);line-height:1.1;letter-spacing:-.01em}
+h2{font-size:clamp(30px,4.2vw,46px);margin-bottom:18px}
+section{padding:88px 0;border-top:1px solid var(--line)}
+.kicker{font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--primary);font-weight:700;margin-bottom:10px}
+.lede{font-size:19px;max-width:720px;color:var(--ink)}
+.muted{color:var(--muted)}
+.fine{font-size:12.5px;color:var(--muted);line-height:1.45;margin-top:10px}
+${B.highlight === 'swoosh'
+  ? `.hl{background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 12' preserveAspectRatio='none'%3E%3Cpath d='M2 9 C 50 3, 120 2, 198 6' stroke='${encodeURIComponent(C.accent)}' stroke-width='4' fill='none' stroke-linecap='round'/%3E%3C/svg%3E") no-repeat bottom/100% .28em;padding-bottom:.08em}`
+  : `.hl{font-style:italic;color:var(--hl-color,${C.highlight || C.accent})}`}
+.btn{display:inline-block;background:var(--accent);color:var(--accent-ink);font-weight:700;border-radius:${B.buttonRadius || '6px'};padding:10px 18px;font-size:15px;white-space:nowrap}
+.btn.wide{display:block;text-align:center}
+.logo{height:22px;width:auto;display:block}
+/* image slots */
+.img{position:relative;overflow:hidden;background:var(--soft);aspect-ratio:${B.imageRatio || '4/5'}}
+.img img{width:100%;height:100%;object-fit:cover;display:block}
+.img.ph{display:flex;align-items:center;justify-content:center;text-align:center;color:var(--muted);font-size:13px;font-weight:700;letter-spacing:.04em;background:linear-gradient(160deg,var(--soft),color-mix(in srgb,var(--accent) 22%,var(--soft)))}
+.img.ph small{font-weight:400;letter-spacing:0}
+${B.imageShape === 'house'
+  ? `.img.shape{clip-path:polygon(50% 0,100% 17%,100% 100%,0 100%,0 17%);border-radius:0 0 var(--r) var(--r)}`
+  : `.img.shape{border-radius:var(--r)}`}
+/* top bar + hero */
+.sig{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.sig .wrap{display:flex;justify-content:space-between;align-items:center;height:56px;font-size:14px}
+.sig b{font-weight:700}.sig nav a{color:var(--ink);text-decoration:none;margin-left:20px;opacity:.75}.sig nav a:hover{opacity:1}
+.sig .talk{white-space:nowrap;background:var(--ben);color:#fff;padding:7px 14px;border-radius:6px;opacity:1;font-weight:700}
+.hero{padding:96px 0 72px;border:0}
+.hero h1{font-size:clamp(40px,6.4vw,76px);max-width:900px;margin:8px 0 24px}
+.hero .meta{display:flex;gap:28px;flex-wrap:wrap;margin-top:36px;font-size:14px;color:var(--muted)}
+.hero .meta b{display:block;color:var(--ink);font-size:15px}
+/* asks table */
+.asks{margin-top:28px;border-top:1px solid var(--line)}
+.ask{display:grid;grid-template-columns:1fr 1.25fr;gap:32px;padding:20px 0;border-bottom:1px solid var(--line)}
+.ask p:first-child{font-weight:700}
+.ask p:last-child{color:var(--ink)}
+.ask .arrow{color:var(--primary);font-weight:700;margin-right:6px}
+/* samples */
+.sample{margin-top:64px}
+.sample-head{display:grid;grid-template-columns:1fr 1.4fr;gap:32px;align-items:end;margin-bottom:24px}
+.sample-head h3{font-family:var(--head);font-weight:var(--hw);font-size:28px;line-height:1.15}
+.sample-head .num{font-size:13px;color:var(--primary);font-weight:700;letter-spacing:.1em}
+.stage{background:var(--soft);border-radius:var(--r);padding:40px}
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:24px}
+.tab{font:inherit;font-size:14px;font-weight:700;border:1.5px solid var(--line);background:var(--bg);color:var(--ink);border-radius:99px;padding:8px 16px;cursor:pointer}
+.tab.on{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.ad-wrap{display:grid;grid-template-columns:360px 1fr;gap:40px;align-items:start}
+.phone{background:#fff;border-radius:22px;box-shadow:0 18px 50px rgba(0,0,0,.12);padding:16px 0 14px;overflow:hidden}
+.ad,.mail,.vnote{display:none}.ad.on,.mail.on,.vnote.on{display:block}
+.ad-top{display:flex;align-items:center;gap:10px;padding:0 16px 10px;font-size:13px;line-height:1.2}
+.ad-top .logo{height:16px}.ad-top small{display:block;color:#888;font-size:11.5px}
+.ad-hook{padding:0 16px 12px;font-size:15px;line-height:1.4}
+.ad .img{aspect-ratio:1/1;margin:0 16px}
+.ad-foot{display:flex;justify-content:space-between;align-items:center;gap:10px;background:#f4f4f4;margin:12px 16px 0;padding:12px;border-radius:10px;font-size:14px;line-height:1.3}
+.ad-foot small{display:block;color:#888;font-size:11.5px;text-transform:uppercase}
+.ad-foot .btn{font-size:13px;padding:8px 12px}
+.ad .fine{padding:0 16px}
+.vnotes b{font-family:var(--head);font-weight:var(--hw);font-size:24px;display:block;margin-bottom:8px}
+.vnotes p{font-size:17px}
+/* postcard */
+.postcard-wrap{text-align:center}
+.postcard{perspective:1600px;max-width:760px;margin:0 auto}
+.pc-inner{position:relative;aspect-ratio:9/6;transition:transform .8s cubic-bezier(.2,.7,.2,1);transform-style:preserve-3d}
+.postcard.flipped .pc-inner{transform:rotateY(180deg)}
+.pc-face{position:absolute;inset:0;backface-visibility:hidden;background:#fff;border-radius:6px;box-shadow:0 18px 50px rgba(0,0,0,.14);display:grid;text-align:left;overflow:hidden}
+.pc-front{grid-template-columns:1.15fr 1fr;align-items:center;gap:20px;padding:34px}
+.pc-front .logo{margin-bottom:22px}
+.pc-front h4{font-size:clamp(22px,3.2vw,36px);margin-bottom:12px}
+.pc-front p{font-size:14.5px;margin-bottom:18px}
+.pc-front .img{aspect-ratio:4/5}
+.pc-back{transform:rotateY(180deg);grid-template-columns:1.2fr 1fr;gap:24px;padding:28px 30px;font-size:13.5px}
+.pc-left{display:flex;flex-direction:column;justify-content:space-between}
+.pc-back h4{font-size:26px;margin-bottom:12px}
+.pc-back ol{font-size:15px}
+.pc-back ol{padding-left:18px;margin-bottom:14px}.pc-back li{margin:3px 0}
+.qr{display:flex;align-items:center;gap:10px;margin-bottom:12px}
+.qr-box{width:58px;height:58px;background:repeating-conic-gradient(var(--ink) 0 25%,#fff 0 50%) 0 0/14.5px 14.5px;border:4px solid #fff;outline:2px solid var(--ink)}
+.qr small{font-size:11.5px;line-height:1.35}
+.disclose{border:1.5px dashed var(--muted);color:var(--muted);font-size:10.5px;line-height:1.35;padding:7px 9px;border-radius:4px}
+.pc-right{border-left:1px solid var(--line);padding-left:22px;display:flex;flex-direction:column;justify-content:space-between}
+.stamp{align-self:flex-end;border:1.5px solid var(--ink);font-size:10px;padding:8px 10px;text-align:center;line-height:1.2}
+.addr i{display:block;height:9px;background:var(--line);border-radius:3px;margin:9px 0;width:85%}.addr i:first-child{width:60%}
+.code{font-size:11px;color:var(--muted)}
+.flip{font:inherit;font-weight:700;margin-top:22px;background:none;border:1.5px solid var(--ink);color:var(--ink);border-radius:99px;padding:9px 20px;cursor:pointer}
+/* landing */
+.browser{background:#fff;border-radius:12px;box-shadow:0 18px 50px rgba(0,0,0,.12);overflow:hidden}
+.bar{display:flex;align-items:center;gap:6px;background:#eceff2;padding:10px 14px}
+.bar i{width:10px;height:10px;border-radius:50%;background:#cfd3d8}
+.bar span{margin-left:14px;background:#fff;border-radius:6px;padding:3px 12px;font-size:12px;color:#777;flex:1;max-width:360px}
+.lp{background:${C.pageSoft || C.soft};padding:0 0 44px}
+.lp-nav{display:flex;justify-content:space-between;align-items:center;padding:18px 28px;font-size:14px}
+.lp-hero{text-align:center;max-width:620px;margin:0 auto;padding:12px 24px 0}
+.lp-imgs{display:flex;gap:10px;justify-content:center;margin-bottom:22px}
+.lp-imgs .img{width:130px}
+.lp-imgs .img:nth-child(2){transform:translateY(-12px)}
+.lp-hero h4{font-size:clamp(30px,4.4vw,48px);margin-bottom:14px}
+.lp-hero p{font-size:16px;margin-bottom:22px}
+.lp-form{background:#fff;border-radius:14px;padding:18px;box-shadow:0 10px 30px rgba(0,0,0,.08);text-align:center}
+.field{border:1px solid #dcdfe3;border-radius:6px;padding:12px;color:#999;margin-bottom:10px;font-size:15px}
+.lp-form small{display:block;margin-top:12px;font-size:12px;color:var(--muted)}
+.match{margin-top:14px;font-weight:700;color:var(--primary);font-size:15px}
+/* brand sheet */
+.sheet{display:grid;gap:34px}
+.sw-row{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:16px}
+.sw i{display:block;height:88px;border-radius:var(--r);border:1px solid var(--line);margin-bottom:10px}
+.sw b{display:block;font-size:15px}.sw small{font-size:12.5px;color:var(--muted)}
+.type-row{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+.ty{background:#fff;border-radius:var(--r);padding:22px}
+.ty small{display:block;color:var(--muted);font-size:12.5px}
+.ty .t-head{font-family:var(--head);font-weight:var(--hw);font-size:40px;line-height:1.1;margin:8px 0}
+.ty .t-body{font-size:18px;margin:8px 0 10px}
+.rules{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+.rules h5{font-size:13px;letter-spacing:.12em;text-transform:uppercase;margin-bottom:8px}
+.rules ul{padding-left:18px;font-size:15.5px}.rules li{margin:5px 0}
+/* email + deck */
+.inbox{background:#fff;border-radius:14px;box-shadow:0 18px 50px rgba(0,0,0,.12);overflow:hidden}
+.mail-head{padding:14px 18px;border-bottom:1px solid #eee;font-size:14px;line-height:1.35}.mail-head small{display:block;color:#888}
+.mail-body{padding:24px}.mail-body .logo{margin-bottom:18px}.mail-body .img{aspect-ratio:16/9;border-radius:8px;margin-bottom:18px}
+.mail-body h4{font-size:26px;margin-bottom:10px}.mail-body p{font-size:15px;margin-bottom:18px}
+.deck{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}
+.slide{aspect-ratio:16/9;background:var(--dark);color:var(--on-dark);border-radius:10px;padding:22px;display:flex;flex-direction:column;justify-content:flex-end}
+.slide small{opacity:.7;font-size:11px;letter-spacing:.1em;text-transform:uppercase}.slide h4{font-size:22px;margin:6px 0}.slide p{font-size:13px;opacity:.85}
+/* measure */
+.loop{display:grid;grid-template-columns:repeat(${(d.measure.loop || []).length || 6},1fr);gap:10px;margin:30px 0 40px;counter-reset:s}
+.loop div{background:var(--soft);border-radius:var(--r);padding:16px;font-size:14.5px;line-height:1.4;position:relative}
+.loop div::before{counter-increment:s;content:counter(s);display:block;font-family:var(--head);font-size:30px;color:var(--primary);margin-bottom:6px}
+.metrics{display:grid;grid-template-columns:repeat(auto-fit,minmax(420px,1fr));gap:0 48px}
+.metric{display:grid;grid-template-columns:190px 1fr;gap:16px;padding:14px 0;border-bottom:1px solid var(--line);font-size:15.5px}
+.metric b{font-weight:700}
+.note{margin-top:26px;background:var(--soft);border-left:4px solid var(--accent);padding:16px 20px;border-radius:0 var(--r) var(--r) 0;font-size:15.5px}
+/* plan */
+.plan{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:30px}
+.phase{background:var(--soft);border-radius:var(--r);padding:26px;cursor:pointer;transition:transform .2s}
+.phase:hover{transform:translateY(-3px)}
+.phase .days{font-family:var(--head);font-size:54px;line-height:1;color:var(--primary)}
+.phase h4{font-size:22px;margin:10px 0 6px}
+.phase ul{padding-left:18px;font-size:15px;margin-top:12px;display:none}.phase.open ul{display:block}.phase li{margin:6px 0}
+.phase .more{font-size:13px;font-weight:700;color:var(--primary);margin-top:10px}
+.phase.open .more{display:none}
+/* AI + proof */
+.two{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-top:26px}
+.card{background:var(--soft);border-radius:var(--r);padding:26px}
+.card h4{font-size:22px;margin-bottom:10px}.card ul{padding-left:18px;font-size:15.5px}.card li{margin:6px 0}
+.toggle{display:inline-flex;border:1.5px solid var(--ink);border-radius:99px;overflow:hidden;margin:20px 0}
+.toggle button{font:inherit;font-weight:700;font-size:14px;border:0;background:none;color:var(--ink);padding:8px 18px;cursor:pointer}
+.toggle button.on{background:var(--ink);color:var(--bg)}
+.proof-row{display:grid;grid-template-columns:1.1fr 1.4fr .8fr;gap:20px;padding:16px 0;border-bottom:1px solid var(--line);align-items:baseline}
+.proof-row .v{font-size:17px}.proof-row .v .now{display:none}.show-now .proof-row .v .now{display:inline}.show-now .proof-row .v .before{display:none}
+.proof-row .big{font-family:var(--head);font-size:30px;color:var(--primary);line-height:1}.proof-row .big small{display:block;font-family:var(--body);font-size:12.5px;color:var(--muted)}
+/* close */
+.close{background:var(--dark);color:var(--on-dark);border:0}
+.close .kicker{color:${C.onDarkAccent || C.accent}}
+.close .lede{color:var(--on-dark);opacity:.9}
+.close .ctas{display:flex;gap:14px;flex-wrap:wrap;margin-top:30px}
+.close a{font-weight:700;text-decoration:none;border-radius:6px;padding:14px 22px}
+.close .go{background:var(--ben);color:#fff}.close .alt{border:1.5px solid color-mix(in srgb,var(--on-dark) 50%,transparent);color:var(--on-dark)}
+.who{display:flex;gap:16px;align-items:center;margin-top:40px}
+.who img{width:64px;height:64px;border-radius:50%;object-fit:cover}
+.who small{display:block;opacity:.75}
+footer{background:var(--dark);color:var(--on-dark);opacity:.96;font-size:12.5px;padding:0 0 40px}
+footer p{opacity:.6;max-width:820px;border-top:1px solid color-mix(in srgb,var(--on-dark) 20%,transparent);padding-top:20px}
+@media (max-width:820px){
+  .sig .sigtxt{display:none}.hero{padding:56px 0 40px}
+  .metrics{grid-template-columns:1fr}
+  section{padding:64px 0}.stage{padding:20px}
+  .ask,.sample-head,.ad-wrap,.two,.rules,.type-row,.plan{grid-template-columns:1fr}
+  .loop{grid-template-columns:1fr 1fr}.metric{grid-template-columns:1fr;gap:2px}
+  .pc-front{grid-template-columns:1fr;padding:18px}.pc-front .img{display:none}
+  .pc-back{grid-template-columns:1fr;padding:16px;font-size:12px}.pc-right{display:none}
+  .postcard .pc-inner{aspect-ratio:4/5}
+  .proof-row{grid-template-columns:1fr}.sig nav a:not(.talk){display:none}
+  .lp-imgs .img{width:90px}
+}
+</style></head><body>
+<header class="sig"><div class="wrap"><span><b>Ben Santiago</b><span class="sigtxt"> · ${esc(d.signature)}</span></span>
+<nav><a href="#samples">Samples</a><a href="#measure">Measurement</a><a href="#plan">90 days</a><a class="talk" href="#talk">Let's talk</a></nav></div></header>
+
+<section class="hero"><div class="wrap">
+  <p class="kicker">${esc(d.hero.eyebrow)}</p>
+  <h1>${hi(d.hero.title)}</h1>
+  <p class="lede">${esc(d.hero.intro)}</p>
+  <div class="meta">${d.hero.meta.map(m => `<div><b>${esc(m[0])}</b>${esc(m[1])}</div>`).join('')}</div>
+</div></section>
+
+${section('asks', d.asks.kicker, d.asks.title, `<p class="lede">${esc(d.asks.intro)}</p><div class="asks">${d.asks.rows.map(r => `<div class="ask"><p>${esc(r[0])}</p><p><span class="arrow">→</span>${esc(r[1])}</p></div>`).join('')}</div>`)}
+
+${section('samples', d.samplesIntro.kicker, d.samplesIntro.title, `<p class="lede">${esc(d.samplesIntro.intro)}</p>` + d.samples.map((s, i) => `
+  <div class="sample" data-kind="${s.kind}">
+    <div class="sample-head"><div><p class="num">SAMPLE ${String(i + 1).padStart(2, '0')}</p><h3>${esc(s.title)}</h3></div><p class="muted">${esc(s.why)}</p></div>
+    <div class="stage">${render[s.kind](s)}</div>
+  </div>`).join(''))}
+
+${section('measure', d.measure.kicker, d.measure.title, `<p class="lede">${esc(d.measure.intro)}</p>
+  <div class="loop">${d.measure.loop.map(x => `<div>${esc(x)}</div>`).join('')}</div>
+  <div class="metrics">${d.measure.metrics.map(m => `<div class="metric"><b>${esc(m[0])}</b><span>${esc(m[1])}</span></div>`).join('')}</div>
+  <p class="note">${esc(d.measure.note)}</p>`)}
+
+${section('plan', d.plan.kicker, d.plan.title, `<p class="lede">${esc(d.plan.intro)}</p>
+  <div class="plan">${d.plan.phases.map(p => `<div class="phase"><div class="days">${esc(p.days)}</div><h4>${esc(p.title)}</h4><p>${esc(p.goal)}</p><ul>${p.items.map(x => `<li>${esc(x)}</li>`).join('')}</ul><p class="more">See the steps +</p></div>`).join('')}</div>`)}
+
+${section('ai', d.ai.kicker, d.ai.title, `<p class="lede">${esc(d.ai.intro)}</p>
+  <div class="two"><div class="card"><h4>${esc(d.ai.helpsTitle || 'Where AI helps')}</h4><ul>${d.ai.helps.map(x => `<li>${esc(x)}</li>`).join('')}</ul></div>
+  <div class="card"><h4>${esc(d.ai.craftTitle || 'Where craft and review win')}</h4><ul>${d.ai.craft.map(x => `<li>${esc(x)}</li>`).join('')}</ul></div></div>`)}
+
+${section('proof', d.proof.kicker, d.proof.title, `<p class="lede">${esc(d.proof.intro)}</p>
+  <div class="toggle"><button class="on" data-v="before">Before</button><button data-v="now">Now</button></div>
+  <div class="proof">${proofRows.map(r => `<div class="proof-row"><b>${esc(r[0])}</b><span class="v"><span class="before">${esc(r[1])}</span><span class="now">${esc(r[2])}</span></span><span class="big">${esc(r[3])}<small>${esc(r[4])}</small></span></div>`).join('')}</div>
+  <p class="fine">${esc(base.impactNote)}. Real numbers from my current role at Point of Rental Software.</p>`)}
+
+<section id="talk" class="close"><div class="wrap">
+  <p class="kicker">${esc(d.cta.kicker)}</p>
+  <h2>${hi(d.cta.title)}</h2>
+  <p class="lede">${esc(d.cta.text)}</p>
+  <div class="ctas"><a class="go" href="mailto:${esc(d.cta.email)}?subject=${encodeURIComponent(d.cta.subject)}">Email me</a><a class="alt" href="https://${esc(d.cta.linkedin)}" target="_blank" rel="noopener">Connect on LinkedIn</a>${d.cta.resume ? `<a class="alt" href="${esc(d.cta.resume)}">Resume (PDF)</a>` : ''}</div>
+  <div class="who">${copyImg('../_template/assets/headshot.jpg') ? '<img src="img/headshot.jpg" alt="Ben Santiago">' : ''}<div><b>Ben Santiago</b><small>${esc(d.cta.who)}</small></div></div>
+</div></section>
+<footer><div class="wrap"><p>${esc(d.disclaimer)}</p></div></footer>
+
+<script>
+document.querySelectorAll('.adset').forEach(set=>{
+  set.querySelectorAll('.tab').forEach(t=>t.onclick=()=>{
+    const i=t.dataset.i;
+    set.querySelectorAll('[data-i]').forEach(el=>el.classList.toggle('on',el.dataset.i===i));
+  });
+});
+document.querySelectorAll('.flip').forEach(b=>b.onclick=()=>b.previousElementSibling.classList.toggle('flipped'));
+document.querySelectorAll('.phase').forEach(p=>p.onclick=()=>p.classList.toggle('open'));
+document.querySelectorAll('.toggle button').forEach(b=>b.onclick=()=>{
+  b.parentNode.querySelectorAll('button').forEach(x=>x.classList.toggle('on',x===b));
+  document.querySelector('#proof').classList.toggle('show-now',b.dataset.v==='now');
+});
+</script>
+</body></html>`;
+fs.writeFileSync(path.join(out, 'index.html'), html);
+
+// Image prompts for Ben to generate, with the file name each one should be saved as.
+if (promptIds.length) {
+  const md = [`# Image prompts: ${B.name}`, '', `Generate in Magnific or Nano Banana, then save each one as \`job-search/${path.basename(dir)}/images/<id>.jpg\` and rebuild.`, '',
+    ...promptIds.map((id, i) => `## Image ${i + 1}: \`${id}\`\n\n${prompts[id]}\n`)].join('\n');
+  fs.writeFileSync(path.join(dir, 'image-prompts.md'), md);
+}
+console.log(`wrote ${out}/index.html`);
+
+// Single-file preview: fonts and images inlined, so it opens anywhere.
+let solo = html.replace(/(url\(|src=")((?:fonts|img)\/[^)"]+)/g, (m, pre, rel) => {
+  const f = path.join(out, rel);
+  if (!fs.existsSync(f)) return m;
+  const ext = path.extname(f).slice(1).toLowerCase();
+  const mime = { woff2: 'font/woff2', svg: 'image/svg+xml', jpg: 'image/jpeg', jpeg: 'image/jpeg', png: 'image/png', webp: 'image/webp' }[ext];
+  return pre + `data:${mime};base64,` + fs.readFileSync(f).toString('base64');
+});
+fs.writeFileSync(path.join(dir, `Ben_Santiago_${path.basename(dir)}_preview.html`), solo);

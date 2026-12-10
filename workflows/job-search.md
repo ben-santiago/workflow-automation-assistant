@@ -26,13 +26,29 @@ update it unless Ben asks for an export.
      and a `gaps` list for Ben.
    - `node job-search/build.js job-search/<slug>` writes the designed resume PDF, the
      plain-text ATS resume and the cover letter PDF.
-   - A roles: `spec.html` → `node job-search/render.js job-search/<slug>/spec.html <out>.pdf`.
-     1-2 pages: how Ben would build their creative system, a 90-day plan, before → now proof.
-     Research the company's public brand first and say when colors aren't verified.
+   - A roles get an interactive **sample-work page** (replaces the spec PDF):
+     1. Brand capture: `node job-search/brand-capture.js <company-url> job-search/<slug>`
+        saves screenshots + `brand/brand.json` (colors, fonts, type sizes, CSS variables).
+        Each new site needs its hosts added to the environment (one approval prompt).
+     2. Write `job-search/<slug>/sample.json` (copy `job-search/point/sample.json`):
+        brand tokens, the posting's asks → what Ben would build, 3-4 samples
+        (kinds: adset, postcard, landing, brandsheet, emails, deck), measurement loop
+        and metrics, 30-60-90, AI helps/craft wins, proof rows from base.json, CTA.
+     3. `node job-search/sample.js job-search/<slug>` writes `page/` (for upload) and a
+        single-file `Ben_Santiago_<slug>_preview.html`, plus `image-prompts.md`.
+     4. Ben generates the images from the prompts, saves them to `<slug>/images/<id>.jpg`,
+        and rebuilds. Missing images show as labeled placeholders.
+     Rules: the whole page wears their brand, but the header signature and the orange
+     "Let's talk" are Ben's; their logo only inside mockups; licensed fonts are swapped for
+     free look-alikes (sample/fonts); every page carries the not-affiliated disclaimer; copy
+     in regulated categories is marked draft pending their legal; metrics are what Ben
+     would track, never promised results. Publishing to gen1creative.com/for/<slug> needs
+     Ben's OK each time. Budget: ~4 hours of Ben's time per company.
+   - Older spec PDFs: `node job-search/render.js job-search/<slug>/spec.html <out>.pdf`.
    - Every render warns if content runs into the footer. Fix it before calling it done.
 4. **Contact (Claude names the title, Ben confirms the person on LinkedIn).**
 5. **Apply (Ben).** Ben submits and tells Claude; Claude moves the role to "applied" on the board with a day-7 due date.
-6. **Follow up.** Day 7: short note. Day 14: send the spec piece. Then mark it cold.
+6. **Follow up.** Day 7: short note. Day 14: send the sample-work page (or spec piece). Then mark it cold.
    Claude drafts each message in `job-search/<slug>/`; Ben sends.
 7. **Update the board only.** One db_write (merge) per change on the board artifact.
    Each role doc holds: company, role, salary, location, fit, priority, stage, dueDate,

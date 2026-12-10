@@ -1,0 +1,185 @@
+{
+  "pageTitle": "Point · Creative Director concept · Ben Santiago",
+  "signature": "Concept work for Point",
+  "brand": {
+    "name": "Point",
+    "logo": "brand/logo-blue.svg",
+    "logoWhite": "brand/logo-white.svg",
+    "colors": {
+      "ink": "#3B3B3B", "primary": "#01679A", "accent": "#F4C65D", "accentInk": "#3B3B3B",
+      "bg": "#FFFFFF", "soft": "#F6F7F9", "pageSoft": "#FAFAFA", "line": "#E0E4EB", "muted": "#707475",
+      "dark": "#36465A", "onDark": "#FFFFFF", "onDarkAccent": "#F4C65D"
+    },
+    "fonts": {
+      "head": { "family": "Newsreader", "fallback": "Georgia,serif", "weight": 300,
+        "files": [{ "file": "newsreader-latin-300-normal.woff2", "weight": 300 }, { "file": "newsreader-latin-400-normal.woff2", "weight": 400 }] },
+      "body": { "family": "DM Sans", "fallback": "system-ui,sans-serif",
+        "files": [{ "file": "dm-sans-latin-400-normal.woff2", "weight": 400 }, { "file": "dm-sans-latin-500-normal.woff2", "weight": 500 }, { "file": "dm-sans-latin-700-normal.woff2", "weight": 700 }] }
+    },
+    "fontNote": "Point uses ITC Century (headlines) and Circular (text). Both are licensed, so this page uses close free matches: Newsreader and DM Sans.",
+    "highlight": "swoosh",
+    "imageShape": "house",
+    "radius": "14px",
+    "buttonRadius": "6px"
+  },
+  "hero": {
+    "eyebrow": "For the Point team · Creative Director",
+    "title": "A first look at Point's *creative engine*.",
+    "intro": "You're hiring your first Creative Director to build the studio, set the quality bar and run creative testing with Growth. Instead of only telling you what I'd do, here's a working sketch: sample creative in Point's style, how I'd test and measure it, and my first 90 days.",
+    "meta": [["Who", "Ben Santiago, Creative Lead"], ["What this is", "Concept work, made for this application"], ["Time to read", "About 3 minutes"]]
+  },
+  "asks": {
+    "kicker": "The role",
+    "title": "What you asked for, and *what I'd build*.",
+    "intro": "Straight from the job description, matched to how I'd answer it.",
+    "rows": [
+      ["Set creative direction across paid social, direct mail, web and brand", "One brand system with channel rules, so a Meta ad, a postcard and a landing page feel like one voice. I run creative across 6 social platforms, email, print, web and events today."],
+      ["Run a creative testing program with Growth Marketing", "A weekly hook-testing loop with a shared learning log, so every test leaves Point smarter. See the loop below."],
+      ["Lead campaign and performance copy with Product Marketing", "A message house and an approved copy bank. Copy clears legal once, then gets reused and tested instead of rewritten."],
+      ["Own the marketing design system and brand standards", "A machine-readable design system, like the one I built in Claude Design and keep version-controlled in GitHub."],
+      ["Scale production through a creative vendor", "Templated briefs, source files and a QA checklist so vendor work comes back near-final, the way my colleagues' work now comes back 95–100% done."],
+      ["Hire and manage the studio", "Clear lanes for your current designer, a visual designer next, then a creative producer, with a weekly studio rhythm."]
+    ]
+  },
+  "samplesIntro": {
+    "kicker": "Samples",
+    "title": "What it could *look like*.",
+    "intro": "Four pieces built around one idea, so you can see the system and not just single ads. All copy is draft and would go through Point's legal and compliance review."
+  },
+  "samples": [
+    {
+      "kind": "adset",
+      "title": "Paid social: one offer, three hooks to test",
+      "why": "Same offer and visual system, three different reasons to stop scrolling. Tap each hook to compare. This is how I'd start the testing program with Growth.",
+      "domain": "point.com",
+      "platform": "Meta feed, 1:1. Each hook also ships in 4:5 and 9:16.",
+      "variants": [
+        { "label": "Hook A · Relief", "hook": "A big expense coming up? Your home may already have the answer.", "headline": "Tap your equity with no monthly payments", "cta": "View my offer", "image": "point-ad-relief",
+          "why": "Leads with the problem. It tests whether homeowners respond to the pain first. The headline carries Point's main HEI difference, which needs its disclosure.",
+          "note": "Concept copy. HEI disclosure placement per Point legal." },
+        { "label": "Hook B · Ownership", "hook": "You built that equity. Put it to work.", "headline": "Renovate, consolidate or just breathe easier", "cta": "View my offer", "image": "point-ad-ownership",
+          "why": "Leads with pride and control. It tests whether an aspirational frame beats a problem frame for this audience." },
+        { "label": "Hook C · Simple first step", "hook": "Curious what your home could unlock? It starts with your address.", "headline": "See your personalized offer", "cta": "View my offer", "image": "point-ad-curious",
+          "why": "Lowers the commitment. It mirrors the address field on point.com, so the ad and the page feel like one step. It tests whether ease beats emotion." }
+      ]
+    },
+    {
+      "kind": "postcard",
+      "title": "Direct mail: the same idea, in the mailbox",
+      "why": "The ownership hook as a 6×9 postcard. Flip it to see how I'd plan the legal disclosure zone and a tracked QR code per test cell, so mail results feed the same learning log as paid social.",
+      "front": { "headline": "Your home has been working hard. *Let it work for you.*", "sub": "Get cash from your home equity, with options built around your plans.", "cta": "View my offer at point.com", "image": "point-mail-front" },
+      "back": {
+        "headline": "Three *simple* steps",
+        "steps": ["Scan the code or visit point.com", "Enter your address to see your offer", "Choose what's right for you"],
+        "qr": "Unique QR + code per test cell, so every response is tracked back to its hook.",
+        "disclosure": "Disclosure zone: reserved for legal-approved copy. Size and placement are locked in the template so it never gets squeezed.",
+        "stamp": "PRSRT STD\nUS POSTAGE",
+        "code": "Cell code: PT-B-01"
+      }
+    },
+    {
+      "kind": "landing",
+      "title": "Landing page: the ad's promise, kept",
+      "why": "When someone taps Hook A, the page they land on repeats the same promise in the same words. Message match is one of the cheapest wins in performance creative.",
+      "url": "point.com/lp/relief",
+      "nav": "How it works",
+      "images": ["point-lp-1", "point-lp-2", "point-lp-3"],
+      "headline": "Tap your home equity. *No monthly payments.*",
+      "sub": "A Home Equity Investment gives you cash today in exchange for a share of your home's future value.",
+      "field": "Enter your home address",
+      "cta": "View my offer",
+      "proof": "Trust badges as published by Point · Disclosures per legal",
+      "match": "Matches Hook A word for word. Hooks B and C each get their own version of this page."
+    },
+    {
+      "kind": "brandsheet",
+      "title": "The system underneath it all",
+      "why": "My read of Point's brand from point.com, turned into rules a designer, a vendor or an AI tool can follow. This is the start of the design system.",
+      "colors": [
+        { "name": "Point Black", "hex": "#3B3B3B", "use": "all text" },
+        { "name": "Point Blue", "hex": "#01679A", "use": "logo, links, key data" },
+        { "name": "Yorange", "hex": "#F4C65D", "use": "CTAs and the swoosh" },
+        { "name": "Accent Blue", "hex": "#4C7794", "use": "secondary details" },
+        { "name": "Soft Gray", "hex": "#F6F7F9", "use": "backgrounds, cards" }
+      ],
+      "type": [
+        { "role": "Display serif (Point uses ITC Century)", "cls": "t-head", "sample": "Build your *future*.", "note": "Light weight, large, sentence case. One idea per headline." },
+        { "role": "Text sans (Point uses Circular)", "cls": "t-body", "sample": "Get cash from your home equity, your way.", "note": "Friendly and plain. Bold only for the number or the key benefit." }
+      ],
+      "keep": [
+        "Warm, real-life photography of homeowners, in house-shaped crops",
+        "One yellow swoosh per layout, under the key phrase",
+        "Point Black for text instead of pure black",
+        "One clear action per piece, usually \"View my offer\"",
+        "A fixed disclosure zone in every template"
+      ],
+      "avoid": [
+        "Stock-looking handshakes, keys and piggy banks",
+        "Rates, amounts or timelines that legal hasn't approved",
+        "More than one highlight per layout",
+        "Pure black, or blue used for body text"
+      ]
+    }
+  ],
+  "measure": {
+    "kicker": "Measurement",
+    "title": "How I'd know it's *working*.",
+    "intro": "Creative is only as good as what it teaches you. Here's the test loop I'd run with Growth and the numbers I'd watch at each step.",
+    "loop": ["Brief from one customer insight", "Make 3 hooks × 2 visuals", "Copy cleared through legal once", "Launch with Growth, fixed budget per cell", "Read results at the agreed threshold", "Scale the winner, log the lesson"],
+    "metrics": [
+      ["Thumb-stop rate", "3-second views ÷ impressions. Is the hook working?"],
+      ["Click-through rate", "Is the promise clear enough to act on?"],
+      ["Cost per offer view", "Address submitted. Does the landing page keep the ad's promise?"],
+      ["Cost per funded deal", "Growth's source of truth. Is it bringing the right homeowners?"],
+      ["Response rate by mail cell", "Tracked QR and codes. Which hook works in the mailbox?"],
+      ["Time to launch", "Brief to live. Is the studio getting faster?"],
+      ["First-pass approval rate", "Brand and legal approvals on the first round. Is the system working?"]
+    ],
+    "note": "Targets get set with Growth in the first 30 days, from Point's real baselines. I won't guess them from the outside."
+  },
+  "plan": {
+    "kicker": "30 · 60 · 90",
+    "title": "My first *90 days*.",
+    "intro": "Listen first, build the system second, scale third. Tap a phase to see the steps.",
+    "phases": [
+      { "days": "30", "title": "Listen and baseline", "goal": "Understand what's working before changing anything.",
+        "items": ["Meet Growth, Product Marketing, Legal and Compliance, and the studio designer", "Audit the last 90 days of creative against its results", "Agree on the metrics, baselines and review rhythm with Growth", "Ship one or two quick wins with the current designer"] },
+      { "days": "60", "title": "Build the system", "goal": "Make on-brand, compliant work the easy default.",
+        "items": ["Design system v1: tokens, templates and channel rules", "First hook-testing cycle live with Growth", "Legal-approved copy bank and a fast review lane", "Vendor brief template and QA checklist"] },
+      { "days": "90", "title": "Scale and hire", "goal": "Turn the system into a studio rhythm.",
+        "items": ["Weekly test cadence and a shared learning log", "First learnings readout for leadership: what changed, why, what's next", "Hiring plan and role brief for a visual designer", "Creative roadmap for the 2027 brand team growth"] }
+    ]
+  },
+  "ai": {
+    "kicker": "AI, with judgment",
+    "title": "Where AI helps, and where it *doesn't*.",
+    "intro": "I use AI every day to make more and wait less. In a regulated category, the rules for where it stops matter as much as the speed.",
+    "helps": ["Turning one approved concept into sizes and variants", "Building layouts from the design system's templates", "Image concepts and consistent visual styles", "Production ops: data matching, resizing, file prep"],
+    "craft": ["The idea and the hook", "Final type, image and layout choices", "Every claim, rate and disclosure: approved copy is pasted in, never regenerated", "Anything a regulator or a homeowner will read closely"]
+  },
+  "proof": {
+    "kicker": "Proof",
+    "title": "What this looks like *in practice*.",
+    "intro": "Real before-and-now numbers from systems I built in my current role. Toggle to compare.",
+    "rows": [5, 3, 4, 1, 6]
+  },
+  "cta": {
+    "kicker": "Next step",
+    "title": "Let's *talk it through*.",
+    "text": "This is a sketch from the outside. I'd love to hear where Point's creative is today and pressure-test this plan with you in person.",
+    "email": "ben@gen1creative.com",
+    "subject": "Point Creative Director: let's talk",
+    "linkedin": "linkedin.com/in/ben-santiago",
+    "who": "Creative Lead · AI Creative Systems · Fort Worth, TX"
+  },
+  "disclaimer": "Concept work by Ben Santiago to show how I'd approach the Creative Director role. Not affiliated with or approved by Point. Point's name, logo and brand elements belong to Point and appear only inside sample mockups. All copy is draft and would go through Point's legal and compliance review. No numbers on this page are Point's results. Fonts are close free matches to Point's licensed typefaces.",
+  "imagePrompts": {
+    "point-ad-relief": "Warm natural-light lifestyle photo, square. A homeowner in their late 50s at a kitchen table with paperwork and a mug, looking relieved and calm, soft smile. Cozy, lived-in American home, warm yellow and soft blue tones. Real, unposed, documentary feel. No text, no logos, no visible money.",
+    "point-ad-ownership": "Warm lifestyle photo, square. A couple in their 40s painting a wall in their own home mid-renovation, laughing, drop cloths and a ladder, afternoon sun. Warm yellows, soft blues. Candid, real, not glossy. No text or logos.",
+    "point-ad-curious": "Warm lifestyle photo, square. A woman in her 60s on her front porch with a tablet, smiling at the screen, a dog at her feet, a well-kept modest suburban home behind her. Golden hour. Candid and real. No text or logos, screen not legible.",
+    "point-mail-front": "Warm lifestyle photo, portrait 4:5. A multigenerational family sharing a meal on a back patio under string lights, everyone mid-laugh. Warm yellows and soft blues, natural light, real and unposed. No text or logos.",
+    "point-lp-1": "Portrait 4:5 lifestyle photo. Retired man gardening in his backyard, sun hat, content expression. Warm, natural, candid.",
+    "point-lp-2": "Portrait 4:5 lifestyle photo. Young family at a kitchen island, parent helping a child with homework, warm evening light. Candid.",
+    "point-lp-3": "Portrait 4:5 lifestyle photo. Couple in their 50s dancing in their living room, playful, bright daylight. Candid."
+  }
+}

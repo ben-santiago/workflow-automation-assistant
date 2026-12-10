@@ -1,0 +1,207 @@
+{
+  "title": "Point — Get cash from your home with a Home Equity Investment",
+  "backgroundsByArea": [
+    {
+      "value": "#FFFFFF",
+      "weight": 3674794
+    },
+    {
+      "value": "#F5F5F5",
+      "weight": 3665138
+    },
+    {
+      "value": "#FAFAFA",
+      "weight": 2996358
+    },
+    {
+      "value": "#FAFBFC",
+      "weight": 1558958
+    },
+    {
+      "value": "#F4C65D",
+      "weight": 107765
+    },
+    {
+      "value": "#F4C65E",
+      "weight": 7594
+    },
+    {
+      "value": "#F6F7F9",
+      "weight": 4279
+    }
+  ],
+  "textColors": [
+    {
+      "value": "#3B3B3B",
+      "weight": 580
+    },
+    {
+      "value": "#999999",
+      "weight": 104
+    },
+    {
+      "value": "#000000",
+      "weight": 29
+    },
+    {
+      "value": "#FFFFFF",
+      "weight": 4
+    },
+    {
+      "value": "#444444",
+      "weight": 2
+    },
+    {
+      "value": "#4C7794",
+      "weight": 2
+    },
+    {
+      "value": "#2B6697",
+      "weight": 1
+    },
+    {
+      "value": "#01679A",
+      "weight": 1
+    }
+  ],
+  "fontsByUse": [
+    {
+      "value": "Circular",
+      "weight": 699
+    },
+    {
+      "value": "ITC Century",
+      "weight": 20
+    },
+    {
+      "value": "Lora",
+      "weight": 4
+    }
+  ],
+  "typeRoles": {
+    "a": {
+      "font": "Circular",
+      "weight": "400",
+      "size": "16px",
+      "color": "#3B3B3B",
+      "bg": null
+    },
+    "other": {
+      "font": "Circular",
+      "weight": "500",
+      "size": "16px",
+      "color": "#3B3B3B",
+      "bg": null
+    },
+    "button": {
+      "font": "Circular",
+      "weight": "700",
+      "size": "16px",
+      "color": "#3B3B3B",
+      "bg": "#F6F7F9"
+    },
+    "h1": {
+      "font": "ITC Century",
+      "weight": "300",
+      "size": "67.2px",
+      "color": "#3B3B3B",
+      "bg": null
+    },
+    "p": {
+      "font": "Circular",
+      "weight": "400",
+      "size": "18px",
+      "color": "#3B3B3B",
+      "bg": null
+    },
+    "h2": {
+      "font": "ITC Century",
+      "weight": "400",
+      "size": "40px",
+      "color": "#3B3B3B",
+      "bg": null
+    },
+    "h3": {
+      "font": "Circular",
+      "weight": "700",
+      "size": "20px",
+      "color": "#3B3B3B",
+      "bg": null
+    },
+    "li": {
+      "font": "Circular",
+      "weight": "600",
+      "size": "16.8px",
+      "color": "#3B3B3B",
+      "bg": null
+    }
+  },
+  "cssVariables": {
+    "--neutral--pointblack": "#3b3b3b",
+    "--blue--pointblue": "#01679a",
+    "--input--border-color--empty--default<deleted|variable-dbf6c069>": "#70747533",
+    "--ui--line-color-white": "#c3c7cc1f",
+    "--yorange--yorange": "#f4c65d",
+    "--button--background-color--primary--hover<deleted|variable-5471d197>": "#f1b937",
+    "--blue--purpleblue5": "#4e6383",
+    "--blue--purpleblue4": "#617798",
+    "--neutral--graylight1": "#fafafa",
+    "--neutral--gray1": "#dee1e3",
+    "--ui--line-color-default": "#676a6b29",
+    "--button--background-color--dark--hover<deleted|variable-c7f52b82>": "#333",
+    "--blue--purpleblue3": "#6e83a6",
+    "--neutral--gray0": "#f9fafc",
+    "--blue--purpleblue6": "#415471",
+    "--neutral--lightestaccessiblegray": "#00000094",
+    "--input--text-color--filled--default<deleted|variable-1d8efdf4>": "#444",
+    "--blue--purpleblue7": "#36465a",
+    "--point-purple<deleted|variable-d6c9a3cf>": "#3f4d64",
+    "--neutral--gray2": "#e0e4eb",
+    "--button--text-color--bordered<deleted|variable-5483bbd8>": "#2b6697",
+    "--dropshadow-color<deleted|variable-309c7b3f>": "#7074754d",
+    "--blue--accentblue": "#4c7794",
+    "--button--border-color--tertiary<deleted|variable-81b4ab5d>": "#70747529",
+    "--text-highlight-color<deleted|variable-9f67f5a1>": "#01669826",
+    "--blue--accentblue2": "#859bbc",
+    "--neutral--gray3": "#999",
+    "--neutral--pointblackhover": "#333",
+    "--input--border-color--filled--default<deleted|variable-297254f0>": "#70747533",
+    "--neutral--gray4": "#707475",
+    "--statuses--success<deleted|variable-8e7a2d44>": "#b5c7a8",
+    "--blue--purpleblue2": "#8e9eb8",
+    "--accessible-components-dodger-blue<deleted|variable-61ffd3d7>": "#1378d1",
+    "--yorange--darkyorange1": "#efb343",
+    "--blue--green": "#3b5752",
+    "--statuses--red<deleted|variable-81b8e4dd>": "#c05454",
+    "--ui--red": "#c05454",
+    "--_text-size---root-font--body-font-size": "1rem",
+    "--_navigation---nav--primary-bg-hover": "#f1b937",
+    "--_navigation---nav--secondary-bg": "#f6f7f9",
+    "--_navigation---nav--secondary-bg-hover": "#ebebeb",
+    "--yorange--darkyorange2": "#eaa131",
+    "--ui--disabled-input": "#b4ae9cbf"
+  },
+  "loadedFontFaces": [
+    "webflow-icons 400 loaded",
+    "Lora 600 unloaded",
+    "Lora 700 unloaded",
+    "ITC Century 400 loaded",
+    "Circular 900 unloaded",
+    "Circular 700 loaded",
+    "Circular 500 loaded",
+    "Lora 500 unloaded",
+    "Lora 400 loaded",
+    "Lora 500 loaded",
+    "Lora 400 unloaded",
+    "Circular 700 unloaded",
+    "Circular 500 unloaded",
+    "Circular 400 loaded"
+  ],
+  "logo": [
+    "https://cdn.prod.website-files.com/62fb9110be019f3cf956c118/65ca8f4f968f2f9be7e0a43a_d3caba92a2432dca7bc983f08ab27014_Point-Logo-White.svg",
+    "https://cdn.prod.website-files.com/62fb9110be019f3cf956c118/65ca8f4f968f2f9be7e0a43c_3343f31b39739450f9038b78a03bef94_Point-Logo-Blue.svg",
+    "https://cdn.prod.website-files.com/62ffb3f82edebf72c822cc5b/68c99d193eeea321a1a76f92_pub%3DNYT.svg"
+  ],
+  "url": "https://point.com",
+  "capturedAt": "2026-12-10T23:18:50.526Z"
+}

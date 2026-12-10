@@ -9,7 +9,10 @@
 1. **Find (Claude).** Search for Creative Director, AI Creative Director, Head of Creative,
    Director of Brand/Creative, and Principal roles. Keep a role if the top of its posted base
    range is $150K+ (no posted salary = "unknown", kept). Remote US, or hybrid/on-site DFW.
-   Score fit 0-100 and give an A/B/C priority, same as earlier rows. Add rows to the Sheet's
+   Score fit 0-100 and give an A/B/C priority, same as earlier rows.
+   **Fit floor: 70.** Anything scored under 70 is marked "Scrapped (<70)" in the Sheet
+   and Closed on the board (Ben's rule, Dec 10). Roles below the pay floor are marked
+   "Below pay floor". Add rows to the Sheet's
    Opportunities tab with "Date Found".
    - Limits: LinkedIn and most company sites are blocked from this environment, so the search
      runs through web search and job aggregators. Ben's LinkedIn alerts cover the gaps.

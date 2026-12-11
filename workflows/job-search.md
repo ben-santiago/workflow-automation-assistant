@@ -27,9 +27,10 @@ update it unless Ben asks for an export.
    - `node job-search/build.js job-search/<slug>` writes the designed resume PDF, the
      plain-text ATS resume and the cover letter PDF.
    - Every resume and cover letter for a role with a sample page gets a QR code + "See the
-     curated portfolio for this role" (default URL gen1creative.com/for/<slug>; override
-     with `"portfolio": {"url": ...}` in content.json). The ATS text gets the URL as a line.
-     The page must be live at that URL before Ben submits. Resumes stay in Ben's own brand;
+     curated portfolio for this role". The QR goes to the sample page's Claude artifact link:
+     set `"portfolio": {"url": "<artifact link>", "display": "<short link>"}` in content.json
+     (display is optional text; the QR always uses the artifact link). The ATS text gets the
+     URL as a line. Ben shares the artifact (anyone with the link) before he submits. Resumes stay in Ben's own brand;
      only the sample page takes on the company's brand.
    - A roles get an interactive **sample-work page** (replaces the spec PDF):
      1. Brand capture: `node job-search/brand-capture.js <company-url> job-search/<slug>`
@@ -47,8 +48,8 @@ update it unless Ben asks for an export.
      "Let's talk" are Ben's; their logo only inside mockups; licensed fonts are swapped for
      free look-alikes (sample/fonts); every page carries the not-affiliated disclaimer; copy
      in regulated categories is marked draft pending their legal; metrics are what Ben
-     would track, never promised results. Publishing to gen1creative.com/for/<slug> needs
-     Ben's OK each time. Budget: ~4 hours of Ben's time per company.
+     would track, never promised results. Claude publishes the page as a private artifact;
+     Ben switches it to "anyone with the link" himself when it's ready. Budget: ~4 hours of Ben's time per company.
    - Older spec PDFs: `node job-search/render.js job-search/<slug>/spec.html <out>.pdf`.
    - Every render warns if content runs into the footer. Fix it before calling it done.
    - No orphans or widows, anywhere (Ben's rule). `job-search/textcheck.js` glues the last two

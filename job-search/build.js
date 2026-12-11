@@ -10,9 +10,10 @@
 //   "impactPick": ["email","decks",...]   choose sidebar stats from impactBank
 //   "jobBullets": { "0": [...] }           replace one job's bullets (0 = newest)
 //   "coverLetter": { to, greeting, paragraphs, signoff }
-//   "portfolio": { url, label }            QR code to the role's sample-work page.
-//     If the folder has a sample.json and no portfolio is set, the URL defaults to
-//     https://gen1creative.com/for/<slug>. "portfolio": false turns it off.
+//   "portfolio": { url, display, label }   QR code to the role's sample-work page.
+//     url: the published Claude artifact link (shared: anyone with the link).
+//     display: optional short link shown as text (the QR always uses url).
+//     Required when the folder has a sample.json. "portfolio": false turns it off.
 // Rule: tailoring reorders and re-emphasizes; it never adds facts that are not
 // in base.json. Gaps go in content.json "gaps" for Ben, not on the page.
 
@@ -45,7 +46,8 @@ const slugName = path.basename(dir);
 let portfolio = over.portfolio;
 if (portfolio === undefined && fs.existsSync(path.join(dir, 'sample.json'))) portfolio = {};
 if (portfolio) {
-  portfolio = { url: `https://gen1creative.com/for/${slugName}`, label: 'See the curated portfolio for this role', ...portfolio };
+  if (!portfolio.url) { console.error(`ERROR ${slugName}: set "portfolio": {"url": "<artifact link>"} in content.json (publish the sample page first)`); process.exit(1); }
+  portfolio = { label: 'See the curated portfolio for this role', ...portfolio };
 }
 const qrSvg = url => {
   const m = require('qrcode').create(url, { errorCorrectionLevel: 'M' }).modules;
@@ -53,8 +55,8 @@ const qrSvg = url => {
   for (let y = 0; y < m.size; y++) for (let x = 0; x < m.size; x++) if (m.data[y * m.size + x]) p += `M${x} ${y}h1v1h-1z`;
   return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="-1 -1 ${m.size + 2} ${m.size + 2}" shape-rendering="crispEdges"><rect x="-1" y="-1" width="${m.size + 2}" height="${m.size + 2}" fill="#fff"/><path d="${p}" fill="#1d1d1b"/></svg>`;
 };
-if (portfolio) console.log('QR code ->', portfolio.url, '(must be live before you submit)');
-const qrBlock = cls => portfolio ? `<div class="${cls}"><div class="qr">${qrSvg(portfolio.url)}</div><div><b>${esc(portfolio.label)}</b><span>${esc(portfolio.url.replace(/^https?:\/\//, '')).replace('.com/', '.com/<wbr>')}</span></div></div>` : '';
+if (portfolio) console.log('QR code ->', portfolio.url, '(share the artifact: anyone with the link)');
+const qrBlock = cls => portfolio ? `<div class="${cls}"><div class="qr">${qrSvg(portfolio.url)}</div><div><b>${esc(portfolio.label)}</b><span>${esc((portfolio.display || portfolio.url).replace(/^https?:\/\//, '')).replace(/\//g, '/<wbr>')}</span></div></div>` : '';
 
 const esc = s => textcheck.tie(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
 const assets = path.join(TEMPLATE, 'assets');
@@ -75,7 +77,7 @@ body{font-family:Inter,sans-serif;color:var(--body);font-size:9.3pt;line-height:
 .qrside{margin-top:auto;padding-bottom:0;display:flex;gap:9pt;align-items:center;border-top:1.6pt solid var(--orange);padding-top:10pt;margin-bottom:-.05in}
 .qrside .qr,.qrletter .qr{width:.78in;height:.78in;flex:none}.qr svg{width:100%;height:100%;display:block}
 .qrside b,.qrletter b{display:block;font-family:Poppins;font-weight:600;font-size:9pt;line-height:1.25;color:var(--ink)}
-.qrside span,.qrletter span{display:block;font-size:7.8pt;color:var(--muted);margin-top:3pt;word-break:normal}
+.qrside span,.qrletter span{display:block;font-size:7.8pt;color:var(--muted);margin-top:3pt;overflow-wrap:anywhere}
 .qrletter{display:flex;gap:10pt;align-items:center;margin-top:20pt;padding-top:12pt;border-top:1pt solid var(--rule);max-width:3.6in}
 .main{flex:1;padding:.52in .55in .9in .39in;position:relative}
 .h,.job h3,.big,.lbl,h1,h2,.sys h4{font-family:Poppins,sans-serif}

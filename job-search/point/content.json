@@ -4,7 +4,12 @@
   "source": "LinkedIn posting screenshot, Dec 10 2026",
   "headline": "Creative Lead · Brand + Campaign Creative · AI Systems",
   "summary": "I'm a creative lead who builds the studio behind the work. I run creative for two B2B SaaS brands across brand, paid and organic social, email, print and digital ads, web and events, and I set the quality bar for all of it. Over the past year I rebuilt production around a machine-readable design system, self-serve templates and AI pipelines. Ad sets went from about 2 days to 1–2 hours, and colleagues now produce on-brand one-pagers, emails and slides that come back 95–100% done. I'm hands-on in design, copy, photo and video, and I decide where AI helps and where craft and human review have to win.",
-  "impactPick": ["adsets", "carousels", "email", "selfserve"],
+  "impactPick": [
+    "adsets",
+    "carousels",
+    "email",
+    "selfserve"
+  ],
   "includeSystemsPage": false,
   "jobBullets": {
     "0": [
@@ -35,5 +40,8 @@
     "Regulated category (financial services/insurance, legal review): none on record.",
     "Direct mail: you've done print, not direct mail specifically.",
     "Managing agencies/production partners: none on record. Ask yourself if any vendor work counts."
-  ]
+  ],
+  "portfolio": {
+    "url": "https://claude.ai/artifact/KN4xVVTgLyFEaZvRkyRixR"
+  }
 }

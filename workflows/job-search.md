@@ -18,6 +18,11 @@ update it unless Ben asks for an export.
    **Fit floor: 70.** Anything scored under 70 is set to Closed on the board (Ben's rule, Dec 10). Roles below the pay floor are marked
    "Below pay floor". Add each role to the board
    (stage "found").
+   **Design headroom (Ben, Dec 11).** Rate how much the company's site and work could use
+   Ben's help: High (dated or inconsistent), Medium (good base, gaps in system/consistency),
+   Low (already excellent). Write it in `designHeadroom` with a one-to-two-line `designNote`,
+   and say when it's rated from the posting because the site couldn't be opened. Low is not a
+   reject: pitch enhancement and scale (systems, AI production) instead of repair.
    - Limits: LinkedIn and most company sites are blocked from this environment, so the search
      runs through web search and job aggregators. Ben's LinkedIn alerts cover the gaps.
 2. **Pick 3 (Ben).** Choose the week's strongest A roles. Claude moves them to "building" on the board.

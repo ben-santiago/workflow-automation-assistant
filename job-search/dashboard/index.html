@@ -52,6 +52,9 @@ h2{font-size:22px;color:var(--ink);margin:0 0 14px;font-weight:600}
 .tag.A{background:var(--or);color:#1d1d1b;border-color:var(--or)}
 .facts{display:flex;flex-wrap:wrap;gap:4px 14px;font-size:13px;color:var(--muted);margin:8px 0 0}
 .facts span{white-space:nowrap}
+.hd b{font-weight:600}.hd i{display:inline-block;width:8px;height:8px;border-radius:50%;margin-right:5px;vertical-align:1px;background:var(--line)}
+.hd.High i{background:#2e9e5b}.hd.Medium i{background:#e0a422}.hd.Low i{background:#9a9a9a}
+p,li,h3,h4{text-wrap:pretty}
 .next{margin:10px 0 0;font-size:14px;color:var(--ink)}
 .next b{font-weight:600}
 .bar{height:8px;background:var(--soft2);margin:12px 0 4px;position:relative}
@@ -192,7 +195,7 @@ function card(r){
   const links=[[r.link,"Posting"],[r.apply,"Apply"],[r.contactUrl,"Contact"]].filter(([u])=>safeUrl(u)).map(([u,l])=>`<a href="${safeUrl(u)}" target="_blank" rel="noopener">${l}</a>`).join("");
   return `<article class="card${ACTIVE.has(r.stage)?"":" closed"}" data-id="${esc(r.id)}">
   <div class="top"><div><h3>${esc(r.company)}</h3><p class="role">${esc(r.role)}</p></div><span class="tag ${r.priority==="A"?"A":""}">${esc(r.priority||"–")}${r.fit?" · "+esc(r.fit):""}</span></div>
-  <div class="facts"><span>${esc(stage)}</span>${r.salary?`<span>${esc(r.salary)}</span>`:""}${r.location?`<span>${esc(r.location)}</span>`:""}</div>
+  <div class="facts"><span>${esc(stage)}</span>${r.salary?`<span>${esc(r.salary)}</span>`:""}${r.location?`<span>${esc(r.location)}</span>`:""}${r.designHeadroom?`<span class="hd ${esc(r.designHeadroom)}" title="How much their site and work could use your help"><i></i>Design headroom: <b>${esc(r.designHeadroom)}</b></span>`:""}</div>
   ${r.stage==="closed"&&r.closedReason?`<p class="next closedwhy"><b>Closed:</b> ${esc(r.closedReason)}${r.closedNote?` · ${esc(r.closedNote)}`:""}${r.closedAt?` <span class="src">(${esc(r.closedAt)})</span>`:""}</p>`:(r.nextStep?`<p class="next"><b>Next:</b> ${esc(r.nextStep)}</p>`:"")}
   <div class="bar" aria-hidden="true"><i style="width:${pct}%"></i></div><span class="prog">${n} of ${st.length} steps done</span>
   ${reach(r)}
@@ -232,12 +235,13 @@ async function act(kind,id){
 
 function reach(r){
   const cs=Array.isArray(r.contacts)?r.contacts:[];
-  if(!cs.length&&!r.firstMessage&&!r.positioning)return "";
+  if(!cs.length&&!r.firstMessage&&!r.positioning&&!r.designNote)return "";
   const who=cs.map(c=>`<li class="who"><b>${esc(c.name||c.title)}</b>${c.name&&c.title?", "+esc(c.title):""}${c.why?` · ${esc(c.why)}`:""}${c.source?` <span class="src">(${esc(c.source)})</span>`:""}</li>`).join("");
   return `<details class="rd"><summary>Reach out</summary><div class="reach">
     ${who?`<h4>Who</h4><ul>${who}</ul>`:""}
     ${r.touchpoint?`<h4>Touchpoint</h4><p>${esc(r.touchpoint)}</p>`:""}
     ${r.positioning?`<h4>How you fit, and the gaps</h4><p>${esc(r.positioning)}</p>`:""}
+    ${r.designNote?`<h4>Design headroom${r.designHeadroom?": "+esc(r.designHeadroom):""}</h4><p>${esc(r.designNote)}</p>`:""}
     ${r.firstMessage?`<h4>First message</h4><div class="msg" id="m-${esc(r.id)}">${esc(r.firstMessage)}</div><button class="copy" data-copy="${esc(r.id)}">Copy message</button>`:""}
   </div></details>`;
 }

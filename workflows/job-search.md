@@ -32,9 +32,9 @@ update it unless Ben asks for an export.
    - `node job-search/build.js job-search/<slug>` writes the designed resume PDF, the
      plain-text ATS resume and the cover letter PDF.
    - Every resume and cover letter for a role with a sample page gets a QR code + "See the
-     curated portfolio for this role". The QR goes to the sample page's Claude artifact link:
-     set `"portfolio": {"url": "<artifact link>", "display": "<short link>"}` in content.json
-     (the QR always uses the artifact link). If display is missing, the build creates
+     curated portfolio for this role". Set `"portfolio": {"url": "<artifact link>",
+     "display": "<short link>"}` in content.json. The QR and the printed text both use the
+     short link (it redirects to the artifact), so a scan and a typed link behave the same. If display is missing, the build creates
      ben-santiago.s.gy/<slug> through Short.io (`job-search/shortlink.js`) and saves it.
      The Short.io key is a network secret on the cloud environment (host api.short.io),
      never in the repo or chat. The ATS text gets the

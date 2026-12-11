@@ -16,12 +16,35 @@ const fs = require('fs'), path = require('path');
   const browser = await chromium.launch();
   const p = await browser.newPage({ viewport: { width: size + 200, height: size + 200 }, deviceScaleFactor: 1 });
   await p.goto('file://' + page);
+  // Postcard faces at print resolution (3x the on-page size, ~2280x1520), saved to ads/ and
+  // to images/ so the page's photo mockup can use them on the next build.
+  if (await p.$('.pc-front')) {
+    const pp = await browser.newPage({ viewport: { width: 1280, height: 900 }, deviceScaleFactor: 3 });
+    for (const face of ['front', 'back']) {
+      await pp.goto('file://' + page);
+      await pp.evaluate(face => {
+        const src = document.querySelector('.pc-' + face), r = src.getBoundingClientRect();
+        const el = src.cloneNode(true);
+        el.style.cssText = `position:relative;transform:none;width:${r.width}px;height:${r.height}px;border-radius:0;box-shadow:none`;
+        document.body.innerHTML = ''; document.body.style.margin = '0'; document.body.appendChild(el);
+      }, face);
+      await pp.evaluate(() => document.fonts.ready);
+      const f = path.join(out, `mail-${face}.png`);
+      await (await pp.$('.pc-face')).screenshot({ path: f });
+      // Mockup copy as JPG so the page build can shrink it; the PNG in ads/ is the print master.
+      require('child_process').execFileSync('python3', ['-I', '-c', 'import sys;from PIL import Image;Image.open(sys.argv[1]).convert("RGB").save(sys.argv[2],quality=90)', f, path.join(dir, 'images', `${slug}-mail-print-${face}.jpg`)]);
+      console.log('wrote', path.relative(process.cwd(), f));
+    }
+    await pp.close();
+  }
   const ids = await p.$$eval('.img.cr', els => els.map(e => e.dataset.id));
   for (const id of ids) {
     await p.goto('file://' + page);
     await p.evaluate(([id, size]) => {
       const el = document.querySelector(`.img.cr[data-id="${id}"]`).cloneNode(true);
-      el.style.cssText = `width:${size}px;height:${size}px;margin:0;border-radius:0;aspect-ratio:auto`;
+      const r = document.querySelector(`.img.cr[data-id="${id}"]`).getBoundingClientRect();
+      const h = r.width ? Math.round(size * r.height / r.width) : size;
+      el.style.cssText = `width:${size}px;height:${h}px;margin:0;border-radius:0;aspect-ratio:auto`;
       document.body.innerHTML = '';
       document.body.style.cssText = 'margin:0;background:#fff';
       document.body.appendChild(el);

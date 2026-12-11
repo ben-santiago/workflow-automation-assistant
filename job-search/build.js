@@ -12,7 +12,7 @@
 //   "coverLetter": { to, greeting, paragraphs, signoff }
 //   "portfolio": { url, display, label }   QR code to the role's sample-work page.
 //     url: the published Claude artifact link (shared: anyone with the link).
-//     display: short link shown as text (the QR always uses url). If missing, the
+//     display: short link shown as text and encoded in the QR. If missing, the
 //     build creates ben-santiago.s.gy/<slug> via shortlink.js and saves it here.
 //     "short": false skips that.
 //     Required when the folder has a sample.json. "portfolio": false turns it off.
@@ -50,7 +50,7 @@ if (portfolio === undefined && fs.existsSync(path.join(dir, 'sample.json'))) por
 if (portfolio) {
   if (!portfolio.url) { console.error(`ERROR ${slugName}: set "portfolio": {"url": "<artifact link>"} in content.json (publish the sample page first)`); process.exit(1); }
   portfolio = { label: 'See the curated portfolio for this role', ...portfolio };
-  // Short link for the printed text (QR still uses the artifact link). Created once
+  // Short link for the printed text and the QR (both go through it). Created once
   // via Short.io, then saved in content.json so later builds reuse it.
   if (!portfolio.display && portfolio.short !== false) {
     try {
@@ -69,8 +69,9 @@ const qrSvg = url => {
   for (let y = 0; y < m.size; y++) for (let x = 0; x < m.size; x++) if (m.data[y * m.size + x]) p += `M${x} ${y}h1v1h-1z`;
   return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="-1 -1 ${m.size + 2} ${m.size + 2}" shape-rendering="crispEdges"><rect x="-1" y="-1" width="${m.size + 2}" height="${m.size + 2}" fill="#fff"/><path d="${p}" fill="#1d1d1b"/></svg>`;
 };
-if (portfolio) console.log('QR code ->', portfolio.url, '(share the artifact: anyone with the link)');
-const qrBlock = cls => portfolio ? `<div class="${cls}"><div class="qr">${qrSvg(portfolio.url)}</div><div><b>${esc(portfolio.label)}</b><span>${esc((portfolio.display || portfolio.url).replace(/^https?:\/\//, '')).replace(/\//g, '/<wbr>')}</span></div></div>` : '';
+const qrUrl = portfolio && (portfolio.display || portfolio.url);
+if (portfolio) console.log('QR code ->', qrUrl, '(share the artifact: anyone with the link)');
+const qrBlock = cls => portfolio ? `<div class="${cls}"><div class="qr">${qrSvg(qrUrl)}</div><div><b>${esc(portfolio.label)}</b><span>${esc((portfolio.display || portfolio.url).replace(/^https?:\/\//, '')).replace(/\//g, '/<wbr>')}</span></div></div>` : '';
 
 const esc = s => textcheck.tie(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
 const assets = path.join(TEMPLATE, 'assets');

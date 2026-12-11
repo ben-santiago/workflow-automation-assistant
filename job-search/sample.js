@@ -51,23 +51,46 @@ const promptIds = Object.keys(prompts);
 // An image slot: the real image if Ben has made it, else a labeled placeholder.
 const img = (id, cls = '', cr = null) => {
   const file = prompts[id] && copyImg(`images/${id}.jpg`) || copyImg(`images/${id}.png`) || copyImg(`images/${id}.webp`);
-  if (file) return `<div class="img ${cls}${cr ? ' cr' : ''}" data-id="${esc(id)}"><img src="${file}" alt="">${creative(cr)}</div>`;
+  if (file) return `<div class="img ${cls}${cr ? ' cr' : ''}${cr && cr.bg ? ' framed' : ''}" data-id="${esc(id)}"${cr && cr.bg ? ` style="background:${cr.bg}"` : ''}><img src="${file}" alt=""${cr && cr.imgPos ? ` style="object-position:${cr.imgPos}"` : ''}>${creative(cr, file)}</div>`;
   const n = promptIds.indexOf(id) + 1;
   return `<div class="img ${cls} ph"><span>Image ${n || ++promptNo}<br><small>${esc(id)}</small></span></div>`;
 };
 // Creative layer: brand type, labels and glass UI cards set over an image as live HTML,
 // so the image model never draws text. Sized in container units (cqw), so the same markup
 // renders in the page and as a 1080px export (ads.js).
-const creative = (c) => {
+const qrSvg = url => {
+  const m = require('qrcode').create(url, { errorCorrectionLevel: 'M' }).modules;
+  let p = '';
+  for (let y = 0; y < m.size; y++) for (let x = 0; x < m.size; x++) if (m.data[y * m.size + x]) p += `M${x} ${y}h1v1h-1z`;
+  return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="-1 -1 ${m.size + 2} ${m.size + 2}" shape-rendering="crispEdges"><rect x="-1" y="-1" width="${m.size + 2}" height="${m.size + 2}" fill="#fff"/><path d="${p}" fill="currentColor"/></svg>`;
+};
+// Photo mockup: printed faces (exported by ads.js as images/<id>.png) mapped onto blank
+// cards in a generated scene, multiplied so the scene's light and shadow show through.
+const mockup = m => {
+  if (!m) return '';
+  const scene = fileFor(m.scene);
+  if (!scene) return '';
+  const faces = (m.faces || []).map(f => { const src = fileFor(f.img); return src ? `<span class="cr-quad mock-face" data-quad="${f.quad.flat().join(',')}"><img src="${src}" alt=""></span>` : ''; }).join('');
+  return `<figure class="mock"><div class="img cr mockimg" data-id="${esc(m.id || 'mockup')}" style="aspect-ratio:${m.ratio || '3/2'}"><img src="${scene}" alt="">${faces}</div>${m.caption ? `<figcaption>${esc(m.caption)}</figcaption>` : ''}</figure>`;
+};
+const fileFor = id => id && (copyImg(`images/${id}.jpg`) || copyImg(`images/${id}.png`) || copyImg(`images/${id}.webp`));
+const creative = (c, file) => {
   if (!c) return '';
-  const copy = c.title ? `<div class="cr-copy cr-${c.pos || 'tl'}" style="${c.width ? `max-width:${c.width}%` : ''}">${c.kicker ? `<small>${esc(c.kicker)}</small>` : ''}<h5>${hi(c.title)}</h5>${c.sub ? `<p>${esc(c.sub)}</p>` : ''}</div>` : '';
+  const field = c.field ? `<div class="cr-field"><span>${esc(c.field.placeholder)}</span><b>${esc(c.field.cta)}</b></div>` : '';
+  const cta = c.cta ? `<span class="cr-cta">${esc(c.cta)}</span>` : '';
+  const copy = c.title ? `<div class="cr-copy cr-${c.pos || 'tl'}" style="${c.width ? `max-width:${c.width}%` : ''}">${c.kicker ? `<small>${esc(c.kicker)}</small>` : ''}<h5>${c.title.split('\n').map(hi).join('<br>')}</h5>${c.sub ? `<p>${esc(c.sub)}</p>` : ''}${field}${cta}</div>` : '';
   const labels = (c.labels || []).map(l => l.quad
     ? `<span class="cr-quad" data-quad="${l.quad.flat().join(',')}"><span style="top:${(l.v ?? .5) * 100}%">${esc(l.t)}</span></span>`
     : `<span class="cr-label" style="left:${l.x}%;top:${l.y}%">${esc(l.t)}</span>`).join('');
   const k = c.card;
   const card = k ? `<div class="cr-card" style="left:${k.x}%;top:${k.y}%;width:${k.w || 40}%">${k.eyebrow ? `<small>${esc(k.eyebrow)}</small>` : ''}${k.title ? `<b>${esc(k.title)}</b>` : ''}${k.text ? `<p>${esc(k.text)}</p>` : ''}${k.actions ? `<div class="cr-acts">${k.actions.map((a, i) => `<span class="${i ? 'ghost' : 'go'}">${esc(a)}</span>`).join('')}</div>` : ''}</div>` : '';
-  const mark = c.logo && logoWhite ? `<img class="cr-logo cr-logo-${c.logo}" src="${logoWhite}" alt="${esc(B.name)}">` : '';
-  return `<div class="cr-layer">${copy}${labels}${card}${mark}</div>`;
+  // House-shaped photo windows (Point-style layouts); 'self' = this slot's own image.
+  const wins = (c.windows || []).map(w => { const f = w.img && w.img !== 'self' ? fileFor(w.img) : file;
+    return f ? `<div class="cr-win" style="left:${w.x}%;top:${w.y}%;width:${w.w}%;${w.fade ? 'opacity:.35;' : ''}"><img src="${f}" alt="" style="object-position:${w.pos || 'center'}"></div>` : ''; }).join('');
+  const panel = c.panel ? `<div class="cr-panel" style="height:${c.panel}%"></div>` : '';
+  const lm = c.logoColor === 'dark' ? logo : logoWhite;
+  const mark = c.logo && lm ? `<img class="cr-logo cr-logo-${c.logo}" src="${lm}" alt="${esc(B.name)}">` : '';
+  return `<div class="cr-layer${c.theme === 'light' ? ' cr-light' : ''}">${panel}${wins}${copy}${labels}${card}${mark}</div>`;
 };
 const brandMark = (white) => (white ? logoWhite : logo)
   ? `<img class="logo" src="${white ? logoWhite : logo}" alt="${esc(B.name)} logo">`
@@ -81,7 +104,7 @@ const render = {
       <div class="ad${i ? '' : ' on'}" data-i="${i}">
         <div class="ad-top">${brandMark(false)}<div><b>${esc(B.name)}</b><small>Sponsored</small></div></div>
         <p class="ad-hook">${esc(v.hook)}</p>
-        ${img(v.image, 'shape', v.creative)}
+        ${img(v.image, v.creative ? 'adsq' : 'shape', v.creative)}
         <div class="ad-foot"><div><small>${esc(s.domain || '')}</small><b>${esc(v.headline)}</b></div><span class="btn">${esc(v.cta)}</span></div>
         ${v.note ? `<p class="fine">${esc(v.note)}</p>` : ''}
       </div>`).join('');
@@ -96,11 +119,11 @@ const render = {
       </div>
       <div class="pc-face pc-back">
         <div class="pc-left"><div><h4>${hi(s.back.headline)}</h4><ol>${s.back.steps.map(x => `<li>${esc(x)}</li>`).join('')}</ol></div>
-          <div class="qr"><div class="qr-box"></div><small>${esc(s.back.qr)}</small></div>
+          <div class="qr">${s.back.qrUrl ? `<div class="qr-real">${qrSvg(s.back.qrUrl)}</div>` : '<div class="qr-box"></div>'}<small>${esc(s.back.qr)}</small></div>
           <div class="disclose">${esc(s.back.disclosure)}</div></div>
         <div class="pc-right"><div class="stamp">${esc(s.back.stamp || 'PRSRT STD')}</div><div class="addr"><i></i><i></i><i></i></div><small class="code">${esc(s.back.code)}</small></div>
       </div></div></div>
-      <button class="flip">Flip the postcard ↻</button></div>`;
+      <button class="flip">Flip the postcard ↻</button>${mockup(s.mockup)}</div>`;
   },
   landing(s) {
     return `<div class="browser"><div class="bar"><i></i><i></i><i></i><span>${esc(s.url)}</span></div>
@@ -206,8 +229,18 @@ ${B.highlight === 'swoosh' ? '' : `.close .hl,.slide .hl{color:${C.onDarkAccent 
 .cr-copy{position:absolute;max-width:62%}
 .cr-tl{left:7cqw;top:7cqw}.cr-tc{left:7cqw;right:7cqw;top:8cqw;max-width:none;text-align:center}.cr-bl{left:7cqw;bottom:8cqw}
 .cr-copy small{display:block;font-size:3cqw;font-weight:600;letter-spacing:.12em;text-transform:uppercase;opacity:.85;margin-bottom:2.6cqw}
-.cr-copy h5{font-family:var(--head);font-weight:400;font-size:8.6cqw;line-height:1.04;letter-spacing:-.01em;text-wrap:balance}
-.cr-copy h5 .hl{color:var(--cr-accent,#D5FF9F)}
+.cr-copy h5{font-family:var(--head);font-weight:var(--hw,400);font-size:8.6cqw;line-height:1.04;letter-spacing:-.01em;text-wrap:balance}
+.cr-copy h5 .hl{color:${B.highlight === 'swoosh' ? 'inherit' : (C.onDarkAccent || C.accent)}}
+.img.adsq{border-radius:var(--r)}
+.img.framed>img{visibility:hidden}
+.cr-light{color:var(--ink)}.cr-light .cr-copy small{color:var(--primary);opacity:1}
+.cr-win{position:absolute;aspect-ratio:166/180;clip-path:polygon(50% 0,100% 17%,100% 100%,0 100%,0 17%);border-radius:0 0 1.6cqw 1.6cqw;overflow:hidden}
+.cr-win img{width:100%;height:100%;object-fit:cover;display:block}
+.cr-panel{position:absolute;left:0;right:0;bottom:0;background:var(--bg);clip-path:polygon(0 16%,50% 0,100% 16%,100% 100%,0 100%)}
+.cr-cta{display:inline-block;margin-top:4cqw;background:var(--accent);color:var(--accent-ink);font-weight:700;font-size:3.4cqw;padding:2.2cqw 3.8cqw;border-radius:1cqw;white-space:nowrap}
+.cr-field{display:flex;align-items:stretch;gap:1.6cqw;margin-top:4.4cqw;background:#fff;padding:2.2cqw;border-radius:1.6cqw;box-shadow:0 1.4cqw 4cqw rgba(30,40,60,.10)}
+.cr-field span{flex:1;border:1px solid var(--line);border-radius:.8cqw;padding:2.4cqw 2.6cqw;font-size:3.2cqw;color:var(--muted);white-space:nowrap}
+.cr-field b{background:var(--accent);color:var(--accent-ink);border-radius:.8cqw;padding:2.4cqw 3.4cqw;font-size:3.2cqw;white-space:nowrap;display:flex;align-items:center}
 .cr-copy p{font-size:3.6cqw;line-height:1.35;margin-top:2.6cqw;opacity:.92;text-wrap:balance}
 .cr-label{position:absolute;transform:translate(-50%,-50%);font-size:3.2cqw;font-weight:600;letter-spacing:.02em;white-space:nowrap;text-shadow:0 1px 8px rgba(0,0,0,.25)}
 .cr-quad{position:absolute;left:0;top:0;transform-origin:0 0;display:flex;align-items:center;justify-content:center;font-weight:600;letter-spacing:.02em;white-space:nowrap;color:rgba(255,255,255,.96);text-shadow:0 1px 6px rgba(0,30,40,.28)}
@@ -244,6 +277,10 @@ ${B.highlight === 'swoosh' ? '' : `.close .hl,.slide .hl{color:${C.onDarkAccent 
 .pc-back ol{font-size:15px}
 .pc-back ol{padding-left:18px;margin-bottom:14px}.pc-back li{margin:3px 0}
 .qr{display:flex;align-items:center;gap:10px;margin-bottom:12px}
+.mock{margin:34px auto 0;max-width:900px;text-align:left}.mock .img{border-radius:var(--r)}
+.mock figcaption{font-size:14px;color:var(--muted);margin-top:10px;text-align:center}
+.mock-face{mix-blend-mode:multiply;display:block;overflow:hidden}.mock-face img{position:absolute;inset:0;width:100%;height:100%;display:block;max-width:none}
+.qr-real{width:64px;height:64px;color:var(--ink);flex:none}.qr-real svg{width:100%;height:100%;display:block}
 .qr-box{width:58px;height:58px;background:repeating-conic-gradient(var(--ink) 0 25%,#fff 0 50%) 0 0/14.5px 14.5px;border:4px solid #fff;outline:2px solid var(--ink)}
 .qr small{font-size:11.5px;line-height:1.35}
 .disclose{border:1.5px dashed var(--muted);color:var(--muted);font-size:10.5px;line-height:1.35;padding:7px 9px;border-radius:4px}
@@ -389,8 +426,8 @@ ${section('proof', d.proof.kicker, d.proof.title, `<p class="lede">${esc(d.proof
 <script>
 // Map each quad label onto its tile face (corner points in % of the image: TL,TR,BR,BL).
 window.fitQuads=function(){document.querySelectorAll('.cr-quad').forEach(el=>{
-  const W=el.closest('.img').getBoundingClientRect().width; if(!W) return;
-  const q=el.dataset.quad.split(',').map(n=>n/100*W), [x0,y0,x1,y1,x2,y2,x3,y3]=q;
+  const R=el.closest('.img').getBoundingClientRect(), W=R.width, H=R.height; if(!W) return;
+  const q=el.dataset.quad.split(',').map((n,i)=>n/100*(i%2?H:W)), [x0,y0,x1,y1,x2,y2,x3,y3]=q;
   const w=(Math.hypot(x1-x0,y1-y0)+Math.hypot(x2-x3,y2-y3))/2, h=(Math.hypot(x3-x0,y3-y0)+Math.hypot(x2-x1,y2-y1))/2;
   const dx1=x1-x2,dx2=x3-x2,dx3=x0-x1+x2-x3,dy1=y1-y2,dy2=y3-y2,dy3=y0-y1+y2-y3,det=dx1*dy2-dx2*dy1;
   const g=(dx3*dy2-dx2*dy3)/det, k=(dx1*dy3-dx3*dy1)/det;

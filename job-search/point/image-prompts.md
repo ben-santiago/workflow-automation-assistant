@@ -29,3 +29,7 @@ Portrait 4:5 lifestyle photo. Young family at a kitchen island, parent helping a
 ## Image 7: `point-lp-3`
 
 Portrait 4:5 lifestyle photo. Couple in their 50s dancing in their living room, playful, bright daylight. Candid.
+
+## Image 8: `point-mail-scene`
+
+Landscape 3:2 photo of direct mail on a warm light-wood kitchen counter in soft morning light. Two blank matte white landscape 9x6 postcards lie flat, not overlapping, all corners visible; an envelope, house keys, a speckled mug and a small plant near the edges. High angle. Nothing printed. No text or logos.

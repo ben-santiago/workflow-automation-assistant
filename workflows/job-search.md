@@ -26,6 +26,11 @@ update it unless Ben asks for an export.
      and a `gaps` list for Ben.
    - `node job-search/build.js job-search/<slug>` writes the designed resume PDF, the
      plain-text ATS resume and the cover letter PDF.
+   - Every resume and cover letter for a role with a sample page gets a QR code + "See the
+     curated portfolio for this role" (default URL gen1creative.com/for/<slug>; override
+     with `"portfolio": {"url": ...}` in content.json). The ATS text gets the URL as a line.
+     The page must be live at that URL before Ben submits. Resumes stay in Ben's own brand;
+     only the sample page takes on the company's brand.
    - A roles get an interactive **sample-work page** (replaces the spec PDF):
      1. Brand capture: `node job-search/brand-capture.js <company-url> job-search/<slug>`
         saves screenshots + `brand/brand.json` (colors, fonts, type sizes, CSS variables).
@@ -46,6 +51,9 @@ update it unless Ben asks for an export.
      Ben's OK each time. Budget: ~4 hours of Ben's time per company.
    - Older spec PDFs: `node job-search/render.js job-search/<slug>/spec.html <out>.pdf`.
    - Every render warns if content runs into the footer. Fix it before calling it done.
+   - Final files go to Google Drive: `Job Applications/<Company>/` (Job Applications folder id
+     1qKdMEaNuLzUa43C3n1JqRFMXFVDKFmFi): resume PDF, cover letter PDF, ATS .txt, offline sample
+     page .html, image prompts. Upload by file reference, never typed base64. Re-upload after rebuilds.
 4. **Contact (Claude names the title, Ben confirms the person on LinkedIn).**
 5. **Apply (Ben).** Ben submits and tells Claude; Claude moves the role to "applied" on the board with a day-7 due date.
 6. **Follow up.** Day 7: short note. Day 14: send the sample-work page (or spec piece). Then mark it cold.

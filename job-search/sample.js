@@ -154,6 +154,8 @@ ${B.imageShape === 'house'
 .hero h1{font-size:clamp(40px,6.4vw,76px);max-width:900px;margin:8px 0 24px}
 .hero .meta{display:flex;gap:28px;flex-wrap:wrap;margin-top:36px;font-size:14px;color:var(--muted)}
 .hero .meta b{display:block;color:var(--ink);font-size:15px}
+${B.heroGradient ? `.hero{background:${B.heroGradient};color:var(--on-dark)}.hero .kicker,.hero .meta b,.hero .lede{color:var(--on-dark)}.hero .meta{color:color-mix(in srgb,var(--on-dark) 70%,transparent)}.hero .hl{color:${C.onDarkAccent || C.accent}}` : ''}
+${B.highlight === 'swoosh' ? '' : `.close .hl,.slide .hl{color:${C.onDarkAccent || C.accent}}`}
 /* asks table */
 .asks{margin-top:28px;border-top:1px solid var(--line)}
 .ask{display:grid;grid-template-columns:1fr 1.25fr;gap:32px;padding:20px 0;border-bottom:1px solid var(--line)}

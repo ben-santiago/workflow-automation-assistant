@@ -1,15 +1,16 @@
 BEN SANTIAGO
-Brand Design Lead | AI Creative Systems | B2B SaaS
+Brand Design Lead | Brand Systems + AI Creative | B2B SaaS
 Fort Worth, TX | ben@gen1creative.com | 860-830-4013 | gen1creative.com | linkedin.com/in/ben-santiago
+Portfolio for this role: https://gen1creative.com/for/iterable
 
 SUMMARY
-I'm a brand designer who builds the systems behind the work. I lead creative for two B2B SaaS brands through a full rebrand, across brand, social, email, print, events and web. Over the past year I turned that brand into a machine-readable design system and AI production pipelines, including an email system with tokenized HTML templates. Most core deliverables now take 80–95% less hands-on time, and colleagues produce on-brand emails, one-pagers and slides without routing them through me. I'm hands-on in design, photo and video, and I decide where AI helps and where craft and human review have to win.
+I'm a brand designer who builds the systems behind the work. I lead creative for two B2B SaaS brands through a full rebrand, across paid and organic social, digital and print ads, email, web, events and sales presentations. Over the past year I turned that brand into guidelines, templates and toolkits that people and AI tools can use directly: a machine-readable design system, self-serve template builders and AI production pipelines. Ad sets went from about 2 days to 1–2 hours, and colleagues produce on-brand one-pagers, emails and slides that come back 95–100% done. I'm hands-on in Figma, Adobe, photo and video, and I have a clear point of view on where AI improves the work and where craft and human review have to lead.
 
 SELECTED IMPACT (conservative estimates)
-- 3× the email output in ¼ of the time: from about 10 emails a month (~40 hrs) to 30 a month (~10 hrs)
+- 85%+ less time per Record360 ad set: from ~2 days to 1–2 hours
 - 95–100% done on the first pass: what colleagues hand in from my self-serve templates
+- 3× the email output in ¼ of the time: from about 10 emails a month (~40 hrs) to 30 a month (~10 hrs)
 - Minutes Slide decks go from ~1 day of design to minutes, with turnaround from days to the same session
-- 50–70 social carousels in a ~20-minute session, where each used to take 45+ minutes
 
 EXPERIENCE
 
@@ -17,9 +18,9 @@ Creative Lead
 Point of Rental Software (Point of Rental and Record360) | Jun 2025 – Present
 - Lead creative for two B2B SaaS brands through a full rebrand. The work spans social (6 platforms), email, print and digital ads, web, tradeshows and an international customer conference (IC26).
 - Built a machine-readable brand design system in Claude Design, version-controlled in GitHub. Slides, one-pagers, mockups and social graphics now start from the brand instead of a blank page.
-- Built an email production system (a Claude Project feeding ActiveCampaign) with tokenized HTML templates and a voice-and-messaging knowledge base. Copy has to be approved before any HTML is generated.
 - Made creative self-serve: template builders and a four-part training program let product and marketing colleagues produce near-final one-pagers and conference slides. Most come back 95–100% done on the first pass.
-- Built code-based tools where output has to be exact: an HTML brand-pattern generator, a branded QR code generator built with Claude Code, and spreadsheet-to-print CMYK business cards.
+- Cut Record360 ad set production from ~2 days to 1–2 hours, and social carousels from 45+ minutes each to 50–70 in a ~20-minute session.
+- Built an email production system (a Claude Project feeding ActiveCampaign) with tokenized HTML templates and a voice-and-messaging knowledge base. Copy has to be approved before any HTML is generated.
 - Created a consistent AI mascot character system in Magnific for Rental Intelligence Suite social, cutting each post from 2–3 hours to about 15 minutes.
 - Enforce AI guardrails: no invented statistics or quotes, and human review before anything is published.
 

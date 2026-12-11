@@ -1,0 +1,180 @@
+{
+  "pageTitle": "Iterable · Lead Brand Designer concept · Ben Santiago",
+  "signature": "Concept work for Iterable",
+  "brand": {
+    "name": "Iterable",
+    "logo": "brand/logo-dark.svg",
+    "logoWhite": "brand/logo-light.svg",
+    "colors": {
+      "ink": "#160F29", "primary": "#005A72", "accent": "#D5FF9F", "accentInk": "#160F29",
+      "highlight": "#005A72",
+      "bg": "#FFFAF6", "soft": "#F1EEE9", "pageSoft": "#F9F5F1", "line": "#E2DCD3", "muted": "#6E6670",
+      "dark": "#160F29", "onDark": "#FFFAF6", "onDarkAccent": "#D5FF9F"
+    },
+    "fonts": {
+      "head": { "family": "Fraunces", "fallback": "Georgia,serif", "weight": 400,
+        "files": [{ "file": "fraunces-latin-400-normal.woff2", "weight": 400 }, { "file": "fraunces-latin-400-italic.woff2", "weight": 400, "style": "italic" }] },
+      "body": { "family": "Figtree", "fallback": "system-ui,sans-serif",
+        "files": [{ "file": "figtree-latin-400-normal.woff2", "weight": 400 }, { "file": "figtree-latin-600-normal.woff2", "weight": 600 }, { "file": "figtree-latin-700-normal.woff2", "weight": 700 }] }
+    },
+    "fontNote": "Iterable uses Icona Serif (headlines) and Sofia Pro (text). Both are licensed, so this page uses close free matches: Fraunces and Figtree.",
+    "highlight": "italic",
+    "imageShape": "rounded",
+    "imageRatio": "4/5",
+    "heroGradient": "linear-gradient(160deg,#0B4A5E 0%,#005A72 35%,#2E8C8C 70%,#7FB79A 100%)",
+    "radius": "10px",
+    "buttonRadius": "4px"
+  },
+  "hero": {
+    "eyebrow": "For the Iterable Brand & Content team · Lead Brand Designer",
+    "title": "Most brands react. Iterable's should *adapt*.",
+    "intro": "You want Iterable to be the most recognizable, differentiated brand in the category, and a Lead Brand Designer who scales great craft with AI. Here's a working sketch of how I'd approach it: a brand system snapshot, campaign and lifecycle samples, sales slides, how I'd measure it, and my first 90 days.",
+    "meta": [["Who", "Ben Santiago, Creative Lead"], ["What this is", "Concept work, made for this application"], ["Time to read", "About 3 minutes"]]
+  },
+  "asks": {
+    "kicker": "The role",
+    "title": "What you asked for, and *what I'd build*.",
+    "intro": "The four parts of the job description, matched to how I'd answer them.",
+    "rows": [
+      ["Evolve Iterable's brand design and systems: guidelines, templates and toolkits", "Brand guidelines 2.0 that people and AI tools can both read: color hierarchy, type, imagery and product-UI rules, plus Figma templates. I built a machine-readable design system like this, version-controlled in GitHub."],
+      ["Own product imagery standards with product design", "One UI mockup kit with approved demo data, so every screenshot in marketing matches the real product and never shows made-up numbers."],
+      ["Lead creative for campaigns, advertising and events", "Campaigns built as systems: one idea that becomes paid social, display, web, event and sales assets without being redesigned each time."],
+      ["Drive measurable business impact through creative", "A testing loop with demand gen that ties each creative choice to engagement, lead quality and pipeline, and a monthly readout for leadership."],
+      ["Scale creative impact through AI", "AI for variants, sizes and production, with clear rules for where human craft leads. My ad sets went from ~2 days to 1–2 hours this way."],
+      ["Present creative strategy and results to executives", "Short readouts in one format every time: what changed, why it matters, what we do next."]
+    ]
+  },
+  "samplesIntro": {
+    "kicker": "Samples",
+    "title": "What it could *look like*.",
+    "intro": "Four pieces built from one brand system, so you can see the system and not just single assets. All copy is draft concept copy."
+  },
+  "samples": [
+    {
+      "kind": "brandsheet",
+      "title": "Brand guidelines 2.0, at a glance",
+      "why": "My read of Iterable's current brand from iterable.com, organized into the hierarchy the job description asks for: color, type, imagery and how the product shows up.",
+      "colors": [
+        { "name": "Midnight", "hex": "#160F29", "use": "text, dark sections" },
+        { "name": "Deep Teal", "hex": "#005A72", "use": "primary brand color" },
+        { "name": "Signal Lime", "hex": "#D5FF9F", "use": "CTAs and one accent word" },
+        { "name": "Mint", "hex": "#95CFAE", "use": "links and data on dark" },
+        { "name": "Cream", "hex": "#F1EEE9", "use": "light backgrounds" }
+      ],
+      "type": [
+        { "role": "Display serif (Iterable uses Icona Serif)", "cls": "t-head", "sample": "Iterable *adapts*.", "note": "Sentence case, one italic accent word per headline." },
+        { "role": "Text sans (Iterable uses Sofia Pro)", "cls": "t-body", "sample": "The AI customer engagement platform for real-time, personalized experiences.", "note": "Warm and plain. Semibold for subheads only." }
+      ],
+      "keep": [
+        "Teal-to-green gradients as the signature backdrop",
+        "One italic accent word per headline, lime on dark and teal on light",
+        "Real product UI with approved demo data",
+        "Lime only for the main action",
+        "Photography of real customers, with less stock"
+      ],
+      "avoid": [
+        "Lime text on light backgrounds (fails contrast)",
+        "More than one accent word per headline",
+        "Mock dashboards with made-up metrics",
+        "Generic AI imagery: glowing brains and robot hands"
+      ]
+    },
+    {
+      "kind": "adset",
+      "title": "Paid social: one idea, three angles to test",
+      "why": "Same campaign system, three different reasons to care. Tap each to compare. This is how I'd start the testing program with demand gen.",
+      "domain": "iterable.com",
+      "platform": "LinkedIn feed, 1:1. Each concept also ships in 4:5, 9:16 and display sizes.",
+      "variants": [
+        { "label": "Angle A · Real time", "hook": "Your customers changed their minds an hour ago. Did your messaging?", "headline": "Engagement that adapts in real time", "cta": "Book a demo", "image": "iterable-ad-realtime",
+          "why": "Leads with the pain marketers feel. It tests whether speed is the strongest wedge against slower platforms." },
+        { "label": "Angle B · AI with a point of view", "hook": "AI that writes more emails isn't the goal. AI that knows when not to send one is.", "headline": "Meet Nova Intelligence", "cta": "See how it works", "image": "iterable-ad-nova",
+          "why": "A contrarian take on AI. It tests whether a sharper point of view beats feature talk in a crowded AI category." },
+        { "label": "Angle C · Every channel, one brain", "hook": "Email, SMS, push, in-app. One customer, one conversation.", "headline": "Cross-channel, without the chaos", "cta": "Take a tour", "image": "iterable-ad-channels",
+          "why": "Leads with simplicity. It tests whether ops-minded buyers respond to consolidation more than to AI." }
+      ]
+    },
+    {
+      "kind": "emails",
+      "title": "Lifecycle: an event campaign, end to end",
+      "why": "Iterable's own product deserves the best lifecycle creative. Three emails for a live event, built from one template so the brand stays consistent while the message changes.",
+      "items": [
+        { "label": "1 · Invite", "subject": "You're invited: the future of real-time engagement", "preheader": "Join us live. Bring your hardest lifecycle question.", "headline": "Stop reacting. Start *adapting*.", "body": "A live session on building customer journeys that change as fast as your customers do. Practical examples, a live build and open Q&A.", "cta": "Save my seat", "image": "iterable-email-invite",
+          "why": "Leads with the brand line and one clear action. The hero image and headline come from the paid social system, so the ad and the inbox feel like one campaign." },
+        { "label": "2 · Reminder", "subject": "Tomorrow: your seat is saved", "preheader": "Add it to your calendar in one click.", "headline": "See you *tomorrow*.", "body": "Here's what we'll cover, and one question to think about before we start: which message would you stop sending if you could?", "cta": "Add to calendar", "image": "",
+          "why": "Short and useful. No image needed. It tests whether a prompt question lifts live attendance." },
+        { "label": "3 · Follow-up", "subject": "The recording, plus the template we built live", "preheader": "Use it in your own journeys this week.", "headline": "Your playbook, *ready to use*.", "body": "Watch the recording and grab the journey template from the session. Want help applying it to your program? Book time with our team.", "cta": "Get the recording", "image": "iterable-email-followup",
+          "why": "Gives something useful first, then the ask. This is where creative connects to lead quality and pipeline." }
+      ]
+    },
+    {
+      "kind": "deck",
+      "title": "Sales and executive slides: the story, told fast",
+      "why": "Three slides from a sales deck system: one big idea per slide, dark backgrounds, lime only on the word that matters. Built as templates so sales can adapt them without breaking the brand.",
+      "slides": [
+        { "kicker": "The shift", "title": "Customers move in real time. Most marketing *doesn't*.", "text": "Set up the problem in one sentence the buyer already believes." },
+        { "kicker": "The answer", "title": "Iterable *adapts* every message to the moment.", "text": "One product screenshot with approved demo data, no feature list." },
+        { "kicker": "What's next", "title": "Start with one journey. *Prove it* in 30 days.", "text": "A clear, low-risk next step the executive can say yes to." }
+      ]
+    }
+  ],
+  "measure": {
+    "kicker": "Measurement",
+    "title": "How I'd know it's *working*.",
+    "intro": "The job description asks for creative tied to engagement, lead quality and pipeline. Here's the loop I'd run with demand gen, and the brand-system numbers I'd track alongside it.",
+    "loop": ["Brief from one buyer insight", "Make 3 angles × 2 visuals", "Launch with demand gen, equal budget per cell", "Read results at the agreed threshold", "Scale the winner, refresh before fatigue", "Log the lesson for the whole team"],
+    "metrics": [
+      ["Engagement rate", "Is the idea earning attention in the feed?"],
+      ["Click-through rate", "Is the promise clear enough to act on?"],
+      ["Cost per lead", "Is the creative efficient?"],
+      ["Lead-to-opportunity rate", "Lead quality: is it bringing the right buyers?"],
+      ["Pipeline sourced", "The number leadership cares about most."],
+      ["Template adoption", "Are teams using the toolkit instead of starting from scratch?"],
+      ["Time to asset and first-pass approval", "Is AI-assisted production faster without losing quality?"]
+    ],
+    "note": "Targets get set with demand gen in the first 30 days, from Iterable's real baselines. I won't guess them from the outside."
+  },
+  "plan": {
+    "kicker": "30 · 60 · 90",
+    "title": "My first *90 days*.",
+    "intro": "Listen first, build the system second, scale third. Tap a phase to see the steps.",
+    "phases": [
+      { "days": "30", "title": "Listen and audit", "goal": "Learn the brand from the inside before changing it.",
+        "items": ["Meet Brand & Content, demand gen, web, product marketing and product design", "Audit the brand across website, ads, events and sales decks", "Review the last two quarters of paid creative against results", "Agree on metrics, baselines and a review rhythm"] },
+      { "days": "60", "title": "Build the system", "goal": "Make on-brand work the easy default.",
+        "items": ["Brand guidelines 2.0 draft: color hierarchy, type, imagery and product UI rules", "Figma template toolkit for ads, events and sales slides", "Product imagery kit with approved demo data, built with product design", "First creative testing cycle live with demand gen"] },
+      { "days": "90", "title": "Scale with AI", "goal": "Increase speed and volume without lowering the bar.",
+        "items": ["An AI production workflow for variants and sizes, with review standards and QA", "A recommendation on which AI tools to adopt, test or set aside", "First results readout to marketing leadership", "Creative plan for the next major campaign and event"] }
+    ]
+  },
+  "ai": {
+    "kicker": "AI, with taste",
+    "title": "Where AI helps, and where craft *leads*.",
+    "intro": "The job description asks for a clear point of view. Here's mine: AI should multiply good taste, not replace it.",
+    "helps": ["Turning one approved concept into every size and variant", "Building layouts from the brand system's templates", "Exploring image directions fast, before committing to a shoot or illustration", "Production work: resizing, file prep, data matching"],
+    "craft": ["The idea, the angle and the headline", "Final type, image and color decisions", "Product imagery and claims: approved copy and demo data are pasted in, never generated", "Anything that defines what the brand is"]
+  },
+  "proof": {
+    "kicker": "Proof",
+    "title": "What this looks like *in practice*.",
+    "intro": "Real before-and-now numbers from systems I built in my current role. Toggle to compare.",
+    "rows": [5, 0, 2, 3, 1]
+  },
+  "cta": {
+    "kicker": "Next step",
+    "title": "Let's *talk it through*.",
+    "text": "This is a sketch from the outside. I'd love to hear where Iterable's brand is today and pressure-test this plan with you.",
+    "email": "ben@gen1creative.com",
+    "subject": "Iterable Lead Brand Designer: let's talk",
+    "linkedin": "linkedin.com/in/ben-santiago",
+    "who": "Creative Lead · AI Creative Systems · Fort Worth, TX"
+  },
+  "disclaimer": "Concept work by Ben Santiago to show how I'd approach the Lead Brand Designer role. Not affiliated with or approved by Iterable. Iterable's name, logo and brand elements belong to Iterable and appear only inside sample mockups. Product names are used as published on iterable.com. All copy is draft. No numbers on this page are Iterable's results. Fonts are close free matches to Iterable's licensed typefaces.",
+  "imagePrompts": {
+    "iterable-ad-realtime": "Square abstract brand image. A smooth flowing gradient from deep teal (#005A72) to soft green (#7FB79A), with a single thin luminous arc sweeping across it, suggesting motion and real-time change. Minimal, premium, soft grain. No text, no logos, no people.",
+    "iterable-ad-nova": "Square image. A calm, confident marketer in their 30s at a bright modern desk, looking at a laptop, warm natural light, cream and teal tones, shallow depth of field. Candid and real, not stocky. Screen not legible. No text or logos.",
+    "iterable-ad-channels": "Square abstract brand image. Four soft rounded shapes (suggesting email, SMS, push and in-app) floating and connected by one thin glowing line, on a deep midnight purple (#160F29) to teal gradient. Minimal, premium. No text, no logos, no icons with letters.",
+    "iterable-email-invite": "16:9 abstract hero image. Deep teal to green gradient with a thin luminous arc and subtle grain, plenty of empty space on the left for a headline. No text, no logos.",
+    "iterable-email-followup": "16:9 image. Hands on a laptop keyboard with a notebook of sketched customer-journey arrows beside it, warm cream desk, teal accents, natural light. Candid. No legible text or logos."
+  }
+}

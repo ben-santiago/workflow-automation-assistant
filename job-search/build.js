@@ -10,6 +10,9 @@
 //   "impactPick": ["email","decks",...]   choose sidebar stats from impactBank
 //   "jobBullets": { "0": [...] }           replace one job's bullets (0 = newest)
 //   "coverLetter": { to, greeting, paragraphs, signoff }
+//   "portfolio": { url, label }            QR code to the role's sample-work page.
+//     If the folder has a sample.json and no portfolio is set, the URL defaults to
+//     https://gen1creative.com/for/<slug>. "portfolio": false turns it off.
 // Rule: tailoring reorders and re-emphasizes; it never adds facts that are not
 // in base.json. Gaps go in content.json "gaps" for Ben, not on the page.
 
@@ -36,6 +39,22 @@ if (over.impactPick) {
   });
 }
 
+// Portfolio QR: points at the curated sample-work page for this role.
+const slugName = path.basename(dir);
+let portfolio = over.portfolio;
+if (portfolio === undefined && fs.existsSync(path.join(dir, 'sample.json'))) portfolio = {};
+if (portfolio) {
+  portfolio = { url: `https://gen1creative.com/for/${slugName}`, label: 'See the curated portfolio for this role', ...portfolio };
+}
+const qrSvg = url => {
+  const m = require('qrcode').create(url, { errorCorrectionLevel: 'M' }).modules;
+  let p = '';
+  for (let y = 0; y < m.size; y++) for (let x = 0; x < m.size; x++) if (m.data[y * m.size + x]) p += `M${x} ${y}h1v1h-1z`;
+  return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="-1 -1 ${m.size + 2} ${m.size + 2}" shape-rendering="crispEdges"><rect x="-1" y="-1" width="${m.size + 2}" height="${m.size + 2}" fill="#fff"/><path d="${p}" fill="#1d1d1b"/></svg>`;
+};
+if (portfolio) console.log('QR code ->', portfolio.url, '(must be live before you submit)');
+const qrBlock = cls => portfolio ? `<div class="${cls}"><div class="qr">${qrSvg(portfolio.url)}</div><div><b>${esc(portfolio.label)}</b><span>${esc(portfolio.url.replace(/^https?:\/\//, '')).replace('.com/', '.com/<wbr>')}</span></div></div>` : '';
+
 const esc = s => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
 const assets = path.join(TEMPLATE, 'assets');
 const font = (fam, w, file) =>
@@ -50,7 +69,12 @@ ${[400, 500, 600, 700].map(w => font('Inter', w, `inter-latin-${w}-normal.woff2`
 body{font-family:Inter,sans-serif;color:var(--body);font-size:9.3pt;line-height:1.38;-webkit-print-color-adjust:exact;print-color-adjust:exact}
 .page{width:8.5in;height:11in;position:relative;overflow:hidden;page-break-after:always;display:flex}
 .page:last-child{page-break-after:auto}
-.side{width:2.8in;background:var(--side);padding:.55in .35in .5in .49in;flex:none}
+.side{width:2.8in;background:var(--side);padding:.55in .35in .5in .49in;flex:none;position:relative;display:flex;flex-direction:column}
+.qrside{margin-top:auto;padding-bottom:0;display:flex;gap:9pt;align-items:center;border-top:1.6pt solid var(--orange);padding-top:10pt;margin-bottom:-.05in}
+.qrside .qr,.qrletter .qr{width:.78in;height:.78in;flex:none}.qr svg{width:100%;height:100%;display:block}
+.qrside b,.qrletter b{display:block;font-family:Poppins;font-weight:600;font-size:9pt;line-height:1.25;color:var(--ink)}
+.qrside span,.qrletter span{display:block;font-size:7.8pt;color:var(--muted);margin-top:3pt;word-break:normal}
+.qrletter{display:flex;gap:10pt;align-items:center;margin-top:20pt;padding-top:12pt;border-top:1pt solid var(--rule);max-width:3.6in}
 .main{flex:1;padding:.52in .55in .9in .39in;position:relative}
 .h,.job h3,.big,.lbl,h1,h2,.sys h4{font-family:Poppins,sans-serif}
 h1{font-size:28pt;font-weight:600;color:var(--ink);line-height:1.1;letter-spacing:-.01em}
@@ -124,6 +148,7 @@ const page1 = `<section class="page">
     <div class="lbl">Contact</div>${d.contact.map(c => `<p>${esc(c)}</p>`).join('')}
     <div class="lbl">Selected Impact</div><p class="note">${esc(d.impactNote)}</p>
     ${d.impact.map(s => `<div class="stat"><div class="big">${esc(s.big)}</div><p>${esc(s.text)}</p></div>`).join('')}
+    ${qrBlock('qrside')}
   </aside>
   <main class="main">
     <h1>${esc(d.name)}</h1><div class="headline">${esc(d.headline)}</div>
@@ -180,13 +205,15 @@ if (d.coverLetter) {
       <p>${esc(c.greeting || 'Dear Hiring Team,')}</p>
       ${c.paragraphs.map(p => `<p>${esc(p)}</p>`).join('')}
       <p>${esc(c.signoff || 'Thank you,')}<br><b style="font-family:Poppins;font-weight:600;color:var(--ink)">${esc(d.name)}</b></p>
+      ${qrBlock('qrletter')}
     </div>
     <div class="foot">${esc(d.footer)}</div></section>`);
 }
 
 // Plain-text ATS version: same facts, no layout.
 const ats = [
-  d.name.toUpperCase(), d.headline.replace(/ · /g, ' | '), d.contact.join(' | '), '',
+  d.name.toUpperCase(), d.headline.replace(/ · /g, ' | '), d.contact.join(' | '),
+  ...(portfolio ? [`Portfolio for this role: ${portfolio.url}`] : []), '',
   'SUMMARY', d.summary, '',
   'SELECTED IMPACT (conservative estimates)', ...d.impact.map(s => `- ${s.big} ${s.text}`), '',
   'EXPERIENCE', '',

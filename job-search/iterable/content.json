@@ -1,25 +1,45 @@
 {
   "role": "Lead Brand Designer",
   "company": "Iterable",
-  "source": "Board notes only; posting text not yet pasted (Greenhouse blocked from this session)",
-  "headline": "Brand Design Lead · AI Creative Systems · B2B SaaS",
-  "summary": "I'm a brand designer who builds the systems behind the work. I lead creative for two B2B SaaS brands through a full rebrand, across brand, social, email, print, events and web. Over the past year I turned that brand into a machine-readable design system and AI production pipelines, including an email system with tokenized HTML templates. Most core deliverables now take 80–95% less hands-on time, and colleagues produce on-brand emails, one-pagers and slides without routing them through me. I'm hands-on in design, photo and video, and I decide where AI helps and where craft and human review have to win.",
-  "impactPick": ["email", "selfserve", "decks", "carousels"],
+  "source": "Ashby posting (jobs.ashbyhq.com/iterable/90edc0f7...), saved in posting.txt, Dec 11 2026",
+  "headline": "Brand Design Lead · Brand Systems + AI Creative · B2B SaaS",
+  "summary": "I'm a brand designer who builds the systems behind the work. I lead creative for two B2B SaaS brands through a full rebrand, across paid and organic social, digital and print ads, email, web, events and sales presentations. Over the past year I turned that brand into guidelines, templates and toolkits that people and AI tools can use directly: a machine-readable design system, self-serve template builders and AI production pipelines. Ad sets went from about 2 days to 1–2 hours, and colleagues produce on-brand one-pagers, emails and slides that come back 95–100% done. I'm hands-on in Figma, Adobe, photo and video, and I have a clear point of view on where AI improves the work and where craft and human review have to lead.",
+  "impactPick": [
+    "adsets",
+    "selfserve",
+    "email",
+    "decks"
+  ],
   "includeSystemsPage": true,
   "coverLetter": {
     "re": "Re: Lead Brand Designer, Iterable",
     "greeting": "Dear Iterable Hiring Team,",
     "paragraphs": [
-      "Iterable helps brands send the right message at the right moment, at scale. I've spent the past year doing a version of that for my own brand: building a design system and AI production pipelines so the brand holds up no matter who is making the asset or how many get made.",
-      "I lead creative for two B2B SaaS brands through a full rebrand. I encoded the brand in a machine-readable design system, version-controlled in GitHub, and built an email production system with tokenized HTML templates and a voice-and-messaging knowledge base. Email output tripled in a quarter of the time, and colleagues now build emails, one-pagers and slides that come back 95–100% done.",
-      "I'm still hands-on in the craft, and I'm strict about guardrails: no invented stats or quotes, approved copy stays approved, and everything gets a human review. I'd bring that mix of brand care and systems thinking to Iterable's brand.",
-      "I'd love to talk about where Iterable's brand system is today and where you want it to go."
+      "Iterable wants to be the most recognizable, differentiated brand in its category, with a Lead Brand Designer who pairs hands-on craft with AI tools that scale it. That is the work I've been doing for the past year.",
+      "I lead creative for two B2B SaaS brands through a full rebrand, across paid social, digital ads, web, events and sales presentations. I encoded the brand in a machine-readable design system, version-controlled in GitHub, and built the templates and toolkits that let product and marketing colleagues produce on-brand work themselves. Most of it comes back 95–100% done on the first pass. Ad sets that took about 2 days now take 1–2 hours.",
+      "I also have a clear point of view on AI: it should multiply good taste, not replace it. I use it to go from one approved idea to many sizes and variants, and I keep firm guardrails: no invented stats or quotes, approved copy stays approved, and everything gets a human review.",
+      "I put together a short page showing how I'd approach Iterable's brand system, campaigns and first 90 days. I'd love to walk you through it."
     ],
     "signoff": "Thank you,"
   },
   "gaps": [
-    "DRAFT: built without the posting text. Paste the Iterable job description and I'll re-tailor bullets and keywords.",
-    "Pay listed on the board as about $140K–$200K: confirm the top is at least $150K (it is, per board).",
-    "Title is senior IC (Lead Brand Designer), not director. Fine for the pay, but note it's a step sideways in title."
-  ]
+    "Posting asks 7–10 years in brand design and creative strategy incl. a tech company: you have ~7 years across design and creative roles, all at tech companies. Borderline, don't overstate.",
+    "Paid social and display creative with business impact (engagement, lead quality, pipeline): you have production speed, not performance results. Any CTR/CPL/lead numbers from Record360 ads would help a lot.",
+    "Integrating performance data and analytics into design decisions: not on record beyond lead-gen work at Apptricity.",
+    "Presenting creative strategy to executive / C-suite audiences: not on record. If you've presented to your CEO or leadership, tell me and I'll add it.",
+    "Expert Figma: listed in skills, but your examples lean Claude Design/Adobe/Canva. Have Figma work ready for the portfolio.",
+    "Agency experience (bonus): none.",
+    "Title is senior IC (Lead Brand Designer), not director; pay $140K–$200K + equity clears your floor."
+  ],
+  "jobBullets": {
+    "0": [
+      "Lead creative for two B2B SaaS brands through a full rebrand. The work spans social (6 platforms), email, print and digital ads, web, tradeshows and an international customer conference (IC26).",
+      "Built a machine-readable brand design system in Claude Design, version-controlled in GitHub. Slides, one-pagers, mockups and social graphics now start from the brand instead of a blank page.",
+      "Made creative self-serve: template builders and a four-part training program let product and marketing colleagues produce near-final one-pagers and conference slides. Most come back 95–100% done on the first pass.",
+      "Cut Record360 ad set production from ~2 days to 1–2 hours, and social carousels from 45+ minutes each to 50–70 in a ~20-minute session.",
+      "Built an email production system (a Claude Project feeding ActiveCampaign) with tokenized HTML templates and a voice-and-messaging knowledge base. Copy has to be approved before any HTML is generated.",
+      "Created a consistent AI mascot character system in Magnific for Rental Intelligence Suite social, cutting each post from 2–3 hours to about 15 minutes.",
+      "Enforce AI guardrails: no invented statistics or quotes, and human review before anything is published."
+    ]
+  }
 }

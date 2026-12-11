@@ -61,7 +61,9 @@ const img = (id, cls = '', cr = null) => {
 const creative = (c) => {
   if (!c) return '';
   const copy = c.title ? `<div class="cr-copy cr-${c.pos || 'tl'}" style="${c.width ? `max-width:${c.width}%` : ''}">${c.kicker ? `<small>${esc(c.kicker)}</small>` : ''}<h5>${hi(c.title)}</h5>${c.sub ? `<p>${esc(c.sub)}</p>` : ''}</div>` : '';
-  const labels = (c.labels || []).map(l => `<span class="cr-label" style="left:${l.x}%;top:${l.y}%">${esc(l.t)}</span>`).join('');
+  const labels = (c.labels || []).map(l => l.quad
+    ? `<span class="cr-quad" data-quad="${l.quad.flat().join(',')}"><span style="top:${(l.v ?? .5) * 100}%">${esc(l.t)}</span></span>`
+    : `<span class="cr-label" style="left:${l.x}%;top:${l.y}%">${esc(l.t)}</span>`).join('');
   const k = c.card;
   const card = k ? `<div class="cr-card" style="left:${k.x}%;top:${k.y}%;width:${k.w || 40}%">${k.eyebrow ? `<small>${esc(k.eyebrow)}</small>` : ''}${k.title ? `<b>${esc(k.title)}</b>` : ''}${k.text ? `<p>${esc(k.text)}</p>` : ''}${k.actions ? `<div class="cr-acts">${k.actions.map((a, i) => `<span class="${i ? 'ghost' : 'go'}">${esc(a)}</span>`).join('')}</div>` : ''}</div>` : '';
   const mark = c.logo && logoWhite ? `<img class="cr-logo cr-logo-${c.logo}" src="${logoWhite}" alt="${esc(B.name)}">` : '';
@@ -208,6 +210,8 @@ ${B.highlight === 'swoosh' ? '' : `.close .hl,.slide .hl{color:${C.onDarkAccent 
 .cr-copy h5 .hl{color:var(--cr-accent,#D5FF9F)}
 .cr-copy p{font-size:3.6cqw;line-height:1.35;margin-top:2.6cqw;opacity:.92;text-wrap:balance}
 .cr-label{position:absolute;transform:translate(-50%,-50%);font-size:3.2cqw;font-weight:600;letter-spacing:.02em;white-space:nowrap;text-shadow:0 1px 8px rgba(0,0,0,.25)}
+.cr-quad{position:absolute;left:0;top:0;transform-origin:0 0;display:flex;align-items:center;justify-content:center;font-weight:600;letter-spacing:.02em;white-space:nowrap;color:rgba(255,255,255,.96);text-shadow:0 1px 6px rgba(0,30,40,.28)}
+.cr-quad>span{position:absolute;left:0;right:0;text-align:center;transform:translateY(-50%)}
 .cr-card{position:absolute;padding:3.2cqw 3.4cqw;border-radius:2.6cqw;background:rgba(255,250,246,.16);border:1px solid rgba(255,255,255,.38);backdrop-filter:blur(14px) saturate(1.2);-webkit-backdrop-filter:blur(14px) saturate(1.2);box-shadow:0 2cqw 6cqw rgba(10,20,30,.18)}
 .cr-card small{display:block;font-size:2.2cqw;font-weight:700;letter-spacing:.12em;color:#D5FF9F;margin-bottom:1.4cqw}
 .cr-card b{display:block;font-family:var(--head);font-weight:400;font-size:4.4cqw;line-height:1.12;margin-bottom:1.4cqw;text-wrap:balance}
@@ -383,12 +387,25 @@ ${section('proof', d.proof.kicker, d.proof.title, `<p class="lede">${esc(d.proof
 <footer><div class="wrap"><p>${esc(d.disclaimer)}</p></div></footer>
 
 <script>
+// Map each quad label onto its tile face (corner points in % of the image: TL,TR,BR,BL).
+window.fitQuads=function(){document.querySelectorAll('.cr-quad').forEach(el=>{
+  const W=el.closest('.img').getBoundingClientRect().width; if(!W) return;
+  const q=el.dataset.quad.split(',').map(n=>n/100*W), [x0,y0,x1,y1,x2,y2,x3,y3]=q;
+  const w=(Math.hypot(x1-x0,y1-y0)+Math.hypot(x2-x3,y2-y3))/2, h=(Math.hypot(x3-x0,y3-y0)+Math.hypot(x2-x1,y2-y1))/2;
+  const dx1=x1-x2,dx2=x3-x2,dx3=x0-x1+x2-x3,dy1=y1-y2,dy2=y3-y2,dy3=y0-y1+y2-y3,det=dx1*dy2-dx2*dy1;
+  const g=(dx3*dy2-dx2*dy3)/det, k=(dx1*dy3-dx3*dy1)/det;
+  const a=x1-x0+g*x1,b=x3-x0+k*x3,d=y1-y0+g*y1,e=y3-y0+k*y3;
+  el.style.width=w+'px';el.style.height=h+'px';el.style.fontSize=(0.032*W)+'px';
+  el.style.transform='matrix3d('+[a/w,d/w,0,g/w,b/h,e/h,0,k/h,0,0,1,0,x0,y0,0,1].join(',')+')';
+});};
 document.querySelectorAll('.adset').forEach(set=>{
   set.querySelectorAll('.tab').forEach(t=>t.onclick=()=>{
     const i=t.dataset.i;
     set.querySelectorAll('[data-i]').forEach(el=>el.classList.toggle('on',el.dataset.i===i));
+    fitQuads();
   });
 });
+fitQuads();addEventListener('resize',fitQuads);document.fonts&&document.fonts.ready.then(fitQuads);
 document.querySelectorAll('.flip').forEach(b=>b.onclick=()=>b.previousElementSibling.classList.toggle('flipped'));
 document.querySelectorAll('.phase').forEach(p=>p.onclick=()=>p.classList.toggle('open'));
 document.querySelectorAll('.toggle button').forEach(b=>b.onclick=()=>{

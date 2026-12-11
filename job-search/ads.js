@@ -27,6 +27,7 @@ const fs = require('fs'), path = require('path');
       document.body.appendChild(el);
     }, [id, size]);
     await p.evaluate(() => document.fonts.ready);
+    await p.evaluate(() => window.fitQuads && window.fitQuads());
     await p.waitForTimeout(150);
     // Design-grade rag check: no one-word line anywhere, last line at least 35% of the widest.
     const bad = await p.evaluate(() => {

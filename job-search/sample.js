@@ -16,7 +16,8 @@ fs.mkdirSync(path.join(out, 'fonts'), { recursive: true });
 fs.mkdirSync(path.join(out, 'img'), { recursive: true });
 
 const B = d.brand, C = B.colors;
-const esc = s => String(s ?? '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+const textcheck = require('./textcheck');
+const esc = s => textcheck.tie(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 // *words* become the brand's highlight (swoosh underline or italic accent).
 const hi = s => esc(s).replace(/\*(.+?)\*/g, '<span class="hl">$1</span>');
 
@@ -118,6 +119,7 @@ const html = `<!DOCTYPE html>
 <title>${esc(d.pageTitle)}</title><meta name="robots" content="noindex">
 <style>
 ${faces.join('\n')}
+${textcheck.CSS}
 :root{--ink:${C.ink};--primary:${C.primary};--accent:${C.accent};--accent-ink:${C.accentInk || C.ink};--bg:${C.bg};--soft:${C.soft};--line:${C.line};--muted:${C.muted};--dark:${C.dark || C.ink};--on-dark:${C.onDark || '#fff'};--ben:#F7941D;
 --head:"${B.fonts.head.family}",${B.fonts.head.fallback};--body:"${B.fonts.body.family}",${B.fonts.body.fallback};--hw:${B.fonts.head.weight || 400};--r:${B.radius || '12px'}}
 *{box-sizing:border-box;margin:0;padding:0}
@@ -377,3 +379,8 @@ let solo = html.replace(/(url\(|src=")((?:fonts|img)\/[^)"]+)/g, (m, pre, rel) =
   return pre + `data:${mime};base64,` + fs.readFileSync(f).toString('base64');
 });
 fs.writeFileSync(path.join(dir, `Ben_Santiago_${path.basename(dir)}_preview.html`), solo);
+
+// Orphan check at desktop, tablet and phone widths (warns, never blocks).
+try {
+  process.stdout.write(require('child_process').execFileSync('node', [path.join(__dirname, 'textcheck.js'), path.join(out, 'index.html')], { encoding: 'utf8' }));
+} catch (e) { process.stdout.write(String(e.stdout || '') + String(e.stderr || '')); }

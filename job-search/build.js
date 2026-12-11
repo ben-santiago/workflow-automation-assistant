@@ -19,6 +19,7 @@
 const fs = require('fs');
 const path = require('path');
 const { chromium } = require('playwright');
+const textcheck = require('./textcheck');
 
 const ROOT = __dirname;
 const TEMPLATE = path.join(ROOT, '_template');
@@ -55,7 +56,7 @@ const qrSvg = url => {
 if (portfolio) console.log('QR code ->', portfolio.url, '(must be live before you submit)');
 const qrBlock = cls => portfolio ? `<div class="${cls}"><div class="qr">${qrSvg(portfolio.url)}</div><div><b>${esc(portfolio.label)}</b><span>${esc(portfolio.url.replace(/^https?:\/\//, '')).replace('.com/', '.com/<wbr>')}</span></div></div>` : '';
 
-const esc = s => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+const esc = s => textcheck.tie(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
 const assets = path.join(TEMPLATE, 'assets');
 const font = (fam, w, file) =>
   `@font-face{font-family:'${fam}';font-weight:${w};src:url('file://${assets}/fonts/${file}') format('woff2')}`;
@@ -65,6 +66,7 @@ ${[400, 500, 600, 700].map(w => font('Poppins', w, `poppins-latin-${w}-normal.wo
 ${[400, 500, 600, 700].map(w => font('Inter', w, `inter-latin-${w}-normal.woff2`)).join('\n')}
 :root{--orange:#F7941D;--side:#F4F2EE;--ink:#1d1d1b;--body:#2b2b2a;--muted:#6b6a67;--rule:#d9d6d0}
 @page{size:8.5in 11in;margin:0}
+${textcheck.CSS}
 *{box-sizing:border-box;margin:0;padding:0}
 body{font-family:Inter,sans-serif;color:var(--body);font-size:9.3pt;line-height:1.38;-webkit-print-color-adjust:exact;print-color-adjust:exact}
 .page{width:8.5in;height:11in;position:relative;overflow:hidden;page-break-after:always;display:flex}
@@ -246,6 +248,7 @@ const ats = [
         const limit = (foot ? foot.getBoundingClientRect().top : el.getBoundingClientRect().bottom) - 4;
         return last.getBoundingClientRect().bottom > limit;
       }).map(el => el.className));
+    await textcheck.check(page, file);
     if (overflow.length) console.warn(`WARNING ${file}: content runs into the footer in: ${overflow.join(', ')}`);
     await page.pdf({ path: path.join(out, file), width: '8.5in', height: '11in', printBackground: true, preferCSSPageSize: true });
     fs.unlinkSync(tmp);

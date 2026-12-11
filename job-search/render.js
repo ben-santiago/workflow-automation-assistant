@@ -1,10 +1,12 @@
 #!/usr/bin/env node
 // Renders a standalone HTML page (spec pieces, one-offs) to a Letter PDF and
-// warns if any .page has content running into its .foot.
+// warns if any .page has content running into its .foot. Also ties the last two
+// words of every block (no orphans) and warns about any that remain.
 //   node job-search/render.js job-search/engine/spec.html [out.pdf]
 const fs = require('fs');
 const path = require('path');
 const { chromium } = require('playwright');
+const textcheck = require('./textcheck');
 
 const src = path.resolve(process.argv[2]);
 const out = path.resolve(process.argv[3] || src.replace(/\.html$/, '.pdf'));
@@ -14,6 +16,9 @@ const out = path.resolve(process.argv[3] || src.replace(/\.html$/, '.pdf'));
   const page = await browser.newPage();
   await page.goto('file://' + src, { waitUntil: 'load' });
   await page.evaluate(() => document.fonts.ready);
+  await page.addStyleTag({ content: textcheck.CSS });
+  await page.evaluate(textcheck.tieInPage);
+  await textcheck.check(page, path.basename(out));
   const bad = await page.evaluate(() => [...document.querySelectorAll('.page')].map((p, i) => {
     const foot = p.querySelector('.foot');
     const limit = (foot ? foot.getBoundingClientRect().top : p.getBoundingClientRect().bottom) - 4;

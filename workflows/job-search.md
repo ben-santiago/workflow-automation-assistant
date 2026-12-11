@@ -51,6 +51,10 @@ update it unless Ben asks for an export.
      Ben's OK each time. Budget: ~4 hours of Ben's time per company.
    - Older spec PDFs: `node job-search/render.js job-search/<slug>/spec.html <out>.pdf`.
    - Every render warns if content runs into the footer. Fix it before calling it done.
+   - No orphans or widows, anywhere (Ben's rule). `job-search/textcheck.js` glues the last two
+     words of every text block and adds CSS text-wrap; build.js, sample.js and render.js run its
+     check automatically (pages at 1280/820/390px). Any `ORPHAN` line in the output gets fixed
+     before the asset ships. Check a page by hand: `node job-search/textcheck.js <file.html>`.
    - Final files go to Google Drive: `Job Applications/<Company>/` (Job Applications folder id
      1qKdMEaNuLzUa43C3n1JqRFMXFVDKFmFi): resume PDF, cover letter PDF, ATS .txt, offline sample
      page .html, image prompts. Upload by file reference, never typed base64. Re-upload after rebuilds.

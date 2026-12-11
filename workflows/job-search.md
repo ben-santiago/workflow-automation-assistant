@@ -50,8 +50,19 @@ update it unless Ben asks for an export.
         and metrics, 30-60-90, AI helps/craft wins, proof rows from base.json, CTA.
      3. `node job-search/sample.js job-search/<slug>` writes `page/` (for upload) and a
         single-file `Ben_Santiago_<slug>_preview.html`, plus `image-prompts.md`.
-     4. Ben generates the images from the prompts, saves them to `<slug>/images/<id>.jpg`,
-        and rebuilds. Missing images show as labeled placeholders.
+     4. Images (Claude, via the Magnific connector, Ben's Dec 11 OK): read the brand capture
+        for its real image language first (gradients, motifs, how people are shot). Write
+        prompts with one shared style block, generate 2-3 options each into a Magnific
+        project "Job Search · <Company> concept" (Nano Banana 3, 2K), review every option,
+        re-shoot anything that looks like stock, and save picks to `<slug>/images/<id>.jpg`
+        (full-res from pikaso.cdnpk.net). The image model never draws text, logos or UI.
+     5. Ad copy goes on as a live creative layer: add `creative` to each ad variant in
+        sample.json (headline with one *accent* word in the brand's type, kicker, sub,
+        channel labels, a glass UI card, logo position). Rebuild, then
+        `node job-search/ads.js <slug>` exports each ad as a 1080px PNG to `<slug>/ads/`.
+        Check every PNG by eye (logo size, text collisions, buttons inside cards, orphans).
+        Emails keep their headline as live text under the image, as real emails should.
+        Missing images show as labeled placeholders.
      Rules: the whole page wears their brand, but the header signature and the orange
      "Let's talk" are Ben's; their logo only inside mockups; licensed fonts are swapped for
      free look-alikes (sample/fonts); every page carries the not-affiliated disclaimer; copy

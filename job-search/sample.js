@@ -35,7 +35,13 @@ const copyImg = rel => {
   const src = path.join(dir, rel);
   if (!fs.existsSync(src)) return null;
   const name = path.basename(rel);
-  fs.copyFileSync(src, path.join(out, 'img', name));
+  const dest = path.join(out, 'img', name);
+  fs.copyFileSync(src, dest);
+  // Web copies: big generated JPGs are shrunk to 1400px (the originals stay in images/ for ads.js).
+  if (/\.jpe?g$/i.test(name) && fs.statSync(dest).size > 400e3) {
+    try { require('child_process').execFileSync('python3', ['-I', '-c', 'import sys;from PIL import Image;f=sys.argv[1];im=Image.open(f);im.thumbnail((1400,1400));im.convert("RGB").save(f,quality=84,optimize=True,progressive=True)', dest]); }
+    catch (e) { console.warn('could not shrink', name); }
+  }
   return 'img/' + name;
 };
 const logo = copyImg(B.logo), logoWhite = copyImg(B.logoWhite);
@@ -43,11 +49,23 @@ const prompts = d.imagePrompts || {};
 let promptNo = 0;
 const promptIds = Object.keys(prompts);
 // An image slot: the real image if Ben has made it, else a labeled placeholder.
-const img = (id, cls = '') => {
+const img = (id, cls = '', cr = null) => {
   const file = prompts[id] && copyImg(`images/${id}.jpg`) || copyImg(`images/${id}.png`) || copyImg(`images/${id}.webp`);
-  if (file) return `<div class="img ${cls}"><img src="${file}" alt=""></div>`;
+  if (file) return `<div class="img ${cls}${cr ? ' cr' : ''}" data-id="${esc(id)}"><img src="${file}" alt="">${creative(cr)}</div>`;
   const n = promptIds.indexOf(id) + 1;
   return `<div class="img ${cls} ph"><span>Image ${n || ++promptNo}<br><small>${esc(id)}</small></span></div>`;
+};
+// Creative layer: brand type, labels and glass UI cards set over an image as live HTML,
+// so the image model never draws text. Sized in container units (cqw), so the same markup
+// renders in the page and as a 1080px export (ads.js).
+const creative = (c) => {
+  if (!c) return '';
+  const copy = c.title ? `<div class="cr-copy cr-${c.pos || 'tl'}" style="${c.width ? `max-width:${c.width}%` : ''}">${c.kicker ? `<small>${esc(c.kicker)}</small>` : ''}<h5>${hi(c.title)}</h5>${c.sub ? `<p>${esc(c.sub)}</p>` : ''}</div>` : '';
+  const labels = (c.labels || []).map(l => `<span class="cr-label" style="left:${l.x}%;top:${l.y}%">${esc(l.t)}</span>`).join('');
+  const k = c.card;
+  const card = k ? `<div class="cr-card" style="left:${k.x}%;top:${k.y}%;width:${k.w || 40}%">${k.eyebrow ? `<small>${esc(k.eyebrow)}</small>` : ''}${k.title ? `<b>${esc(k.title)}</b>` : ''}${k.text ? `<p>${esc(k.text)}</p>` : ''}${k.actions ? `<div class="cr-acts">${k.actions.map((a, i) => `<span class="${i ? 'ghost' : 'go'}">${esc(a)}</span>`).join('')}</div>` : ''}</div>` : '';
+  const mark = c.logo && logoWhite ? `<img class="cr-logo cr-logo-${c.logo}" src="${logoWhite}" alt="${esc(B.name)}">` : '';
+  return `<div class="cr-layer">${copy}${labels}${card}${mark}</div>`;
 };
 const brandMark = (white) => (white ? logoWhite : logo)
   ? `<img class="logo" src="${white ? logoWhite : logo}" alt="${esc(B.name)} logo">`
@@ -61,7 +79,7 @@ const render = {
       <div class="ad${i ? '' : ' on'}" data-i="${i}">
         <div class="ad-top">${brandMark(false)}<div><b>${esc(B.name)}</b><small>Sponsored</small></div></div>
         <p class="ad-hook">${esc(v.hook)}</p>
-        ${img(v.image, 'shape')}
+        ${img(v.image, 'shape', v.creative)}
         <div class="ad-foot"><div><small>${esc(s.domain || '')}</small><b>${esc(v.headline)}</b></div><span class="btn">${esc(v.cta)}</span></div>
         ${v.note ? `<p class="fine">${esc(v.note)}</p>` : ''}
       </div>`).join('');
@@ -141,7 +159,7 @@ ${B.highlight === 'swoosh'
 .logo{height:22px;width:auto;display:block}
 /* image slots */
 .img{position:relative;overflow:hidden;background:var(--soft);aspect-ratio:${B.imageRatio || '4/5'}}
-.img img{width:100%;height:100%;object-fit:cover;display:block}
+.img>img{width:100%;height:100%;object-fit:cover;display:block}
 .img.ph{display:flex;align-items:center;justify-content:center;text-align:center;color:var(--muted);font-size:13px;font-weight:700;letter-spacing:.04em;background:linear-gradient(160deg,var(--soft),color-mix(in srgb,var(--accent) 22%,var(--soft)))}
 .img.ph small{font-weight:400;letter-spacing:0}
 ${B.imageShape === 'house'
@@ -180,6 +198,25 @@ ${B.highlight === 'swoosh' ? '' : `.close .hl,.slide .hl{color:${C.onDarkAccent 
 .ad-top .logo{height:16px}.ad-top small{display:block;color:#888;font-size:11.5px}
 .ad-hook{padding:0 16px 12px;font-size:15px;line-height:1.4}
 .ad .img{aspect-ratio:1/1;margin:0 16px}
+/* creative layer */
+.img.cr{container-type:inline-size}
+.cr-layer{position:absolute;inset:0;color:#fff;font-family:var(--body)}
+.cr-copy{position:absolute;max-width:62%}
+.cr-tl{left:7cqw;top:7cqw}.cr-tc{left:7cqw;right:7cqw;top:8cqw;max-width:none;text-align:center}.cr-bl{left:7cqw;bottom:8cqw}
+.cr-copy small{display:block;font-size:3cqw;font-weight:600;letter-spacing:.12em;text-transform:uppercase;opacity:.85;margin-bottom:2.6cqw}
+.cr-copy h5{font-family:var(--head);font-weight:400;font-size:8.6cqw;line-height:1.04;letter-spacing:-.01em;text-wrap:balance}
+.cr-copy h5 .hl{color:var(--cr-accent,#D5FF9F)}
+.cr-copy p{font-size:3.6cqw;line-height:1.35;margin-top:2.6cqw;opacity:.92;text-wrap:balance}
+.cr-label{position:absolute;transform:translate(-50%,-50%);font-size:3.2cqw;font-weight:600;letter-spacing:.02em;white-space:nowrap;text-shadow:0 1px 8px rgba(0,0,0,.25)}
+.cr-card{position:absolute;padding:3.2cqw 3.4cqw;border-radius:2.6cqw;background:rgba(255,250,246,.16);border:1px solid rgba(255,255,255,.38);backdrop-filter:blur(14px) saturate(1.2);-webkit-backdrop-filter:blur(14px) saturate(1.2);box-shadow:0 2cqw 6cqw rgba(10,20,30,.18)}
+.cr-card small{display:block;font-size:2.2cqw;font-weight:700;letter-spacing:.12em;color:#D5FF9F;margin-bottom:1.4cqw}
+.cr-card b{display:block;font-family:var(--head);font-weight:400;font-size:4.4cqw;line-height:1.12;margin-bottom:1.4cqw;text-wrap:balance}
+.cr-card p{font-size:2.8cqw;line-height:1.35;opacity:.95}
+.cr-acts{display:flex;gap:1.6cqw;margin-top:2.4cqw}
+.cr-acts span{font-size:2.4cqw;font-weight:700;padding:1.3cqw 2cqw;border-radius:1cqw;white-space:nowrap}
+.cr-acts .go{background:#D5FF9F;color:#160F29}.cr-acts .ghost{border:1px solid rgba(255,255,255,.6)}
+.cr-logo{position:absolute;height:4.4cqw;width:auto}
+.cr-logo-bl{left:7cqw;bottom:7cqw}.cr-logo-br{right:7cqw;bottom:7cqw}.cr-logo-tl{left:7cqw;top:7cqw}
 .ad-foot{display:flex;justify-content:space-between;align-items:center;gap:10px;background:#f4f4f4;margin:12px 16px 0;padding:12px;border-radius:10px;font-size:14px;line-height:1.3}
 .ad-foot small{display:block;color:#888;font-size:11.5px;text-transform:uppercase}
 .ad-foot .btn{font-size:13px;padding:8px 12px}

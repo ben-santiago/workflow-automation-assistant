@@ -62,6 +62,9 @@ update it unless Ben asks for an export.
    - Final files go to Google Drive: `Job Applications/<Company>/` (Job Applications folder id
      1qKdMEaNuLzUa43C3n1JqRFMXFVDKFmFi): resume PDF, cover letter PDF, ATS .txt, offline sample
      page .html, image prompts. Upload by file reference, never typed base64. Re-upload after rebuilds.
+     Standing rule (Ben, Dec 11 2026): when re-uploading a company's files, trash the copies they
+     replace without asking. This covers only superseded copies of files Claude uploaded to
+     Job Applications/<Company>/; any other Drive delete still needs Ben's OK.
 4. **Contact (Claude names the title, Ben confirms the person on LinkedIn).**
 5. **Apply (Ben).** Ben submits and tells Claude; Claude moves the role to "applied" on the board with a day-7 due date.
 6. **Follow up.** Day 7: short note. Day 14: send the sample-work page (or spec piece). Then mark it cold.

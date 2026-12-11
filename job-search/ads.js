@@ -28,6 +28,26 @@ const fs = require('fs'), path = require('path');
     }, [id, size]);
     await p.evaluate(() => document.fonts.ready);
     await p.waitForTimeout(150);
+    // Design-grade rag check: no one-word line anywhere, last line at least 35% of the widest.
+    const bad = await p.evaluate(() => {
+      const out = [];
+      for (const el of document.querySelectorAll('.cr-layer h5, .cr-layer p, .cr-layer b, .cr-layer small')) {
+        const words = [];
+        const w = document.createTreeWalker(el, NodeFilter.SHOW_TEXT); let n;
+        while ((n = w.nextNode())) {
+          const re = /[^\s\u00A0]+/g; let m;
+          while ((m = re.exec(n.textContent))) { const r = document.createRange(); r.setStart(n, m.index); r.setEnd(n, m.index + m[0].length); const b = r.getBoundingClientRect(); if (b.width) words.push(b); }
+        }
+        if (words.length < 3) continue;
+        const lines = [];
+        for (const b of words) { const l = lines.find(l => Math.abs(l.top - b.top) < b.height * .5); l ? (l.n++, l.l = Math.min(l.l, b.left), l.r = Math.max(l.r, b.right)) : lines.push({ top: b.top, n: 1, l: b.left, r: b.right }); }
+        if (lines.length < 2) continue;
+        const max = Math.max(...lines.map(l => l.r - l.l)), last = lines[lines.length - 1];
+        if (lines.some(l => l.n === 1) || (last.r - last.l) < max * .35) out.push(el.textContent.trim().slice(0, 60) + ' -> ' + lines.map(l => l.n).join('/') + ' words per line');
+      }
+      return out;
+    });
+    bad.forEach(b => console.warn(`RAG ${id}: ${b}`));
     const file = path.join(out, id + '.png');
     await (await p.$('.img.cr')).screenshot({ path: file });
     console.log('wrote', path.relative(process.cwd(), file));

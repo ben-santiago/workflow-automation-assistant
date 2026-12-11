@@ -60,7 +60,9 @@ update it unless Ben asks for an export.
         sample.json (headline with one *accent* word in the brand's type, kicker, sub,
         channel labels, a glass UI card, logo position). Rebuild, then
         `node job-search/ads.js <slug>` exports each ad as a 1080px PNG to `<slug>/ads/`.
-        Check every PNG by eye (logo size, text collisions, buttons inside cards, orphans).
+        ads.js also runs a design rag check (warns `RAG`): no one-word line anywhere and a last
+        line at least 35% of the widest. Fix every warning by rewording or resizing, then
+        check every PNG by eye (logo size, text collisions, buttons inside cards).
         Emails keep their headline as live text under the image, as real emails should.
         Missing images show as labeled placeholders.
      Rules: the whole page wears their brand, but the header signature and the orange

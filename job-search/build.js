@@ -12,7 +12,9 @@
 //   "coverLetter": { to, greeting, paragraphs, signoff }
 //   "portfolio": { url, display, label }   QR code to the role's sample-work page.
 //     url: the published Claude artifact link (shared: anyone with the link).
-//     display: optional short link shown as text (the QR always uses url).
+//     display: short link shown as text (the QR always uses url). If missing, the
+//     build creates ben-santiago.s.gy/<slug> via shortlink.js and saves it here.
+//     "short": false skips that.
 //     Required when the folder has a sample.json. "portfolio": false turns it off.
 // Rule: tailoring reorders and re-emphasizes; it never adds facts that are not
 // in base.json. Gaps go in content.json "gaps" for Ben, not on the page.
@@ -48,6 +50,18 @@ if (portfolio === undefined && fs.existsSync(path.join(dir, 'sample.json'))) por
 if (portfolio) {
   if (!portfolio.url) { console.error(`ERROR ${slugName}: set "portfolio": {"url": "<artifact link>"} in content.json (publish the sample page first)`); process.exit(1); }
   portfolio = { label: 'See the curated portfolio for this role', ...portfolio };
+  // Short link for the printed text (QR still uses the artifact link). Created once
+  // via Short.io, then saved in content.json so later builds reuse it.
+  if (!portfolio.display && portfolio.short !== false) {
+    try {
+      const short = require('./shortlink').ensure(portfolio.url, slugName, `${over.company || slugName} · ${over.role || 'portfolio'}`);
+      portfolio.display = short;
+      const saved = JSON.parse(fs.readFileSync(own, 'utf8'));
+      saved.portfolio = { ...saved.portfolio, display: short };
+      fs.writeFileSync(own, JSON.stringify(saved, null, 2) + '\n');
+      console.log('short link ->', short);
+    } catch (e) { console.warn('WARNING: no short link, printing the full URL (' + e.message + ')'); }
+  }
 }
 const qrSvg = url => {
   const m = require('qrcode').create(url, { errorCorrectionLevel: 'M' }).modules;

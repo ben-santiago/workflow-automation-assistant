@@ -29,7 +29,10 @@ update it unless Ben asks for an export.
    - Every resume and cover letter for a role with a sample page gets a QR code + "See the
      curated portfolio for this role". The QR goes to the sample page's Claude artifact link:
      set `"portfolio": {"url": "<artifact link>", "display": "<short link>"}` in content.json
-     (display is optional text; the QR always uses the artifact link). The ATS text gets the
+     (the QR always uses the artifact link). If display is missing, the build creates
+     ben-santiago.s.gy/<slug> through Short.io (`job-search/shortlink.js`) and saves it.
+     The Short.io key is a network secret on the cloud environment (host api.short.io),
+     never in the repo or chat. The ATS text gets the
      URL as a line. Ben shares the artifact (anyone with the link) before he submits. Resumes stay in Ben's own brand;
      only the sample page takes on the company's brand.
    - A roles get an interactive **sample-work page** (replaces the spec PDF):

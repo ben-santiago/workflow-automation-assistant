@@ -197,6 +197,32 @@ section{padding:88px 0;border-top:1px solid var(--line)}
 .proof-row{display:grid;grid-template-columns:1.1fr 1.4fr .8fr;gap:20px;padding:16px 0;border-bottom:1px solid var(--line);align-items:baseline}
 .proof-row .v{font-size:17px}.proof-row .v .now{display:none}.show-now .proof-row .v .now{display:inline}.show-now .proof-row .v .before{display:none}
 .proof-row .big{font-family:var(--head);font-size:30px;color:var(--primary);line-height:1}.proof-row .big small{display:block;font-family:var(--body);font-size:12.5px;color:var(--muted)}
+/* test case */
+.test{margin:34px 0 54px}
+.test h3{font-family:var(--head);font-weight:var(--hw);font-size:clamp(26px,3vw,34px);margin-bottom:6px}
+.t-meta{color:var(--muted);font-size:14.5px;margin-bottom:24px}
+.t-ads{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+.t-ad{position:relative;background:var(--soft);border-radius:var(--r);padding:18px;border:2px solid transparent}
+.t-ad.win{border-color:var(--accent);background:#fff;box-shadow:0 14px 40px rgba(0,0,0,.07)}
+.t-tag{display:inline-block;font-size:12px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;padding:5px 12px;border-radius:99px;background:var(--line);color:var(--ink);margin-bottom:12px}
+.t-ad.win .t-tag{background:var(--accent);color:var(--accentInk,var(--ink))}
+.t-frame{aspect-ratio:1/1;background:var(--dark);border-radius:10px;overflow:hidden;display:flex;justify-content:center}
+.t-frame img{height:100%;width:auto;max-width:100%;object-fit:contain;display:block}
+.t-ad h4{font-size:21px;margin:16px 0 2px}.t-angle{font-size:14px;color:var(--muted);margin-bottom:14px}
+.t-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.t-stats div{background:#fff;border-radius:8px;padding:10px 12px;border:1px solid var(--line)}
+.t-ad.win .t-stats div{background:var(--soft);border-color:transparent}
+.t-stats small{display:block;font-size:12px;color:var(--muted)}
+.t-stats b{font-family:var(--head);font-size:clamp(22px,2.4vw,30px);line-height:1.15;color:var(--ink)}
+.t-ad.win .t-stats b{color:var(--primary)}
+.test h5{font-size:13px;letter-spacing:.12em;text-transform:uppercase;margin:34px 0 12px}
+.t-acct{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.t-acct div{border-top:3px solid var(--primary);padding-top:12px}
+.t-acct small{display:block;font-size:13px;color:var(--muted)}
+.t-acct p{font-size:17px;margin:4px 0}.t-acct .was{color:var(--muted)}.t-acct b{font-family:var(--head);font-size:30px;color:var(--primary)}
+.t-acct em{font-style:normal;font-size:13px;color:var(--muted)}
+.t-sub{font-family:var(--head);font-weight:var(--hw);font-size:clamp(24px,2.6vw,30px);margin-top:10px}
+@media (max-width:760px){.t-ads,.t-acct{grid-template-columns:1fr}.t-stats{gap:6px}.t-stats div{padding:9px 8px}.t-stats small{font-size:11px;white-space:nowrap}}
 /* close */
 .close{background:var(--dark);color:var(--on-dark);border:0}
 .close .kicker{color:#F4C65D}
@@ -306,8 +332,9 @@ US POSTAGE</div><div class="addr"><i></i><i></i><i></i></div><small class="code
   <div class="two"><div class="card"><h4>Where AI helps</h4><ul><li>Turning one approved concept into sizes and variants</li><li>Building layouts from the design system's templates</li><li>Image concepts and consistent visual styles</li><li>Production ops: data matching, resizing, file prep</li></ul></div>
   <div class="card"><h4>Where craft and review win</h4><ul><li>The idea and the hook</li><li>Final type, image and layout choices</li><li>Every claim, rate and disclosure: approved copy is pasted in, never regenerated</li><li>Anything a regulator or a homeowner will read closely</li></ul></div></div></div></section>
 
-<section id="proof" class=""><div class="wrap"><p class="kicker">Proof</p><h2>What this looks like <span class="hl">in practice</span>.</h2><p class="lede">Real before-and-now numbers from systems I built in my current role. Toggle to compare.</p>
-  <div class="toggle"><button class="on" data-v="before">Before</button><button data-v="now">Now</button></div>
+<section id="proof" class=""><div class="wrap"><p class="kicker">Proof</p><h2>What this looks like <span class="hl">in practice</span>.</h2><p class="lede">Real numbers from my current role: one head-to-head ad test, then the production systems that make testing like this cheap.</p>
+  <div class="test"><h3>One ad test, <span class="hl">start to finish</span>.</h3><p class="t-meta">Record360 · Meta · EMEA lookalike audience · Nov 18 – Dec 11, 2026 · same ad set, so the creative was the only variable</p><div class="t-ads"><div class="t-ad win"><span class="t-tag">Winner</span><div class="t-frame"><img src="img/r360-test-winner.jpg" alt="“Missed damage costs you.” ad" loading="lazy"></div><h4>“Missed damage costs you.”</h4><p class="t-angle">Cost of a miss · “See it in action” CTA</p><div class="t-stats"><div><small>Leads</small><b>27</b></div><div><small>Click-through</small><b>1.86%</b></div><div><small>Cost per lead</small><b>$55.72</b></div></div></div><div class="t-ad"><span class="t-tag">Underperformed</span><div class="t-frame"><img src="img/r360-test-under.jpg" alt="“The chip your inspector missed.” ad" loading="lazy"></div><h4>“The chip your inspector missed.”</h4><p class="t-angle">Human oversight · “Get a demo” CTA</p><div class="t-stats"><div><small>Leads</small><b>0</b></div><div><small>Click-through</small><b>1.58%</b></div><div><small>Cost per lead</small><b>—</b></div></div></div></div><p class="fine">Spend: $1,504 on the winner, $189 on the other. Both got clicks; only the cost-of-a-miss message turned them into leads.</p><h5>Across the Record360 account, before vs. after this campaign launched</h5><div class="t-acct"><div><small>Leads per day</small><p><span class="was">2.7</span> → <b>6.3</b></p></div><div><small>Average cost per lead</small><p><span class="was">$357</span> → <b>$184</b></p><em>48% lower</em></div><div><small>Blended click-through</small><p><span class="was">3.78%</span> → <b>2.98%</b></p><em>dipped as spend moved to broader placements</em></div></div><p class="note">What I'd test next: the two ads changed both the message and the CTA, so the test can't say which one did the work. The next round keeps the oversight message and swaps in “See it in action” to isolate it. That's the loop I'd run with Growth at Point: read the result, name what it can't tell you, and design the next test to answer it.</p><p class="fine">I made both ads with our product manager. Our growth marketing manager ran the media. Results pulled from Meta Ads.</p></div>
+  <h3 class="t-sub">Production speed</h3><div class="toggle"><button class="on" data-v="before">Before</button><button data-v="now">Now</button></div>
   <div class="proof"><div class="proof-row"><b>Record360 ad sets</b><span class="v"><span class="before">~2 days per set</span><span class="now">1–2 hrs</span></span><span class="big">85%+<small>less time</small></span></div><div class="proof-row"><b>Social carousels</b><span class="v"><span class="before">45+ min each</span><span class="now">50–70 in ~20 min</span></span><span class="big">95%+<small>less time</small></span></div><div class="proof-row"><b>Social posts</b><span class="v"><span class="before">~40 min each</span><span class="now">50–70 in ~40 min</span></span><span class="big">95%+<small>less time</small></span></div><div class="proof-row"><b>One-pagers</b><span class="v"><span class="before">1–3 hrs each</span><span class="now">~10 min with review</span></span><span class="big">80%+<small>less time</small></span></div><div class="proof-row"><b>Print ad resizing</b><span class="v"><span class="before">1–3 hrs</span><span class="now">~5 min (automated)</span></span><span class="big">90%+<small>less time</small></span></div></div>
   <p class="fine">(conservative estimates, refined over 6–9 months of iteration). Real numbers from my current role at Point of Rental Software.</p></div></section>
 

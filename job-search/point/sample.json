@@ -477,7 +477,7 @@
   "proof": {
     "kicker": "Proof",
     "title": "What this looks like *in practice*.",
-    "intro": "Real before-and-now numbers from systems I built in my current role. Toggle to compare.",
+    "intro": "Real numbers from my current role: one head-to-head ad test, then the production systems that make testing like this cheap.",
     "rows": [
       5,
       3,
@@ -505,5 +505,75 @@
     "point-lp-2": "Portrait 4:5 lifestyle photo. Young family at a kitchen island, parent helping a child with homework, warm evening light. Candid.",
     "point-lp-3": "Portrait 4:5 lifestyle photo. Couple in their 50s dancing in their living room, playful, bright daylight. Candid.",
     "point-mail-scene": "Landscape 3:2 photo of direct mail on a warm light-wood kitchen counter in soft morning light. Two blank matte white landscape 9x6 postcards lie flat, not overlapping, all corners visible; an envelope, house keys, a speckled mug and a small plant near the edges. High angle. Nothing printed. No text or logos."
+  },
+  "test": {
+    "title": "One ad test, *start to finish*.",
+    "meta": "Record360 · Meta · EMEA lookalike audience · Nov 18 – Dec 11, 2026 · same ad set, so the creative was the only variable",
+    "role": "I made both ads with our product manager. Our growth marketing manager ran the media. Results pulled from Meta Ads.",
+    "ads": [
+      {
+        "img": "r360-test-winner",
+        "tag": "Winner",
+        "name": "“Missed damage costs you.”",
+        "angle": "Cost of a miss · “See it in action” CTA",
+        "stats": [
+          [
+            "Leads",
+            "27"
+          ],
+          [
+            "Click-through",
+            "1.86%"
+          ],
+          [
+            "Cost per lead",
+            "$55.72"
+          ]
+        ]
+      },
+      {
+        "img": "r360-test-under",
+        "tag": "Underperformed",
+        "name": "“The chip your inspector missed.”",
+        "angle": "Human oversight · “Get a demo” CTA",
+        "stats": [
+          [
+            "Leads",
+            "0"
+          ],
+          [
+            "Click-through",
+            "1.58%"
+          ],
+          [
+            "Cost per lead",
+            "—"
+          ]
+        ]
+      }
+    ],
+    "spendNote": "Spend: $1,504 on the winner, $189 on the other. Both got clicks; only the cost-of-a-miss message turned them into leads.",
+    "accountTitle": "Across the Record360 account, before vs. after this campaign launched",
+    "account": [
+      [
+        "Leads per day",
+        "2.7",
+        "6.3",
+        ""
+      ],
+      [
+        "Average cost per lead",
+        "$357",
+        "$184",
+        "48% lower"
+      ],
+      [
+        "Blended click-through",
+        "3.78%",
+        "2.98%",
+        "dipped as spend moved to broader placements"
+      ]
+    ],
+    "next": "What I'd test next: the two ads changed both the message and the CTA, so the test can't say which one did the work. The next round keeps the oversight message and swaps in “See it in action” to isolate it. That's the loop I'd run with Growth at Point: read the result, name what it can't tell you, and design the next test to answer it."
   }
 }

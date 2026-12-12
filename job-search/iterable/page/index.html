@@ -197,6 +197,32 @@ section{padding:88px 0;border-top:1px solid var(--line)}
 .proof-row{display:grid;grid-template-columns:1.1fr 1.4fr .8fr;gap:20px;padding:16px 0;border-bottom:1px solid var(--line);align-items:baseline}
 .proof-row .v{font-size:17px}.proof-row .v .now{display:none}.show-now .proof-row .v .now{display:inline}.show-now .proof-row .v .before{display:none}
 .proof-row .big{font-family:var(--head);font-size:30px;color:var(--primary);line-height:1}.proof-row .big small{display:block;font-family:var(--body);font-size:12.5px;color:var(--muted)}
+/* test case */
+.test{margin:34px 0 54px}
+.test h3{font-family:var(--head);font-weight:var(--hw);font-size:clamp(26px,3vw,34px);margin-bottom:6px}
+.t-meta{color:var(--muted);font-size:14.5px;margin-bottom:24px}
+.t-ads{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+.t-ad{position:relative;background:var(--soft);border-radius:var(--r);padding:18px;border:2px solid transparent}
+.t-ad.win{border-color:var(--accent);background:#fff;box-shadow:0 14px 40px rgba(0,0,0,.07)}
+.t-tag{display:inline-block;font-size:12px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;padding:5px 12px;border-radius:99px;background:var(--line);color:var(--ink);margin-bottom:12px}
+.t-ad.win .t-tag{background:var(--accent);color:var(--accentInk,var(--ink))}
+.t-frame{aspect-ratio:1/1;background:var(--dark);border-radius:10px;overflow:hidden;display:flex;justify-content:center}
+.t-frame img{height:100%;width:auto;max-width:100%;object-fit:contain;display:block}
+.t-ad h4{font-size:21px;margin:16px 0 2px}.t-angle{font-size:14px;color:var(--muted);margin-bottom:14px}
+.t-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.t-stats div{background:#fff;border-radius:8px;padding:10px 12px;border:1px solid var(--line)}
+.t-ad.win .t-stats div{background:var(--soft);border-color:transparent}
+.t-stats small{display:block;font-size:12px;color:var(--muted)}
+.t-stats b{font-family:var(--head);font-size:clamp(22px,2.4vw,30px);line-height:1.15;color:var(--ink)}
+.t-ad.win .t-stats b{color:var(--primary)}
+.test h5{font-size:13px;letter-spacing:.12em;text-transform:uppercase;margin:34px 0 12px}
+.t-acct{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.t-acct div{border-top:3px solid var(--primary);padding-top:12px}
+.t-acct small{display:block;font-size:13px;color:var(--muted)}
+.t-acct p{font-size:17px;margin:4px 0}.t-acct .was{color:var(--muted)}.t-acct b{font-family:var(--head);font-size:30px;color:var(--primary)}
+.t-acct em{font-style:normal;font-size:13px;color:var(--muted)}
+.t-sub{font-family:var(--head);font-weight:var(--hw);font-size:clamp(24px,2.6vw,30px);margin-top:10px}
+@media (max-width:760px){.t-ads,.t-acct{grid-template-columns:1fr}}
 /* close */
 .close{background:var(--dark);color:var(--on-dark);border:0}
 .close .kicker{color:#D5FF9F}
@@ -295,6 +321,7 @@ footer p{opacity:.6;max-width:820px;border-top:1px solid color-mix(in srgb,var(-
   <div class="card"><h4>Where craft and review win</h4><ul><li>The idea, the angle and the headline</li><li>Final type, image and color decisions</li><li>Product imagery and claims: approved copy and demo data are pasted in, never generated</li><li>Anything that defines what the brand is</li></ul></div></div></div></section>
 
 <section id="proof" class=""><div class="wrap"><p class="kicker">Proof</p><h2>What this looks like <span class="hl">in practice</span>.</h2><p class="lede">Real before-and-now numbers from systems I built in my current role. Toggle to compare.</p>
+  
   <div class="toggle"><button class="on" data-v="before">Before</button><button data-v="now">Now</button></div>
   <div class="proof"><div class="proof-row"><b>Record360 ad sets</b><span class="v"><span class="before">~2 days per set</span><span class="now">1–2 hrs</span></span><span class="big">85%+<small>less time</small></span></div><div class="proof-row"><b>Slide decks</b><span class="v"><span class="before">~1 day of design, 2–3 day turnaround</span><span class="now">~4 min from outline</span></span><span class="big">90%+<small>less time</small></span></div><div class="proof-row"><b>Marketing emails</b><span class="v"><span class="before">~½ day each; 10/month</span><span class="now">Minutes each; up to 30/month</span></span><span class="big">3×<small>output, ~90% less time</small></span></div><div class="proof-row"><b>Social carousels</b><span class="v"><span class="before">45+ min each</span><span class="now">50–70 in ~20 min</span></span><span class="big">95%+<small>less time</small></span></div><div class="proof-row"><b>One-pagers</b><span class="v"><span class="before">1–3 hrs each</span><span class="now">~10 min with review</span></span><span class="big">80%+<small>less time</small></span></div></div>
   <p class="fine">(conservative estimates, refined over 6–9 months of iteration). Real numbers from my current role at Point of Rental Software.</p></div></section>
@@ -303,7 +330,7 @@ footer p{opacity:.6;max-width:820px;border-top:1px solid color-mix(in srgb,var(-
   <p class="kicker">Next step</p>
   <h2>Let's <span class="hl">talk it through</span>.</h2>
   <p class="lede">This is a sketch from the outside. I'd love to hear where Iterable's brand is today and pressure-test this plan with you.</p>
-  <div class="ctas"><a class="go" href="mailto:ben@gen1creative.com?subject=Iterable%20Lead%20Brand%20Designer%3A%20let's%20talk">Email me</a><a class="alt" href="https://linkedin.com/in/ben-santiago" target="_blank" rel="noopener">Connect on LinkedIn</a></div>
+  <div class="ctas"><a class="go" href="mailto:bensantiagophotography@gmail.com?subject=Iterable%20Lead%20Brand%20Designer%3A%20let's%20talk">Email me</a><a class="alt" href="https://linkedin.com/in/ben-santiago" target="_blank" rel="noopener">Connect on LinkedIn</a></div>
   <div class="who"><img src="img/headshot.jpg" alt="Ben Santiago"><div><b>Ben Santiago</b><small>Creative Lead · AI Creative Systems · Fort Worth, TX</small></div></div>
 </div></section>
 <footer><div class="wrap"><p>Concept work by Ben Santiago to show how I'd approach the Lead Brand Designer role. Not affiliated with or approved by Iterable. Iterable's name, logo and brand elements belong to Iterable and appear only inside sample mockups. Product names are used as published on iterable.com. All copy is draft. No numbers on this page are Iterable's results. Fonts are close free matches to Iterable's licensed typefaces.</p></div></footer>

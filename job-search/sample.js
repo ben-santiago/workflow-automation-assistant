@@ -155,6 +155,18 @@ const render = {
 
 // ---------- page ----------
 const proofRows = (d.proof.rows || []).map(i => base.systemsPage.beforeNow[i]);
+const testBlock = () => {
+  const t = d.test; if (!t) return '';
+  const ad = a => '<div class="t-ad' + (a.tag === 'Winner' ? ' win' : '') + '"><span class="t-tag">' + esc(a.tag) + '</span>'
+    + '<div class="t-frame"><img src="' + copyImg('images/' + a.img + '.jpg') + '" alt="' + esc(a.name) + ' ad" loading="lazy"></div>'
+    + '<h4>' + esc(a.name) + '</h4><p class="t-angle">' + esc(a.angle) + '</p>'
+    + '<div class="t-stats">' + a.stats.map(x => '<div><small>' + esc(x[0]) + '</small><b>' + esc(x[1]) + '</b></div>').join('') + '</div></div>';
+  return '<div class="test"><h3>' + hi(t.title) + '</h3><p class="t-meta">' + esc(t.meta) + '</p>'
+    + '<div class="t-ads">' + t.ads.map(ad).join('') + '</div>'
+    + '<p class="fine">' + esc(t.spendNote) + '</p>'
+    + '<h5>' + esc(t.accountTitle) + '</h5><div class="t-acct">' + t.account.map(r => '<div><small>' + esc(r[0]) + '</small><p><span class="was">' + esc(r[1]) + '</span> → <b>' + esc(r[2]) + '</b></p>' + (r[3] ? '<em>' + esc(r[3]) + '</em>' : '') + '</div>').join('') + '</div>'
+    + '<p class="note">' + esc(t.next) + '</p><p class="fine">' + esc(t.role) + '</p></div>';
+};
 const section = (id, kicker, title, body, cls = '') => `<section id="${id}" class="${cls}"><div class="wrap"><p class="kicker">${esc(kicker)}</p><h2>${hi(title)}</h2>${body}</div></section>`;
 
 const html = `<!DOCTYPE html>
@@ -354,6 +366,32 @@ ${B.highlight === 'swoosh' ? '' : `.close .hl,.slide .hl{color:${C.onDarkAccent 
 .proof-row{display:grid;grid-template-columns:1.1fr 1.4fr .8fr;gap:20px;padding:16px 0;border-bottom:1px solid var(--line);align-items:baseline}
 .proof-row .v{font-size:17px}.proof-row .v .now{display:none}.show-now .proof-row .v .now{display:inline}.show-now .proof-row .v .before{display:none}
 .proof-row .big{font-family:var(--head);font-size:30px;color:var(--primary);line-height:1}.proof-row .big small{display:block;font-family:var(--body);font-size:12.5px;color:var(--muted)}
+/* test case */
+.test{margin:34px 0 54px}
+.test h3{font-family:var(--head);font-weight:var(--hw);font-size:clamp(26px,3vw,34px);margin-bottom:6px}
+.t-meta{color:var(--muted);font-size:14.5px;margin-bottom:24px}
+.t-ads{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+.t-ad{position:relative;background:var(--soft);border-radius:var(--r);padding:18px;border:2px solid transparent}
+.t-ad.win{border-color:var(--accent);background:#fff;box-shadow:0 14px 40px rgba(0,0,0,.07)}
+.t-tag{display:inline-block;font-size:12px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;padding:5px 12px;border-radius:99px;background:var(--line);color:var(--ink);margin-bottom:12px}
+.t-ad.win .t-tag{background:var(--accent);color:var(--accentInk,var(--ink))}
+.t-frame{aspect-ratio:1/1;background:var(--dark);border-radius:10px;overflow:hidden;display:flex;justify-content:center}
+.t-frame img{height:100%;width:auto;max-width:100%;object-fit:contain;display:block}
+.t-ad h4{font-size:21px;margin:16px 0 2px}.t-angle{font-size:14px;color:var(--muted);margin-bottom:14px}
+.t-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.t-stats div{background:#fff;border-radius:8px;padding:10px 12px;border:1px solid var(--line)}
+.t-ad.win .t-stats div{background:var(--soft);border-color:transparent}
+.t-stats small{display:block;font-size:12px;color:var(--muted)}
+.t-stats b{font-family:var(--head);font-size:clamp(22px,2.4vw,30px);line-height:1.15;color:var(--ink)}
+.t-ad.win .t-stats b{color:var(--primary)}
+.test h5{font-size:13px;letter-spacing:.12em;text-transform:uppercase;margin:34px 0 12px}
+.t-acct{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.t-acct div{border-top:3px solid var(--primary);padding-top:12px}
+.t-acct small{display:block;font-size:13px;color:var(--muted)}
+.t-acct p{font-size:17px;margin:4px 0}.t-acct .was{color:var(--muted)}.t-acct b{font-family:var(--head);font-size:30px;color:var(--primary)}
+.t-acct em{font-style:normal;font-size:13px;color:var(--muted)}
+.t-sub{font-family:var(--head);font-weight:var(--hw);font-size:clamp(24px,2.6vw,30px);margin-top:10px}
+@media (max-width:760px){.t-ads,.t-acct{grid-template-columns:1fr}.t-stats{gap:6px}.t-stats div{padding:9px 8px}.t-stats small{font-size:11px;white-space:nowrap}}
 /* close */
 .close{background:var(--dark);color:var(--on-dark);border:0}
 .close .kicker{color:${C.onDarkAccent || C.accent}}
@@ -410,7 +448,8 @@ ${section('ai', d.ai.kicker, d.ai.title, `<p class="lede">${esc(d.ai.intro)}</p>
   <div class="card"><h4>${esc(d.ai.craftTitle || 'Where craft and review win')}</h4><ul>${d.ai.craft.map(x => `<li>${esc(x)}</li>`).join('')}</ul></div></div>`)}
 
 ${section('proof', d.proof.kicker, d.proof.title, `<p class="lede">${esc(d.proof.intro)}</p>
-  <div class="toggle"><button class="on" data-v="before">Before</button><button data-v="now">Now</button></div>
+  ${testBlock()}
+  ${d.test ? '<h3 class="t-sub">Production speed</h3>' : ''}<div class="toggle"><button class="on" data-v="before">Before</button><button data-v="now">Now</button></div>
   <div class="proof">${proofRows.map(r => `<div class="proof-row"><b>${esc(r[0])}</b><span class="v"><span class="before">${esc(r[1])}</span><span class="now">${esc(r[2])}</span></span><span class="big">${esc(r[3])}<small>${esc(r[4])}</small></span></div>`).join('')}</div>
   <p class="fine">${esc(base.impactNote)}. Real numbers from my current role at Point of Rental Software.</p>`)}
 

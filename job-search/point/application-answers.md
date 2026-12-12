@@ -37,16 +37,18 @@ Draft (all facts from the resume; edit freely):
 > I built a concept page for this role, showing how I'd approach Point's paid social, direct mail and landing pages:
 > https://ben-santiago.s.gy/point.
 >
-> One example: I'm the creative lead for Point of Rental and Record360, two B2B SaaS brands,
-> and I led both through a full rebrand. I designed the brand system and then rebuilt
-> production around it. A Record360 paid ad set used to take about 2 days. It now takes
-> 1–2 hours, and 50–70 social carousels come out of a single 20-minute session. I set the
-> direction, wrote and designed the work, and built the templates and AI pipeline behind
-> it. The result is that we can make far more variations to test without lowering the
-> quality bar. That's the engine I'd want to build with Growth at Point.
+> One example with results: I created two Meta ad concepts for Record360's 360AI feature
+> with our product manager, and our growth marketing manager ran them head to head in the
+> same ad set, so the creative was the only variable. The "missed damage costs you" message
+> drove 27 leads; the "chip your inspector missed" message got clicks but no leads. After
+> the campaign launched, the account's cost per lead fell 48% and leads per day rose 2.3×.
+> The test changed the message and the CTA at once, so the next round isolates the CTA.
+> That read-the-result, design-the-next-test loop is what I'd build with Growth at Point,
+> on top of production systems that cut a Record360 ad set from ~2 days to 1–2 hours.
+> The concept page shows the full test.
 
-(If you have any CTR, CPL or lead numbers from those ads, add one sentence here; that's
-what this question is fishing for. Don't estimate.)
+(Kept to relative numbers on purpose. Dollar figures, like cost per lead and spend, are
+for the interview.)
 
 ## AI question (required)
 > How are you currently using AI tools in your creative workflow? One specific example

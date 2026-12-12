@@ -7,9 +7,9 @@ SUMMARY
 I'm a creative lead who builds the studio behind the work. I run creative for two B2B SaaS brands across brand, paid and organic social, email, print and digital ads, web and events, and I set the quality bar for all of it. Over the past year I rebuilt production around a machine-readable design system, self-serve templates and AI pipelines. Ad sets went from about 2 days to 1–2 hours, and colleagues now produce on-brand one-pagers, emails and slides that come back 95–100% done. I'm hands-on in design, copy, photo and video, and I decide where AI helps and where craft and human review have to win.
 
 SELECTED IMPACT (conservative estimates)
+- 48% lower Record360 cost per lead, with 2.3× the leads per day, after my 360AI ad campaign launched
 - 85%+ less time per Record360 ad set: from ~2 days to 1–2 hours
 - 50–70 social carousels in a ~20-minute session, where each used to take 45+ minutes
-- 3× the email output in ¼ of the time: from about 10 emails a month (~40 hrs) to 30 a month (~10 hrs)
 - 95–100% done on the first pass: what colleagues hand in from my self-serve templates
 
 EXPERIENCE
@@ -19,6 +19,7 @@ Point of Rental Software (Point of Rental and Record360) | Jun 2025 – Present
 - Lead creative for two B2B SaaS brands through a full rebrand. The work spans social (6 platforms), email, print and digital ads, web, tradeshows and an international customer conference (IC26).
 - Built a machine-readable brand design system in Claude Design, version-controlled in GitHub. Slides, one-pagers, mockups and social graphics now start from the brand instead of a blank page.
 - Cut Record360 ad set production from ~2 days to 1–2 hours, and social carousels from 45+ minutes each to 50–70 in a ~20-minute session.
+- Created two 360AI Meta ad concepts with our product manager and tested them head to head with our growth marketing manager. The cost-of-a-miss message drove 27 leads to the other's 0, and after launch the account's cost per lead fell 48% with 2.3× the leads per day.
 - Built an email production system (a Claude Project feeding ActiveCampaign) with tokenized HTML templates and a voice-and-messaging knowledge base. Copy has to be approved before any HTML is generated.
 - Made creative self-serve: template builders and a four-part training program let product and marketing colleagues produce near-final one-pagers and conference slides. Most come back 95–100% done on the first pass.
 - Built code-based tools where output has to be exact: an HTML brand-pattern generator, a branded QR code generator built with Claude Code, and spreadsheet-to-print CMYK business cards.

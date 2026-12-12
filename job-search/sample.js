@@ -164,7 +164,7 @@ const testBlock = () => {
   return '<div class="test"><h3>' + hi(t.title) + '</h3><p class="t-meta">' + esc(t.meta) + '</p>'
     + '<div class="t-ads">' + t.ads.map(ad).join('') + '</div>'
     + '<p class="fine">' + esc(t.spendNote) + '</p>'
-    + '<h5>' + esc(t.accountTitle) + '</h5><div class="t-acct">' + t.account.map(r => '<div><small>' + esc(r[0]) + '</small><p><span class="was">' + esc(r[1]) + '</span> → <b>' + esc(r[2]) + '</b></p>' + (r[3] ? '<em>' + esc(r[3]) + '</em>' : '') + '</div>').join('') + '</div>'
+    + '<h5>' + esc(t.accountTitle) + '</h5><div class="t-acct">' + t.account.map(r => '<div><small>' + esc(r[0]) + '</small><p>' + (r[1] ? '<span class="was">' + esc(r[1]) + '</span> → ' : '') + '<b>' + esc(r[2]) + '</b></p>' + (r[3] ? '<em>' + esc(r[3]) + '</em>' : '') + '</div>').join('') + '</div>'
     + '<p class="note">' + esc(t.next) + '</p><p class="fine">' + esc(t.role) + '</p></div>';
 };
 const section = (id, kicker, title, body, cls = '') => `<section id="${id}" class="${cls}"><div class="wrap"><p class="kicker">${esc(kicker)}</p><h2>${hi(title)}</h2>${body}</div></section>`;

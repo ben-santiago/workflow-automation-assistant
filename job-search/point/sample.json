@@ -526,8 +526,8 @@
             "1.86%"
           ],
           [
-            "Cost per lead",
-            "$55.72"
+            "Budget share",
+            "89%"
           ]
         ]
       },
@@ -546,26 +546,26 @@
             "1.58%"
           ],
           [
-            "Cost per lead",
-            "—"
+            "Budget share",
+            "11%"
           ]
         ]
       }
     ],
-    "spendNote": "Spend: $1,504 on the winner, $189 on the other. Both got clicks; only the cost-of-a-miss message turned them into leads.",
-    "accountTitle": "Across the Record360 account, before vs. after this campaign launched",
+    "spendNote": "The winner received about 8× the budget as the test ran, so read the other ad's zero as a clear signal, not a final verdict. Both got clicks; only the cost-of-a-miss message turned them into leads.",
+    "accountTitle": "Across the Record360 account, after this campaign launched",
     "account": [
       [
         "Leads per day",
-        "2.7",
-        "6.3",
-        ""
+        "",
+        "2.3×",
+        "vs. the 6 days before launch"
       ],
       [
         "Average cost per lead",
-        "$357",
-        "$184",
-        "48% lower"
+        "",
+        "48%",
+        "vs. the 6 days before launch"
       ],
       [
         "Blended click-through",

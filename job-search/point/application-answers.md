@@ -35,7 +35,7 @@ produced) and 12 live product webinars.
 Draft (all facts from the resume; edit freely):
 
 > I built a concept page for this role, showing how I'd approach Point's paid social, direct mail and landing pages:
-> https://ben-santiago.s.gy/point. My broader portfolio is at gen1creative.com.
+> https://ben-santiago.s.gy/point.
 >
 > One example: I'm the creative lead for Point of Rental and Record360, two B2B SaaS brands,
 > and I led both through a full rebrand. I designed the brand system and then rebuilt

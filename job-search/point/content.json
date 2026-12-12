@@ -44,5 +44,12 @@
   "portfolio": {
     "url": "https://claude.ai/artifact/KN4xVVTgLyFEaZvRkyRixR",
     "display": "https://ben-santiago.s.gy/point"
-  }
+  },
+  "contact": [
+    "Fort Worth, TX",
+    "bensantiagophotography@gmail.com",
+    "860-830-4013",
+    "linkedin.com/in/ben-santiago"
+  ],
+  "footer": "Ben Santiago · bensantiagophotography@gmail.com · linkedin.com/in/ben-santiago"
 }

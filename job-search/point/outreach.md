@@ -24,9 +24,9 @@ Skip the recruiters. They already sent the no, and they can't overrule the scree
 How to find them: open Point's LinkedIn company page, then People, and search "marketing",
 "growth" and "brand".
 
-## 1 · Hiring manager: connection note (258 / 300 characters)
+## 1 · Hiring manager: connection note (193 / 200 characters)
 
-> Hi Shoji, I applied for Point's Creative Director role and was screened out. I don't have 5+ years managing a team, but I built a concept for Point's ads, mailer and testing plan that I think makes the case: ben-santiago.s.gy/point. I'd value 15 minutes. Ben
+> Hi Shoji, I applied for Point's Creative Director role and was screened out. I'm short on years leading a team, so I built a concept to make the case: ben-santiago.s.gy/point. Worth 15 min? Ben
 
 ### After they accept (message)
 
@@ -44,9 +44,9 @@ How to find them: open Point's LinkedIn company page, then People, and search "m
 > If it's useful, I'd love 15 minutes to hear where Point's creative is headed. If the
 > timing isn't right, I'd still really value your honest read on the page.
 
-## 2 · Head of Growth Marketing: connection note (259 / 300 characters)
+## 2 · Head of Growth Marketing: connection note (186 / 200 characters, before the name)
 
-> Hi [Name], I applied for Point's Creative Director role. I built a concept for your paid social and mailer, plus a real Meta test I ran (27 leads to 0, cost per lead down 48%): ben-santiago.s.gy/point. I'd love your take as the person who'd run the tests. Ben
+> Hi [Name], I applied for Point's Creative Director role. My concept + a real Meta test (27 leads to 0, CPL down 48%): ben-santiago.s.gy/point. I'd love your take as the testing lead. Ben
 
 ## Cadence
 

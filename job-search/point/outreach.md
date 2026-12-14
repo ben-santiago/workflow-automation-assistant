@@ -14,8 +14,8 @@ Ben sends everything. Claude never messages anyone or connects on LinkedIn.
 
 | Order | Person | Why | Source |
 |---|---|---|---|
-| 1 | Shoji Ueki, Head of Marketing & Analytics (confirm still current) | Most likely the person this role reports to | TechCrunch author bio (undated) |
-| 2 | Head of Growth Marketing (name not public) | The role runs creative testing with Growth | Point job postings |
+| 1 | Shoji Ueki, Chief Growth Officer (confirmed by Ben) | Executive over Growth, and likely over this role or one level above it. Testing results are his language. | Ben, LinkedIn |
+| 2 | Head of Growth Marketing (name not public; probably reports to Shoji) | The role runs creative testing with Growth | Point job postings |
 | 3 | Someone on the brand / product marketing team (find on LinkedIn) | A peer who can walk the page over internally | Point careers page lists brand-team roles |
 | Optional | Eddie Lim, founder | Only if 1 and 2 go quiet after a week | CB Insights |
 
@@ -24,9 +24,9 @@ Skip the recruiters. They already sent the no, and they can't overrule the scree
 How to find them: open Point's LinkedIn company page, then People, and search "marketing",
 "growth" and "brand".
 
-## 1 · Hiring manager: connection note (193 / 200 characters)
+## 1 · Shoji Ueki, Chief Growth Officer: connection note (190 / 200 characters)
 
-> Hi Shoji, I applied for Point's Creative Director role and was screened out. I'm short on years leading a team, so I built a concept to make the case: ben-santiago.s.gy/point. Worth 15 min? Ben
+> Hi Shoji, I applied for Point's Creative Director role and was screened out. My concept and a real Meta test (27 leads to 0, CPL down 48%) make the case: ben-santiago.s.gy/point. 15 min? Ben
 
 ### After they accept (message)
 
@@ -41,8 +41,9 @@ How to find them: open Point's LinkedIn company page, then People, and search "m
 >
 > ben-santiago.s.gy/point
 >
-> If it's useful, I'd love 15 minutes to hear where Point's creative is headed. If the
-> timing isn't right, I'd still really value your honest read on the page.
+> If it's useful, I'd love 15 minutes to hear how your team thinks about creative testing
+> and where it's headed. If the timing isn't right, I'd still really value your honest read
+> on the page.
 
 ## 2 · Head of Growth Marketing: connection note (186 / 200 characters, before the name)
 

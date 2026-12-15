@@ -102,6 +102,16 @@ const brandMark = (white) => (white ? logoWhite : logo)
   ? `<img class="logo" src="${white ? logoWhite : logo}" alt="${esc(B.name)} logo">`
   : `<b class="wordmark">${esc(B.name)}</b>`;
 
+// The exported ad (ads/<id>.png, made by ads.js) as a web JPG. Phones show this flat image instead of
+// the live text layer, so mobile browsers can't re-flow the type (iOS Safari did). Run ads.js, then sample.js.
+const flatAd = id => {
+  const src = path.join(dir, 'ads', `${id}.png`);
+  if (!fs.existsSync(src)) return '';
+  const name = `ad-${id}.jpg`, dest = path.join(out, 'img', name);
+  try { require('child_process').execFileSync('python3', ['-I', '-c', 'import sys;from PIL import Image;im=Image.open(sys.argv[1]).convert("RGB");im.thumbnail((1080,1080));im.save(sys.argv[2],quality=86,optimize=True,progressive=True)', src, dest]); }
+  catch (e) { console.warn('could not convert', src); return ''; }
+  return `<img class="ad-flat" src="img/${name}" alt="">`;
+};
 // ---------- sample renderers ----------
 const render = {
   adset(s) {
@@ -110,7 +120,7 @@ const render = {
       <div class="ad${i ? '' : ' on'}" data-i="${i}">
         <div class="ad-top">${brandMark(false)}<div><b>${esc(B.name)}</b><small>Sponsored</small></div></div>
         <p class="ad-hook">${esc(v.hook)}</p>
-        ${img(v.image, v.creative ? 'adsq' : 'shape', v.creative)}
+        ${(() => { const f = v.creative ? flatAd(v.image) : ''; return `<div class="ad-media${f ? ' has-flat' : ''}">${img(v.image, v.creative ? 'adsq' : 'shape', v.creative)}${f}</div>`; })()}
         <div class="ad-foot"><div><small>${esc(s.domain || '')}</small><b>${esc(v.headline)}</b></div><span class="btn">${esc(v.cta)}</span></div>
         ${v.note ? `<p class="fine">${esc(v.note)}</p>` : ''}
       </div>`).join('');
@@ -250,6 +260,8 @@ ${B.highlight === 'swoosh' ? '' : `.close .hl,.slide .hl{color:${C.onDarkAccent 
 .cr-copy h5{font-family:var(--head);font-weight:var(--hw,400);font-size:8.6cqw;line-height:1.04;letter-spacing:-.01em;text-wrap:balance}
 .cr-copy h5 .hl{color:${B.highlight === 'swoosh' ? 'inherit' : (C.onDarkAccent || C.accent)}}
 .img.adsq{border-radius:var(--r)}
+.ad-flat{display:none;width:calc(100% - 32px);margin:0 16px;height:auto;border-radius:var(--r)}
+@media(max-width:760px){.ad-media.has-flat .img.cr{display:none}.ad-media .ad-flat{display:block}}
 .img.framed>img{visibility:hidden}
 .cr-light{color:var(--ink)}.cr-light .cr-copy h5 .hl{color:var(--hl-color,${C.highlight || C.accent})}.cr-light .cr-copy small{color:var(--primary);opacity:1}
 .cr-win{position:absolute;aspect-ratio:166/180;clip-path:polygon(50% 0,100% 17%,100% 100%,0 100%,0 17%);border-radius:0 0 1.6cqw 1.6cqw;overflow:hidden}

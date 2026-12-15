@@ -16,7 +16,7 @@ EXPERIENCE
 
 Creative Lead
 Point of Rental Software (Point of Rental and Record360) | Jun 2025 – Present
-- Built a machine-readable brand design system in Claude Design, version-controlled in GitHub, so slides, one-pagers, mockups and social graphics start from the brand's tokens instead of a blank page.
+- Built a machine-readable brand design system in Claude Code, version-controlled in GitHub, with artifacts tied to it, so slides, one-pagers, mockups and social graphics start from the brand's tokens instead of a blank page.
 - Built an email production system (a Claude Project feeding ActiveCampaign) with tokenized HTML templates and a voice-and-messaging knowledge base. Copy has to be approved before any HTML is generated. Output went from about 10 emails a month to 30, in a quarter of the time.
 - Cut Record360 ad set production from ~2 days to 1–2 hours, and social carousels from 45+ minutes each to 50–70 in a ~20-minute session.
 - Made creative self-serve: template builders and a four-part training program let product and marketing colleagues produce near-final one-pagers and conference slides. Most come back 95–100% done on the first pass.
@@ -47,7 +47,7 @@ The Creek Church | Jan 2021 – May 2022
 - Built and trained a team of 12+ volunteer videographers, most with little or no prior experience.
 
 SKILLS & TOOLS
-AI creative systems: Claude (Projects, Design, skills, MCP connectors), Magnific / Nano Banana, prompt and character libraries, HTML/CSS templates, GitHub
+AI creative systems: Claude (Code, Projects, artifacts, skills, MCP connectors), Magnific / Nano Banana, prompt and character libraries, HTML/CSS templates, GitHub
 Design and production: Adobe Illustrator, Photoshop, InDesign, Premiere Pro, Figma, Canva, photography, video production and editing, print
 Marketing ops: HubSpot, Salesforce, ActiveCampaign, ZoomInfo, WordPress / Elementor, Stripo, Asana
 

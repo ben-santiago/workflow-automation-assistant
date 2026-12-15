@@ -93,7 +93,7 @@
       "dates": "Jun 2025 – Present",
       "bullets": [
         "Lead creative for two B2B SaaS brands through a full rebrand. The work spans social (6 platforms), email, print and digital ads, web, tradeshows and an international customer conference (IC26).",
-        "Built a machine-readable brand design system in Claude Design, version-controlled in GitHub. Slides, one-pagers, mockups and social graphics now start from the brand instead of a blank page.",
+        "Built a machine-readable brand design system in Claude Code, version-controlled in GitHub, with artifacts tied to it. Slides, one-pagers, mockups and social graphics now start from the brand instead of a blank page.",
         "Built an email production system (a Claude Project feeding ActiveCampaign) with tokenized HTML templates and a voice-and-messaging knowledge base. Copy has to be approved before any HTML is generated.",
         "Made creative self-serve: template builders and a four-part training program let product and marketing colleagues produce near-final one-pagers and conference slides. Most come back 95–100% done on the first pass.",
         "Built code-based tools where output has to be exact: an HTML brand-pattern generator, a branded QR code generator built with Claude Code, and spreadsheet-to-print CMYK business cards.",
@@ -143,7 +143,7 @@
   "skills": [
     {
       "label": "AI creative systems",
-      "text": "Claude (Projects, Design, skills, MCP connectors), Magnific / Nano Banana, prompt and character libraries, HTML/CSS templates, GitHub"
+      "text": "Claude (Code, Projects, artifacts, skills, MCP connectors), Magnific / Nano Banana, prompt and character libraries, HTML/CSS templates, GitHub"
     },
     {
       "label": "Design and production",
@@ -165,7 +165,7 @@
     "intro": "I choose the tool by the job, not by novelty.",
     "items": [
       {
-        "tool": "Claude Design",
+        "tool": "Claude Code + artifacts",
         "use": "slides, one-pagers, mockups"
       },
       {
@@ -202,7 +202,7 @@
     "systems": [
       {
         "h": "Machine-readable brand design system",
-        "p": "The full post-rebrand palette, type, wordmarks and visual language, encoded in Claude Design and version-controlled in GitHub."
+        "p": "The full post-rebrand palette, type, wordmarks and visual language, built in Claude Code and version-controlled in GitHub, with artifacts that pull from it."
       },
       {
         "h": "Email production system",

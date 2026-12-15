@@ -80,7 +80,7 @@
     "rows": [
       [
         "Own the brand design system as the source AI and vendors use",
-        "I've built this for two B2B SaaS brands: tokenized, machine-readable rules in Claude Design, versioned in GitHub. Slides, one-pagers, mockups and social start from the tokens, not a blank page."
+        "I've built this for two B2B SaaS brands: tokenized, machine-readable rules built in Claude Code and versioned in GitHub, with artifacts tied to them. Slides, one-pagers, mockups and social start from the tokens, not a blank page."
       ],
       [
         "Build AI-assisted first drafts of recurring assets",
@@ -364,7 +364,7 @@
       ],
       [
         "Tokens in Figma variables or Style Dictionary",
-        "My tokens live in Claude Design, versioned in GitHub. Same idea, different tool.",
+        "My tokens live in code, built in Claude Code and versioned in GitHub. Same idea, different tool.",
         "Map them to Figma variables with Brand Design and Engine Design Language, so people and agents read one source."
       ],
       [

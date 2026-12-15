@@ -24,7 +24,7 @@
       "Created two 360AI Meta ad concepts with our product manager and tested them head to head with our growth marketing manager. The cost-of-a-miss message drove 27 leads to the other's 0, and after launch the account's cost per lead fell 48% with 2.3× the leads per day.",
       "Cut Record360 ad set production from ~2 days to 1–2 hours, and social carousels from 45+ minutes each to 50–70 in a ~20-minute session.",
       "Created a consistent AI mascot character system in Magnific for Rental Intelligence Suite social, cutting each post from 2–3 hours to about 15 minutes.",
-      "Built a machine-readable brand design system in Claude Design, version-controlled in GitHub. Slides, one-pagers, mockups and social graphics now start from the brand instead of a blank page.",
+      "Built a machine-readable brand design system in Claude Code, version-controlled in GitHub, with artifacts tied to it. Slides, one-pagers, mockups and social graphics now start from the brand instead of a blank page.",
       "Built code-based tools where output has to be exact: an HTML brand-pattern generator, a branded QR code generator built with Claude Code, and spreadsheet-to-print CMYK business cards.",
       "Enforce AI guardrails: no invented statistics or quotes, and human review before anything is published."
     ]

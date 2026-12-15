@@ -21,7 +21,7 @@
   "includeSystemsPage": true,
   "jobBullets": {
     "0": [
-      "Built a machine-readable brand design system in Claude Design, version-controlled in GitHub, so slides, one-pagers, mockups and social graphics start from the brand's tokens instead of a blank page.",
+      "Built a machine-readable brand design system in Claude Code, version-controlled in GitHub, with artifacts tied to it, so slides, one-pagers, mockups and social graphics start from the brand's tokens instead of a blank page.",
       "Built an email production system (a Claude Project feeding ActiveCampaign) with tokenized HTML templates and a voice-and-messaging knowledge base. Copy has to be approved before any HTML is generated. Output went from about 10 emails a month to 30, in a quarter of the time.",
       "Cut Record360 ad set production from ~2 days to 1–2 hours, and social carousels from 45+ minutes each to 50–70 in a ~20-minute session.",
       "Made creative self-serve: template builders and a four-part training program let product and marketing colleagues produce near-final one-pagers and conference slides. Most come back 95–100% done on the first pass.",
@@ -47,7 +47,7 @@
     "Years: the posting asks 8+ years across editorial, creative production, new media, brand systems or creative technology. Counting from Aug 2018 (Apptricity, Graphic Designer, Torch Runner, Creative Lead) you're at ~8.3 years. Fair to answer Yes; be ready to walk the timeline.",
     "DAM: Ben runs media.pointofrental.com (shared Google Drive) and Canva brand kits for Point of Rental and Record360, with naming rules, guidelines, logos and photos (confirmed Dec 15). No dedicated DAM platform with metadata governance or access tiers; the page owns that part as a 90-day plan.",
     "Motion: Premiere Pro and video editing are on record; After Effects, Lottie or Remotion are not. Don't claim them.",
-    "Design tokens: yours live in Claude Design + GitHub, not Figma variables or Style Dictionary. Same idea; say so plainly.",
+    "Design tokens: yours live in Claude Code + GitHub (Claude Design is mostly retired), not Figma variables or Style Dictionary. Same idea; say so plainly.",
     "Narrative/editorial: the podcast (12 episodes) and webinars count as new media; no newsroom or editorial-calendar ownership on record."
   ],
   "portfolio": {

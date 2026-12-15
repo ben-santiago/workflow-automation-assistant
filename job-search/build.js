@@ -164,7 +164,7 @@ const job = j => `<div class="job"><h3>${esc(j.title)}</h3>
 const page1 = `<section class="page">
   <aside class="side">
     <img class="photo" src="file://${assets}/headshot.jpg">
-    <div class="lbl">Contact</div>${d.contact.map(c => `<p>${esc(c)}</p>`).join('')}
+    <div class="lbl">Contact</div>${d.contact.map(c => `<p>${esc(c).replace('@', '<wbr>@')}</p>`).join('')}
     <div class="lbl">Selected Impact</div><p class="note">${esc(d.impactNote)}</p>
     ${d.impact.map(s => `<div class="stat"><div class="big">${esc(s.big)}</div><p>${esc(s.text)}</p></div>`).join('')}
     ${qrBlock('qrside')}

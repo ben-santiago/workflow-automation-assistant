@@ -12,7 +12,7 @@ Square editorial campaign photo. A thoughtful marketer in her 30s, short curly h
 
 ## Image 3: `iterable-ad-channels`
 
-Square abstract 3D image. Midnight purple (#160F29) to deep teal (#005A72) gradient. Four frosted-glass rounded tiles float around one glowing sea-green orb, each joined by a thin luminous line; peach rim light on one tile, lime glint on another. Blank tile faces. Top 40% empty. Premium, minimal. No text, icons or logos.
+Square abstract brand background. Smooth gradient from midnight purple (#160F29) at the top to deep teal (#005A72) at the bottom, with a soft warm peach glow (#F6B9A0) low on the left. In the exact center, a small glowing sea-green orb with a soft halo. Very faint hairline network lines radiate from the orb toward the corners. Calm empty space, especially the top 35%. Premium, minimal, subtle grain. No tiles, cards, objects, text, icons or logos. (The four message cards and their connector lines are set in code on top.)
 
 ## Image 4: `iterable-email-invite`
 

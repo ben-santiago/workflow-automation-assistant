@@ -82,6 +82,12 @@ const creative = (c, file) => {
   const labels = (c.labels || []).map(l => l.quad
     ? `<span class="cr-quad" data-quad="${l.quad.flat().join(',')}"><span style="top:${(l.v ?? .5) * 100}%">${esc(l.t)}</span></span>`
     : `<span class="cr-label" style="left:${l.x}%;top:${l.y}%">${esc(l.t)}</span>`).join('');
+  const hub = c.hub || [50, 60];
+  const ico = { email: '<path d="M2 4h12v8H2z M2 4l6 5 6-5"/>', sms: '<path d="M2 3h12v8H7l-3 3v-3H2z"/>', push: '<path d="M4 11V7a4 4 0 0 1 8 0v4l1 1H3z M6.5 13.5a1.6 1.6 0 0 0 3 0"/>', inapp: '<path d="M4 1.5h8v13H4z M4 4h8 M4 12h8"/>' };
+  const icon = k => ico[k] ? `<svg viewBox="0 0 16 16" width="60%" height="60%" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round">${ico[k]}</svg>` : '';
+  const tiles = c.tiles ? `<svg class="cr-links" viewBox="0 0 100 100" preserveAspectRatio="none">${c.tiles.map(t => { const dx = t.x - hub[0], dy = t.y - hub[1], L = Math.hypot(dx, dy) || 1, r = c.hubR ?? 3.2;
+    return `<line x1="${(hub[0] + dx / L * r).toFixed(2)}" y1="${(hub[1] + dy / L * r).toFixed(2)}" x2="${t.x}" y2="${t.y}"/>`; }).join('')}</svg>` + c.tiles.map(t =>
+    `<div class="cr-tile" style="left:${t.x}%;top:${t.y}%;width:${t.w || 30}%"><div class="th"><i>${icon(t.icon)}</i>${esc(t.ch)}${t.time ? `<em>${esc(t.time)}</em>` : ''}</div>${t.bubble ? `<span class="bub">${esc(t.bubble)}</span>` : ''}${t.title ? `<b>${esc(t.title)}</b>` : ''}${t.text ? `<p>${esc(t.text)}</p>` : ''}${t.button ? `<span class="btn2">${esc(t.button)}</span>` : ''}</div>`).join('') : '';
   const k = c.card;
   const card = k ? `<div class="cr-card" style="left:${k.x}%;top:${k.y}%;width:${k.w || 40}%">${k.eyebrow ? `<small>${esc(k.eyebrow)}</small>` : ''}${k.title ? `<b>${esc(k.title)}</b>` : ''}${k.text ? `<p>${esc(k.text)}</p>` : ''}${k.actions ? `<div class="cr-acts">${k.actions.map((a, i) => `<span class="${i ? 'ghost' : 'go'}">${esc(a)}</span>`).join('')}</div>` : ''}</div>` : '';
   // House-shaped photo windows (Point-style layouts); 'self' = this slot's own image.
@@ -90,7 +96,7 @@ const creative = (c, file) => {
   const panel = c.panel ? `<div class="cr-panel" style="height:${c.panel}%"></div>` : '';
   const lm = c.logoColor === 'dark' ? logo : logoWhite;
   const mark = c.logo && lm ? `<img class="cr-logo cr-logo-${c.logo}" src="${lm}" alt="${esc(B.name)}">` : '';
-  return `<div class="cr-layer${c.theme === 'light' ? ' cr-light' : ''}">${panel}${wins}${copy}${labels}${card}${mark}</div>`;
+  return `<div class="cr-layer${c.theme === 'light' ? ' cr-light' : ''}">${panel}${wins}${copy}${tiles}${labels}${card}${mark}</div>`;
 };
 const brandMark = (white) => (white ? logoWhite : logo)
   ? `<img class="logo" src="${white ? logoWhite : logo}" alt="${esc(B.name)} logo">`
@@ -262,8 +268,19 @@ ${B.highlight === 'swoosh' ? '' : `.close .hl,.slide .hl{color:${C.onDarkAccent 
 .cr-card b{display:block;font-family:var(--head);font-weight:400;font-size:4.4cqw;line-height:1.12;margin-bottom:1.4cqw;text-wrap:balance}
 .cr-card p{font-size:2.8cqw;line-height:1.35;opacity:.95}
 .cr-acts{display:flex;gap:1.6cqw;margin-top:2.4cqw}
-.cr-acts span{font-size:2.4cqw;font-weight:700;padding:1.3cqw 2cqw;border-radius:1cqw;white-space:nowrap}
-.cr-acts .go{background:#D5FF9F;color:#160F29}.cr-acts .ghost{border:1px solid rgba(255,255,255,.6)}
+.cr-acts span{display:inline-flex;align-items:center;justify-content:center;box-sizing:border-box;height:6.4cqw;padding:0 2.4cqw;font-size:2.4cqw;line-height:1;font-weight:700;border-radius:1cqw;white-space:nowrap;border:1px solid transparent}
+.cr-acts .go{background:#D5FF9F;border-color:#D5FF9F;color:#160F29}.cr-acts .ghost{border-color:rgba(255,255,255,.6)}
+/* channel tiles: message mockups in code around a hub, joined by lines */
+.cr-links{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+.cr-links line{stroke:rgba(213,255,159,.55);stroke-width:.25;stroke-dasharray:.8 .9}
+.cr-tile{position:absolute;transform:translate(-50%,-50%);padding:2.2cqw 2.4cqw;border-radius:2.2cqw;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.34);backdrop-filter:blur(12px) saturate(1.2);-webkit-backdrop-filter:blur(12px) saturate(1.2);box-shadow:0 1.6cqw 5cqw rgba(8,12,30,.28);color:#fff}
+.cr-tile .th{display:flex;align-items:center;gap:1.2cqw;font-size:1.9cqw;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:#D5FF9F;margin-bottom:1.2cqw}
+.cr-tile .th i{display:inline-flex;align-items:center;justify-content:center;width:3.4cqw;height:3.4cqw;border-radius:.9cqw;background:rgba(213,255,159,.18);font-style:normal;font-size:2cqw}
+.cr-tile .th em{margin-left:auto;font-style:normal;font-weight:500;letter-spacing:0;text-transform:none;color:rgba(255,255,255,.7)}
+.cr-tile b{display:block;font-size:2.7cqw;font-weight:600;line-height:1.25}
+.cr-tile p{font-size:2.3cqw;line-height:1.35;opacity:.85;margin-top:.6cqw}
+.cr-tile .bub{display:inline-block;background:#D5FF9F;color:#160F29;font-size:2.4cqw;line-height:1.3;padding:1.2cqw 1.8cqw;border-radius:2cqw 2cqw 2cqw .5cqw}
+.cr-tile .btn2{display:inline-flex;align-items:center;height:4.6cqw;margin-top:1.4cqw;padding:0 2cqw;border-radius:.9cqw;background:#fff;color:#160F29;font-size:2.1cqw;font-weight:700}
 .cr-logo{position:absolute;height:4.4cqw;width:auto}
 .cr-logo-bl{left:7cqw;bottom:7cqw}.cr-logo-br{right:7cqw;bottom:7cqw}.cr-logo-tl{left:7cqw;top:7cqw}
 .ad-foot{display:flex;justify-content:space-between;align-items:center;gap:10px;background:#f4f4f4;margin:12px 16px 0;padding:12px;border-radius:10px;font-size:14px;line-height:1.3}

@@ -233,99 +233,54 @@
           "headline": "Cross-channel, without the chaos",
           "cta": "Take a tour",
           "image": "iterable-ad-channels",
-          "why": "Leads with simplicity. It tests whether ops-minded buyers respond to consolidation more than to AI.",
+          "why": "Leads with simplicity. The four cards follow one customer through a single order, so the claim shows instead of tells. It tests whether ops-minded buyers respond to consolidation more than to AI.",
           "creative": {
             "pos": "tc",
             "title": "Four channels. *One* conversation.",
             "logo": "bl",
-            "labels": [
+            "hub": [
+              50,
+              50
+            ],
+            "tiles": [
               {
-                "t": "Email",
-                "quad": [
-                  [
-                    15.8,
-                    46.7
-                  ],
-                  [
-                    39.2,
-                    43.0
-                  ],
-                  [
-                    40.0,
-                    60.2
-                  ],
-                  [
-                    16.6,
-                    64.6
-                  ]
-                ],
-                "v": 0.3
+                "ch": "Email",
+                "icon": "email",
+                "time": "Mon",
+                "x": 26,
+                "y": 44,
+                "w": 36,
+                "title": "Your order is confirmed",
+                "text": "Arrives Thursday."
               },
               {
-                "t": "Push",
-                "quad": [
-                  [
-                    57.5,
-                    37.2
-                  ],
-                  [
-                    75.0,
-                    39.8
-                  ],
-                  [
-                    74.8,
-                    54.2
-                  ],
-                  [
-                    57.8,
-                    51.5
-                  ]
-                ],
-                "v": 0.36
+                "ch": "SMS",
+                "icon": "sms",
+                "time": "Thu 8am",
+                "x": 74,
+                "y": 41,
+                "w": 34,
+                "bubble": "Out for delivery today. Reply STOP to opt out."
               },
               {
-                "t": "SMS",
-                "quad": [
-                  [
-                    26.8,
-                    69.5
-                  ],
-                  [
-                    42.2,
-                    67.2
-                  ],
-                  [
-                    42.8,
-                    79.5
-                  ],
-                  [
-                    27.0,
-                    82.0
-                  ]
-                ],
-                "v": 0.66
+                "ch": "Push",
+                "icon": "push",
+                "time": "Thu 4pm",
+                "x": 27,
+                "y": 73,
+                "w": 34,
+                "title": "Delivered!",
+                "text": "How does it fit?"
               },
               {
-                "t": "In-app",
-                "quad": [
-                  [
-                    60.0,
-                    58.5
-                  ],
-                  [
-                    83.5,
-                    63.2
-                  ],
-                  [
-                    84.0,
-                    80.0
-                  ],
-                  [
-                    60.2,
-                    75.0
-                  ]
-                ],
-                "v": 0.7
+                "ch": "In-app",
+                "icon": "inapp",
+                "time": "Fri",
+                "x": 73,
+                "y": 74,
+                "w": 34,
+                "title": "Rate your order",
+                "button": "Leave a review"
               }
             ]
           }
@@ -496,7 +451,7 @@
   "proof": {
     "kicker": "Proof",
     "title": "What this looks like *in practice*.",
-    "intro": "Real before-and-now numbers from systems I built in my current role. Toggle to compare.",
+    "intro": "A real head-to-head ad test from my current role, then the production systems behind it. Toggle to compare before and now.",
     "rows": [
       5,
       0,
@@ -518,8 +473,78 @@
   "imagePrompts": {
     "iterable-ad-realtime": "Square abstract brand background. Deep teal (#005A72) to sea-green (#2E8C8C) to soft green (#7FB79A) gradient with a warm peach glow (#F6B9A0) lower right. One thin luminous pale-mint line bends mid-frame into a new direction, leaving a faint dashed trail of its old path, with tiny square nodes. Faint hairline network lines from the top-right corner, one large thin circular arc. Upper-left half calm and empty. Premium, minimal, subtle grain. No text, logos or UI.",
     "iterable-ad-nova": "Square editorial campaign photo. A thoughtful marketer in her 30s, short curly hair, olive overshirt, leaning back slightly from a laptop angled away, one hand lifted off the keyboard, small certain smile: the moment of deciding not to send. Low three-quarter angle, subject lower-left. Seamless studio sweep lit deep teal to sea-green with a warm peach glow behind her head, faint hairline network lines top-right, upper-right third empty. Candid, not stock, 85mm. No text, logos or screen content.",
-    "iterable-ad-channels": "Square abstract 3D image. Midnight purple (#160F29) to deep teal (#005A72) gradient. Four frosted-glass rounded tiles float around one glowing sea-green orb, each joined by a thin luminous line; peach rim light on one tile, lime glint on another. Blank tile faces. Top 40% empty. Premium, minimal. No text, icons or logos.",
+    "iterable-ad-channels": "Square abstract brand background. Smooth gradient from midnight purple (#160F29) at the top to deep teal (#005A72) at the bottom, with a soft warm peach glow (#F6B9A0) low on the left. In the exact center, a small glowing sea-green orb with a soft halo. Very faint hairline network lines radiate from the orb toward the corners. Calm empty space, especially the top 35%. Premium, minimal, subtle grain. No tiles, cards, objects, text, icons or logos. (The four message cards and their connector lines are set in code on top.)",
     "iterable-email-invite": "Wide 16:9 abstract hero. Deep teal to sea-green to soft green gradient, warm peach glow lower right. In the right half only: one luminous bending line with tiny square nodes, faint network lines from the top-right, one thin circular arc. Left 45% calm and empty. Subtle grain. No text, logos or UI.",
     "iterable-email-followup": "Wide 16:9 overhead photo of a warm cream desk in late-afternoon light. Hands typing on a silver laptop at right, screen out of view; an open notebook with hand-drawn journey arrows and connected boxes, a deep teal mug, a peach sticky note. Candid, editorial. Left third mostly clean desk. No legible writing or logos."
+  },
+  "test": {
+    "title": "One ad test, *start to finish*.",
+    "meta": "Record360 · Meta · EMEA lookalike audience · Nov 18 – Dec 11, 2026 · same ad set, so the creative was the only variable",
+    "role": "I made both ads with our product manager. Our growth marketing manager ran the media. Results pulled from Meta Ads.",
+    "ads": [
+      {
+        "img": "r360-test-winner",
+        "tag": "Winner",
+        "name": "“Missed damage costs you.”",
+        "angle": "Cost of a miss · “See it in action” CTA",
+        "stats": [
+          [
+            "Leads",
+            "27"
+          ],
+          [
+            "Click-through",
+            "1.86%"
+          ],
+          [
+            "Budget share",
+            "89%"
+          ]
+        ]
+      },
+      {
+        "img": "r360-test-under",
+        "tag": "Underperformed",
+        "name": "“The chip your inspector missed.”",
+        "angle": "Human oversight · “Get a demo” CTA",
+        "stats": [
+          [
+            "Leads",
+            "0"
+          ],
+          [
+            "Click-through",
+            "1.58%"
+          ],
+          [
+            "Budget share",
+            "11%"
+          ]
+        ]
+      }
+    ],
+    "spendNote": "The winner received about 8× the budget as the test ran, so read the other ad's zero as a clear signal, not a final verdict. Both got clicks; only the cost-of-a-miss message turned them into leads.",
+    "accountTitle": "Across the Record360 account, after this campaign launched",
+    "account": [
+      [
+        "Leads per day",
+        "",
+        "2.3×",
+        "vs. the 6 days before launch"
+      ],
+      [
+        "Average cost per lead",
+        "",
+        "−48%",
+        "vs. the 6 days before launch"
+      ],
+      [
+        "Blended click-through",
+        "3.78%",
+        "2.98%",
+        "dipped as spend moved to broader placements"
+      ]
+    ],
+    "next": "What I'd test next: the two ads changed both the message and the CTA, so the test can't say which one did the work. The next round keeps the oversight message and swaps in “See it in action” to isolate it. That's how I'd want brand and demand gen to work together here: read the result, name what it can't tell you, and design the next test to answer it."
   }
 }

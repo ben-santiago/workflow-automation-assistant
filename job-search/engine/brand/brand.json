@@ -1,0 +1,269 @@
+{
+  "title": "Engine | All-in-One Travel Management Software for Business",
+  "backgroundsByArea": [
+    {
+      "value": "#FCFCFB",
+      "weight": 11904338
+    },
+    {
+      "value": "#0F0E0D",
+      "weight": 4477590
+    },
+    {
+      "value": "#FFFFFF",
+      "weight": 1517453
+    },
+    {
+      "value": "#F1F0EC",
+      "weight": 1112153
+    },
+    {
+      "value": "#F3F3F3",
+      "weight": 86581
+    },
+    {
+      "value": "#E0F5EA",
+      "weight": 52662
+    },
+    {
+      "value": "#EFEFEF",
+      "weight": 46460
+    },
+    {
+      "value": "#E9EDFE",
+      "weight": 30760
+    },
+    {
+      "value": "#11110F",
+      "weight": 25571
+    },
+    {
+      "value": "#FCF0D2",
+      "weight": 17156
+    },
+    {
+      "value": "#111111",
+      "weight": 3255
+    },
+    {
+      "value": "#12704A",
+      "weight": 128
+    }
+  ],
+  "textColors": [
+    {
+      "value": "#A9A69F",
+      "weight": 67
+    },
+    {
+      "value": "#111111",
+      "weight": 42
+    },
+    {
+      "value": "#55544F",
+      "weight": 31
+    },
+    {
+      "value": "#11110F",
+      "weight": 28
+    },
+    {
+      "value": "#767676",
+      "weight": 26
+    },
+    {
+      "value": "#8C8A84",
+      "weight": 21
+    },
+    {
+      "value": "#EDEBE6",
+      "weight": 18
+    },
+    {
+      "value": "#5C5C5C",
+      "weight": 15
+    },
+    {
+      "value": "#12704A",
+      "weight": 11
+    },
+    {
+      "value": "#FCFCFB",
+      "weight": 5
+    },
+    {
+      "value": "#1E36C4",
+      "weight": 5
+    },
+    {
+      "value": "#FFFFFF",
+      "weight": 1
+    },
+    {
+      "value": "#8A5300",
+      "weight": 1
+    }
+  ],
+  "fontsByUse": [
+    {
+      "value": "Oracle-a7ee79d346062a7d",
+      "weight": 251
+    },
+    {
+      "value": "Exposure-aaa4a862e9ca37c4",
+      "weight": 20
+    }
+  ],
+  "typeRoles": {
+    "a": {
+      "font": "Oracle-a7ee79d346062a7d",
+      "weight": "300",
+      "size": "14px",
+      "color": "#55544F",
+      "bg": null
+    },
+    "button": {
+      "font": "Oracle-a7ee79d346062a7d",
+      "weight": "300",
+      "size": "14px",
+      "color": "#55544F",
+      "bg": null
+    },
+    "h1": {
+      "font": "Exposure-aaa4a862e9ca37c4",
+      "weight": "400",
+      "size": "96px",
+      "color": "#11110F",
+      "bg": null
+    },
+    "p": {
+      "font": "Oracle-a7ee79d346062a7d",
+      "weight": "400",
+      "size": "22px",
+      "color": "#55544F",
+      "bg": null
+    },
+    "other": {
+      "font": "Oracle-a7ee79d346062a7d",
+      "weight": "400",
+      "size": "13px",
+      "color": "#8C8A84",
+      "bg": null
+    },
+    "h2": {
+      "font": "Exposure-aaa4a862e9ca37c4",
+      "weight": "400",
+      "size": "40px",
+      "color": "#11110F",
+      "bg": null
+    },
+    "h3": {
+      "font": "Exposure-aaa4a862e9ca37c4",
+      "weight": "400",
+      "size": "28px",
+      "color": "#11110F",
+      "bg": null
+    },
+    "li": {
+      "font": "Oracle-a7ee79d346062a7d",
+      "weight": "400",
+      "size": "16px",
+      "color": "#55544F",
+      "bg": null
+    }
+  },
+  "cssVariables": {
+    "--font-oracle": "Oracle-a7ee79d346062a7d,\"Oracle-a7ee79d346062a7d fallback: Arial\",sans-serif",
+    "--font-sharp": "\"Sharp Sans Display No. 2-0f492c7734e46024\",\"Sharp Sans Display No. 2-0f492c7734e46024 fallback: Arial\",Arial,sans-serif",
+    "--font-exposure": "Exposure-aaa4a862e9ca37c4,\"Exposure-aaa4a862e9ca37c4 fallback: Times New Roman\",Georgia,serif",
+    "--font-exposure-light": "\"Exposure Light-429fa90d39945446\",\"Exposure Light-429fa90d39945446 fallback: Times New Roman\",Georgia,serif",
+    "--font-inter": "Inter-934ac8033439555c,\"Inter-934ac8033439555c fallback: Arial\",\"Helvetica Neue\",Arial,sans-serif",
+    "--font-source-serif-4": "\"Source Serif 4-86b783e02a76a620\",\"Source Serif 4-86b783e02a76a620 fallback: Times New Roman\",Georgia,serif",
+    "--mkt-color-brand": "#ffb200",
+    "--mkt-color-brand-hover": "#f0a800",
+    "--mkt-color-brand-dark": "#8b510a",
+    "--mkt-color-ink": "#10121a",
+    "--mkt-color-ink-2": "#1a1a1a",
+    "--mkt-color-ink-3": "#333",
+    "--mkt-color-black": "#000",
+    "--mkt-color-white": "#fff",
+    "--mkt-color-text-muted": "#82848d",
+    "--mkt-color-text-subtle": "#a5a7ad",
+    "--mkt-color-text-dim": "#5c5e64",
+    "--mkt-color-surface": "#f4f5fc",
+    "--mkt-color-surface-muted": "#f7f7f7",
+    "--mkt-color-border": "#e6e8f0",
+    "--mkt-color-border-input": "#d7dae5",
+    "--mkt-color-accent-blue": "#1476d8",
+    "--mkt-color-accent-orange": "#fd4b23",
+    "--mkt-color-accent-orange-soft": "#fd6948",
+    "--mkt-color-accent-orange-hover": "#ef441e",
+    "--mkt-color-error": "#c82e10",
+    "--mkt-color-success": "#1e9d6d",
+    "--mkt-font-body": "var(--font-oracle)",
+    "--mkt-font-display": "var(--font-sharp)",
+    "--eng-font-family": "var(--font-oracle, system-ui, sans-serif)",
+    "--base-color-neutral--50": "#f3f5fc",
+    "--base-color-neutral--100": "#e6e8f0",
+    "--base-color-neutral--200": "#a5a7ad",
+    "--base-color-neutral--300": "#8e9097",
+    "--base-color-neutral--400": "#74767d",
+    "--base-color-neutral--500": "#5c5e64",
+    "--base-color-neutral--600": "#4a4b52",
+    "--base-color-neutral--700": "#58595e",
+    "--base-color-neutral--800": "#33353d",
+    "--base-color-neutral--900": "#2a2c33",
+    "--base-color-neutral--950": "#10121a",
+    "--base-color-neutral--1000": "#090a0c",
+    "--base-color-orange--50": "#ffdbd3",
+    "--base-color-orange--100": "#fec3b6",
+    "--base-color-orange--200": "#fea591",
+    "--base-color-orange--300": "#fe876c",
+    "--base-color-orange--400": "#fd6948",
+    "--base-color-orange--500": "#fd4b23",
+    "--base-color-orange--600": "#ef441e",
+    "--base-color-orange--700": "#e13d19",
+    "--base-color-orange--800": "#c82e10",
+    "--base-color-orange--900": "#811e0d",
+    "--base-color-orange--950": "#4b0f06",
+    "--base-color-blue--50": "#e8f1fb",
+    "--base-color-blue--100": "#b9d6f3",
+    "--base-color-blue--200": "#8abbec",
+    "--base-color-blue--300": "#5b9fe4",
+    "--base-color-blue--400": "#2c84dc",
+    "--base-color-blue--500": "#1476d8",
+    "--base-color-blue--600": "#1265c6"
+  },
+  "loadedFontFaces": [
+    "Oracle-a7ee79d346062a7d 100 700 loaded",
+    "Oracle-a7ee79d346062a7d fallback: Arial 100 700 unloaded",
+    "Sharp Sans Display No. 2-0f492c7734e46024 500 unloaded",
+    "Sharp Sans Display No. 2-0f492c7734e46024 600 unloaded",
+    "Sharp Sans Display No. 2-0f492c7734e46024 700 unloaded",
+    "Sharp Sans Display No. 2-0f492c7734e46024 900 unloaded",
+    "Sharp Sans Display No. 2-0f492c7734e46024 fallback: Arial 500 unloaded",
+    "Sharp Sans Display No. 2-0f492c7734e46024 fallback: Arial 600 unloaded",
+    "Sharp Sans Display No. 2-0f492c7734e46024 fallback: Arial 700 unloaded",
+    "Sharp Sans Display No. 2-0f492c7734e46024 fallback: Arial 900 unloaded",
+    "Exposure-aaa4a862e9ca37c4 400 loaded",
+    "Exposure-aaa4a862e9ca37c4 fallback: Times New Roman 400 unloaded",
+    "Exposure Light-429fa90d39945446 400 unloaded",
+    "Exposure Light-429fa90d39945446 fallback: Times New Roman 400 unloaded",
+    "Inter-934ac8033439555c 400 800 unloaded",
+    "Inter-934ac8033439555c fallback: Arial 400 800 unloaded",
+    "Source Serif 4-86b783e02a76a620 400 600 unloaded",
+    "Source Serif 4-86b783e02a76a620 fallback: Times New Roman 400 600 unloaded",
+    "Oracle 100 700 unloaded",
+    "Sharp Sans Display No. 2 500 unloaded",
+    "Sharp Sans Display No. 2 600 unloaded",
+    "Sharp Sans Display No. 2 700 unloaded",
+    "Sharp Sans Display No. 2 900 unloaded"
+  ],
+  "logo": [
+    "https://engine.com/images/new-site/logo/engine-logo/svg/black.svg",
+    "https://engine.com/images/new-site/hero/app-desktop.webp",
+    "inline svg"
+  ],
+  "url": "https://engine.com",
+  "capturedAt": "2026-12-15T21:32:15.273Z"
+}

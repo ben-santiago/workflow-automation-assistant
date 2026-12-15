@@ -23,7 +23,7 @@ Point of Rental Software (Point of Rental and Record360) | Jun 2025 – Present
 - Run both brands' shared asset libraries: media.pointofrental.com on Google Drive plus Canva brand kits, with naming rules, guidelines, logos and photos.
 - Built code tools where output must be exact: an HTML brand-pattern generator, a branded QR code generator and spreadsheet-to-print CMYK business cards.
 - Used a Salesforce MCP connection to handle IC26 conference data and badges, cutting the work from several weeks to 1–2 days.
-- Created two 360AI Meta ad concepts with our product manager and tested them with our growth marketing manager: 27 leads to 0. After launch, the account's cost per lead fell 48% with 2.3× the leads per day.
+- Create all paid ad creative. In one 360AI Meta test with our growth marketing manager, my winning concept drove 27 leads to 0; after launch, cost per lead fell 48% with 2.3× the leads per day.
 - Enforce AI guardrails: no invented stats or quotes, approved copy is never regenerated, and a person reviews before anything ships.
 
 Marketing & Sales Operations Manager

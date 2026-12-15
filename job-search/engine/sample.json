@@ -1,0 +1,534 @@
+{
+  "pageTitle": "Engine · Staff Creative Technologist concept · Ben Santiago",
+  "signature": "Concept work for Engine",
+  "brand": {
+    "name": "Engine",
+    "logo": "brand/logo-black.svg",
+    "logoWhite": "brand/logo-white.svg",
+    "colors": {
+      "ink": "#11110F",
+      "primary": "#11110F",
+      "accent": "#12704A",
+      "accentInk": "#FFFFFF",
+      "highlight": "#12704A",
+      "bg": "#FCFCFB",
+      "soft": "#F1F0EC",
+      "pageSoft": "#F7F6F3",
+      "line": "#E4E2DC",
+      "muted": "#55544F",
+      "dark": "#0F0E0D",
+      "onDark": "#FCFCFB",
+      "onDarkAccent": "#E0F5EA"
+    },
+    "fonts": {
+      "head": {
+        "family": "Young Serif",
+        "fallback": "Georgia,serif",
+        "weight": 400,
+        "files": [
+          {
+            "file": "young-serif-latin-400-normal.woff2",
+            "weight": 400
+          }
+        ]
+      },
+      "body": {
+        "family": "Inter",
+        "fallback": "system-ui,sans-serif",
+        "files": [
+          {
+            "file": "inter-latin-400-normal.woff2",
+            "weight": 400
+          },
+          {
+            "file": "inter-latin-500-normal.woff2",
+            "weight": 500
+          },
+          {
+            "file": "inter-latin-600-normal.woff2",
+            "weight": 600
+          }
+        ]
+      }
+    },
+    "fontNote": "Engine uses Exposure (headlines) and Oracle (text). Both are licensed, so this page stands in Young Serif and Inter, the closest open fonts.",
+    "highlight": "color",
+    "imageShape": "rounded",
+    "imageRatio": "4/5",
+    "radius": "10px",
+    "buttonRadius": "999px"
+  },
+  "hero": {
+    "eyebrow": "For Engine's Narrative team · Staff Creative Technologist",
+    "title": "AI first. *Humans always.* Here's the system that makes it true.",
+    "intro": "The posting describes a hybrid: part creative partner, part builder of the agents and workflows behind Narrative's work. That's the job I've been doing for the past year. This page shows how I'd apply it to Engine: brand tokens an agent can read, first drafts from approved inputs, a named person on every output, and performance feeding the next brief.",
+    "meta": [
+      [
+        "Who",
+        "Ben Santiago, Creative Lead"
+      ],
+      [
+        "What this is",
+        "Concept work, made for this application"
+      ]
+    ]
+  },
+  "asks": {
+    "kicker": "The role",
+    "title": "What you asked for, and *what I've built*.",
+    "intro": "Six lines from the posting, matched to work I've already shipped. Where I haven't done it yet, it's further down the page.",
+    "rows": [
+      [
+        "Own the brand design system as the source AI and vendors use",
+        "I've built this for two B2B SaaS brands: tokenized, machine-readable rules in Claude Design, versioned in GitHub. Slides, one-pagers, mockups and social start from the tokens, not a blank page."
+      ],
+      [
+        "Build AI-assisted first drafts of recurring assets",
+        "Ad sets went from ~2 days to 1–2 hours. Social carousels went from 45+ minutes each to 50–70 in a ~20-minute session."
+      ],
+      [
+        "Connect the stack so information flows without re-entry",
+        "A Claude Project feeding ActiveCampaign tripled email output in a quarter of the time. A Salesforce MCP connection cut conference data and badges from several weeks to 1–2 days."
+      ],
+      [
+        "Governance for approved claims, with owner sign-off",
+        "I already run the rules: no invented statistics or quotes, approved copy is never regenerated, and a person reviews before anything ships. At Engine I'd make them a claims register with a source, an owner and a review date."
+      ],
+      [
+        "Partner with Growth on testing and measurement",
+        "I made two Meta ad concepts and tested them with our growth marketing manager. The winner drove 27 leads to 0. Full results are in the proof section."
+      ],
+      [
+        "Documentation and training so teams run their own tools",
+        "I wrote a four-part training program for my self-serve templates. Colleagues now hand in one-pagers and slides that are 95–100% done on the first pass."
+      ]
+    ]
+  },
+  "samplesIntro": {
+    "kicker": "Samples",
+    "title": "What it could *look like*.",
+    "intro": "Three pieces from one system: the brand as tokens, one approved idea drafted into three ads, and a newsletter scaffold for the Narrative team. The notes under each show which parts an agent drafts and which a person owns."
+  },
+  "samples": [
+    {
+      "kind": "brandsheet",
+      "title": "Engine's brand as tokens an agent can read",
+      "why": "My read of Engine's public brand from engine.com, written as rules a person and an agent can both follow. The real version would live in one versioned source that Brand Design and Engine Design Language keep current, so every tool pulls from the same tokens.",
+      "colors": [
+        {
+          "name": "Ink",
+          "hex": "#11110F",
+          "use": "text, buttons"
+        },
+        {
+          "name": "Paper",
+          "hex": "#FCFCFB",
+          "use": "page background"
+        },
+        {
+          "name": "Stone",
+          "hex": "#F1F0EC",
+          "use": "cards, quiet sections"
+        },
+        {
+          "name": "Night",
+          "hex": "#0F0E0D",
+          "use": "dark sections"
+        },
+        {
+          "name": "Forest",
+          "hex": "#12704A",
+          "use": "accent on light"
+        },
+        {
+          "name": "Mint",
+          "hex": "#E0F5EA",
+          "use": "accent on dark, tags"
+        }
+      ],
+      "type": [
+        {
+          "role": "Display serif (Engine uses Exposure)",
+          "cls": "t-head",
+          "sample": "AI first. *Humans always.*",
+          "note": "Sentence case. One accent phrase per headline, in Forest on light and Mint on dark."
+        },
+        {
+          "role": "Text sans (Engine uses Oracle)",
+          "cls": "t-body",
+          "sample": "Book the whole trip, and reach a real person when plans change.",
+          "note": "Light and plain. Medium weight for labels only."
+        }
+      ],
+      "keep": [
+        "Motion-blurred travel landscapes behind clean white UI cards",
+        "Black pill buttons, one primary action per view",
+        "Every figure on the page carries a source, an owner and a review date",
+        "Product UI shown with approved demo data only"
+      ],
+      "avoid": [
+        "Stock photos of people pointing at laptops",
+        "Forest text on Night (fails contrast)",
+        "A statistic that isn't in the approved claims list",
+        "More than one accent phrase per headline"
+      ]
+    },
+    {
+      "kind": "adset",
+      "title": "One approved idea, agent-drafted into three cuts",
+      "why": "Built on Engine's own line, “AI first. Humans always.” A person writes the idea and approves the claims. An agent drafts the cuts from the tokens. Tap each to compare.",
+      "domain": "engine.com",
+      "platform": "LinkedIn feed, 1:1. The same system resizes each cut to 4:5, 9:16 and display.",
+      "variants": [
+        {
+          "label": "Cut A · Humans always",
+          "hook": "AI handles the booking. A person answers the phone in about 20 seconds, day or night.",
+          "headline": "AI first. Humans always.",
+          "cta": "See how it works",
+          "image": "engine-ad-humans",
+          "why": "Leads with trust. Claim used: “a person answers in about 20 seconds, 24/7,” sourced from engine.com, owned by Brand, with a quarterly review date. If the figure changes, this cut can't publish until the owner signs off.",
+          "creative": {
+            "pos": "tl",
+            "width": 80,
+            "title": "AI books it.\n*A person* has your back.",
+            "logo": "bl",
+            "card": {
+              "theme": "light",
+              "x": 47,
+              "y": 47,
+              "w": 47,
+              "eyebrow": "TRIP UPDATE",
+              "title": "Your 6:40 flight was cancelled.",
+              "text": "You're rebooked on the 7:55. Want to talk it through?",
+              "actions": [
+                "Looks good",
+                "Call a person"
+              ]
+            }
+          }
+        },
+        {
+          "label": "Cut B · Speed",
+          "hook": "The median repeat booking on Engine takes about 2.5 minutes.",
+          "headline": "Book business travel in minutes",
+          "cta": "Try Engine",
+          "image": "engine-ad-books",
+          "why": "Leads with speed. Claim used: “2.5 min to book,” from engine.com. Engine's FAQ defines it as the median repeat booking, so the claims register stores that definition and the ad copy carries it. That's the governance step catching a nuance before it ships.",
+          "creative": {
+            "pos": "tl",
+            "width": 80,
+            "title": "Book travel in\n*2.5 minutes*.",
+            "logo": "bl",
+            "card": {
+              "theme": "light",
+              "x": 50,
+              "y": 52,
+              "w": 44,
+              "eyebrow": "ITINERARY · TUE–THU",
+              "title": "Dallas → Denver",
+              "text": "Flight, hotel and car on one itinerary.",
+              "actions": [
+                "Book trip",
+                "Edit"
+              ]
+            },
+            "theme": "light"
+          }
+        },
+        {
+          "label": "Cut C · Groups",
+          "hook": "Twelve people, three cities, one offsite. Nobody books their own flight.",
+          "headline": "Group travel without the spreadsheet",
+          "cta": "Plan a group trip",
+          "image": "engine-ad-person",
+          "why": "Leads with a job Narrative can tell stories about. The card uses demo data only, no customer names or real figures. It tests whether a specific use case beats the brand line.",
+          "creative": {
+            "pos": "tl",
+            "width": 80,
+            "title": "Get the whole team\nthere *together*.",
+            "logo": "bl",
+            "card": {
+              "theme": "light",
+              "x": 47,
+              "y": 47,
+              "w": 47,
+              "eyebrow": "GROUP TRIP",
+              "title": "Team offsite",
+              "text": "12 travelers from 3 cities, landing within an hour of each other.",
+              "actions": [
+                "Review plan",
+                "Share"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "kind": "emails",
+      "title": "A newsletter scaffold for Narrative",
+      "why": "An agent fills the scaffold from approved inputs: the brief, the claims list, the tokens and last month's performance. An editor writes the angle and the opening, then approves. Three issues from one template.",
+      "items": [
+        {
+          "label": "1 · Monthly issue",
+          "subject": "Where business travel is headed this quarter",
+          "preheader": "Three stories, one tool tip, two minutes.",
+          "headline": "The trip, *rethought*.",
+          "body": "This month: how teams plan offsites without the spreadsheet, what changes when an AI agent books travel, and one setting that saves your travelers time.",
+          "cta": "Read the issue",
+          "image": "engine-email-hero",
+          "why": "The editor owns the angle and the first paragraph. The agent drafts the story blurbs from published articles, so every link and figure is already approved."
+        },
+        {
+          "label": "2 · Feature launch",
+          "subject": "New: rebook a cancelled flight in one tap",
+          "preheader": "And a real person is still there if you want one.",
+          "headline": "Plans change. *Trips don't break.*",
+          "body": "When a flight is cancelled, your traveler sees the best rebooking option right away, with a person a tap away. Here's how it works.",
+          "cta": "See what's new",
+          "image": "",
+          "why": "Short and text-led. Product marketing approves the feature claim; the agent can't publish until they do. This is the same review step as the ads."
+        },
+        {
+          "label": "3 · Event recap",
+          "subject": "The recording, plus the checklist from the session",
+          "preheader": "Use it to plan your next team trip.",
+          "headline": "Your checklist, *ready to use*.",
+          "body": "Watch the session and grab the planning checklist. Want help applying it to your travel program? Book time with our team.",
+          "cta": "Get the recording",
+          "image": "engine-ad-books",
+          "why": "Useful first, then the ask. Opens and clicks go back to Growth, and the next brief starts from what worked."
+        }
+      ]
+    }
+  ],
+  "measure": {
+    "kicker": "The system",
+    "title": "How the pipeline *runs*.",
+    "intro": "The posting asks for systems that move work from idea to publication and from publication to performance. Here's the loop I'd build, with a person owning every gate.",
+    "loop": [
+      "Brief + approved claims",
+      "Agent drafts from tokens",
+      "Named owner reviews",
+      "Publish + tag in the DAM",
+      "Growth reads performance",
+      "Fix the system, not the asset"
+    ],
+    "metrics": [
+      [
+        "Cycle time",
+        "Days from brief to publish, per asset type"
+      ],
+      [
+        "First-pass approval",
+        "Share of agent drafts approved with light edits"
+      ],
+      [
+        "Reuse",
+        "How often approved assets get reused instead of rebuilt"
+      ],
+      [
+        "Adoption",
+        "Who uses the tools each week, and who stopped"
+      ],
+      [
+        "Claim coverage",
+        "Share of published figures with a source, owner and review date"
+      ],
+      [
+        "Performance",
+        "Engagement and pipeline, read with Growth"
+      ]
+    ],
+    "note": "Targets get set with Narrative and Growth in the first 30 days, from Engine's own baselines. Adoption, cycle time and reuse decide what gets built or fixed next."
+  },
+  "gaps": {
+    "kicker": "Honest gaps",
+    "title": "What I *haven't built yet*.",
+    "intro": "The posting is specific, so I'll be too. Here's where my experience falls short of the list and how I'd close each gap in the first 90 days.",
+    "cols": [
+      "You asked for",
+      "Where I am today",
+      "How I'd close it"
+    ],
+    "rows": [
+      [
+        "Implementing a DAM: taxonomy, metadata, access tiers",
+        "I haven't launched a dedicated DAM platform. My systems keep approved copy, templates and tokens in one versioned source, which is the same discipline at a smaller scale.",
+        "Map assets and claims with Creative Production in month one. Agree on taxonomy and access tiers in month two. Pilot AI tagging with human approval in month three."
+      ],
+      [
+        "Motion through After Effects, Lottie or Remotion",
+        "I edit video in Premiere Pro and produced a 12-episode video podcast. Code-based animation is new to me.",
+        "My tools are already code. A Remotion template for animated social cuts, driven by the same brand tokens, is a natural first motion build."
+      ],
+      [
+        "Tokens in Figma variables or Style Dictionary",
+        "My tokens live in Claude Design, versioned in GitHub. Same idea, different tool.",
+        "Map them to Figma variables with Brand Design and Engine Design Language, so people and agents read one source."
+      ],
+      [
+        "Editorial ownership",
+        "New media yes: the podcast and webinars. I haven't run a newsroom or an editorial calendar.",
+        "Support editors rather than lead them: scaffolds, intake and measurement, with their judgment on top."
+      ]
+    ]
+  },
+  "plan": {
+    "kicker": "30 · 60 · 90",
+    "title": "My first *90 days*.",
+    "intro": "Listen first, connect second, scale third. Tap a phase to see the steps.",
+    "phases": [
+      {
+        "days": "30",
+        "title": "Listen and map",
+        "goal": "Learn how Narrative's work actually moves before automating any of it.",
+        "items": [
+          "Meet Editorial, Creative, New Media, Brand Design, Growth and Product",
+          "Map every recurring asset: who asks, who makes it, who approves, where it lives",
+          "Inventory the brand system, the claims in use and where each one comes from",
+          "Pick the one workflow with the most re-entry and fix it by day 30"
+        ]
+      },
+      {
+        "days": "60",
+        "title": "Connect the core",
+        "goal": "One source of truth that people and agents both use.",
+        "items": [
+          "Tokens and content rules in one versioned source, mapped to Figma variables",
+          "A claims register with source, owner and review date",
+          "Agent first drafts for the two highest-volume asset types",
+          "Intake form that routes requests to the right team or agent"
+        ]
+      },
+      {
+        "days": "90",
+        "title": "Scale and measure",
+        "goal": "Prove it with cycle time, reuse and adoption.",
+        "items": [
+          "DAM pilot with Creative Production: taxonomy, AI tagging, human approval",
+          "First motion template for animated social",
+          "Performance read-out with Growth feeding the next briefs",
+          "Training and docs so each team maintains its own tools"
+        ]
+      }
+    ]
+  },
+  "ai": {
+    "kicker": "AI first, humans always",
+    "title": "Where agents draft, and where people *decide*.",
+    "intro": "Engine's line is already the right rule. Here's how I'd split the work.",
+    "helpsTitle": "Where agents draft",
+    "helps": [
+      "Resizes, cuts and copy variants from an approved idea",
+      "Newsletter and article scaffolds from published work",
+      "Tagging, metadata and duplicate checks",
+      "Flagging claims that are past their review date"
+    ],
+    "craftTitle": "Where people decide",
+    "craft": [
+      "The story, the angle and the headline",
+      "Which claims are true and safe to publish",
+      "Final approval on anything external",
+      "What to build or fix next, from the numbers"
+    ]
+  },
+  "proof": {
+    "kicker": "Proof",
+    "title": "What this looks like *in practice*.",
+    "intro": "A real head-to-head ad test from my current role, then the before-and-after results the posting asks for. Toggle to compare.",
+    "rows": [
+      5,
+      2,
+      3,
+      0,
+      7
+    ]
+  },
+  "test": {
+    "title": "One ad test, *start to finish*.",
+    "meta": "Record360 · Meta · EMEA lookalike audience · Nov 18 – Dec 11, 2026 · same ad set, so the creative was the only variable",
+    "role": "I made both ads with our product manager. Our growth marketing manager ran the media. Results pulled from Meta Ads.",
+    "ads": [
+      {
+        "img": "r360-test-winner",
+        "tag": "Winner",
+        "name": "“Missed damage costs you.”",
+        "angle": "Cost of a miss · “See it in action” CTA",
+        "stats": [
+          [
+            "Leads",
+            "27"
+          ],
+          [
+            "Click-through",
+            "1.86%"
+          ],
+          [
+            "Budget share",
+            "89%"
+          ]
+        ]
+      },
+      {
+        "img": "r360-test-under",
+        "tag": "Underperformed",
+        "name": "“The chip your inspector missed.”",
+        "angle": "Human oversight · “Get a demo” CTA",
+        "stats": [
+          [
+            "Leads",
+            "0"
+          ],
+          [
+            "Click-through",
+            "1.58%"
+          ],
+          [
+            "Budget share",
+            "11%"
+          ]
+        ]
+      }
+    ],
+    "spendNote": "The winner received about 8× the budget as the test ran, so read the other ad's zero as a clear signal, not a final verdict. Both got clicks; only the cost-of-a-miss message turned them into leads.",
+    "accountTitle": "Across the Record360 account, after this campaign launched",
+    "account": [
+      [
+        "Leads per day",
+        "",
+        "2.3×",
+        "vs. the 6 days before launch"
+      ],
+      [
+        "Average cost per lead",
+        "",
+        "−48%",
+        "vs. the 6 days before launch"
+      ],
+      [
+        "Blended click-through",
+        "3.78%",
+        "2.98%",
+        "dipped as spend moved to broader placements"
+      ]
+    ],
+    "next": "What I'd test next: the two ads changed both the message and the CTA, so the test can't say which one did the work. The next round keeps the oversight message and swaps in “See it in action” to isolate it. That's the loop I'd build between Narrative and Growth at Engine: read the result, name what it can't tell you, and feed it into the next brief."
+  },
+  "cta": {
+    "kicker": "Next step",
+    "title": "Let's *talk it through*.",
+    "text": "This is a sketch from the outside. I'd love to hear how Narrative works today and where the system breaks first.",
+    "email": "bensantiagophotography@gmail.com",
+    "subject": "Engine Staff Creative Technologist: let's talk",
+    "linkedin": "linkedin.com/in/ben-santiago",
+    "who": "Creative Lead · AI Creative Systems · Fort Worth, TX"
+  },
+  "disclaimer": "Concept work by Ben Santiago to show how I'd approach the Staff Creative Technologist role. Not affiliated with or endorsed by Engine. Brand elements are my read of engine.com. Figures in the ads are from engine.com; UI cards use demo data.",
+  "imagePrompts": {
+    "engine-ad-humans": "Abstract travel landscape photographed through a moving train window at golden hour, strong horizontal motion blur, rolling hills dissolving into soft bands of warm amber, peach and dusty teal sky. Painterly, calm, premium editorial feel, lots of soft negative space in the upper half. No people, no text, no logos, no vehicles, no buildings in focus.",
+    "engine-email-hero": "Abstract travel landscape photographed through a moving train window at golden hour, strong horizontal motion blur, rolling hills dissolving into soft bands of warm amber, peach and dusty teal sky. Painterly, calm, premium editorial feel, lots of soft negative space in the upper half. No people, no text, no logos, no vehicles, no buildings in focus. (Second take of the same prompt.)",
+    "engine-ad-books": "Abstract travel landscape seen from a fast car on a coastal road in the early morning, strong horizontal motion blur, deep green coastal grass melting into misty teal water and pale blue-gray sky. Painterly, calm, premium editorial feel, lots of soft negative space. No people, no text, no logos, no vehicles, no buildings in focus.",
+    "engine-ad-person": "Abstract view through a large airport terminal window at dusk, heavy soft-focus blur, the runway lights become warm bokeh streaks under a deep indigo and violet sky fading to a thin orange horizon. Painterly, calm, premium editorial feel, lots of soft negative space. No people, no text, no logos, no airplanes in focus."
+  }
+}

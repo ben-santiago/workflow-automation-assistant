@@ -89,7 +89,7 @@ const creative = (c, file) => {
     return `<line x1="${(hub[0] + dx / L * r).toFixed(2)}" y1="${(hub[1] + dy / L * r).toFixed(2)}" x2="${t.x}" y2="${t.y}"/>`; }).join('')}</svg>` + c.tiles.map(t =>
     `<div class="cr-tile" style="left:${t.x}%;top:${t.y}%;width:${t.w || 30}%"><div class="th"><i>${icon(t.icon)}</i>${esc(t.ch)}${t.time ? `<em>${esc(t.time)}</em>` : ''}</div>${t.bubble ? `<span class="bub">${esc(t.bubble)}</span>` : ''}${t.title ? `<b>${esc(t.title)}</b>` : ''}${t.text ? `<p>${esc(t.text)}</p>` : ''}${t.button ? `<span class="btn2">${esc(t.button)}</span>` : ''}</div>`).join('') : '';
   const k = c.card;
-  const card = k ? `<div class="cr-card" style="left:${k.x}%;top:${k.y}%;width:${k.w || 40}%">${k.eyebrow ? `<small>${esc(k.eyebrow)}</small>` : ''}${k.title ? `<b>${esc(k.title)}</b>` : ''}${k.text ? `<p>${esc(k.text)}</p>` : ''}${k.actions ? `<div class="cr-acts">${k.actions.map((a, i) => `<span class="${i ? 'ghost' : 'go'}">${esc(a)}</span>`).join('')}</div>` : ''}</div>` : '';
+  const card = k ? `<div class="cr-card${k.theme === 'light' ? ' cr-card-light' : ''}" style="left:${k.x}%;top:${k.y}%;width:${k.w || 40}%">${k.eyebrow ? `<small>${esc(k.eyebrow)}</small>` : ''}${k.title ? `<b>${esc(k.title)}</b>` : ''}${k.text ? `<p>${esc(k.text)}</p>` : ''}${k.actions ? `<div class="cr-acts">${k.actions.map((a, i) => `<span class="${i ? 'ghost' : 'go'}">${esc(a)}</span>`).join('')}</div>` : ''}</div>` : '';
   // House-shaped photo windows (Point-style layouts); 'self' = this slot's own image.
   const wins = (c.windows || []).map(w => { const f = w.img && w.img !== 'self' ? fileFor(w.img) : file;
     return f ? `<div class="cr-win" style="left:${w.x}%;top:${w.y}%;width:${w.w}%;${w.fade ? 'opacity:.35;' : ''}"><img src="${f}" alt="" style="object-position:${w.pos || 'center'}"></div>` : ''; }).join('');
@@ -196,7 +196,7 @@ section{padding:88px 0;border-top:1px solid var(--line)}
 .fine{font-size:12.5px;color:var(--muted);line-height:1.45;margin-top:10px}
 ${B.highlight === 'swoosh'
   ? `.hl{background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 12' preserveAspectRatio='none'%3E%3Cpath d='M2 9 C 50 3, 120 2, 198 6' stroke='${encodeURIComponent(C.accent)}' stroke-width='4' fill='none' stroke-linecap='round'/%3E%3C/svg%3E") no-repeat bottom/100% .28em;padding-bottom:.08em}`
-  : `.hl{font-style:italic;color:var(--hl-color,${C.highlight || C.accent})}`}
+  : `.hl{${B.highlight === 'color' ? '' : 'font-style:italic;'}color:var(--hl-color,${C.highlight || C.accent})}`}
 .btn{display:inline-block;background:var(--accent);color:var(--accent-ink);font-weight:700;border-radius:${B.buttonRadius || '6px'};padding:10px 18px;font-size:15px;white-space:nowrap}
 .btn.wide{display:block;text-align:center}
 .logo{height:22px;width:auto;display:block}
@@ -251,7 +251,7 @@ ${B.highlight === 'swoosh' ? '' : `.close .hl,.slide .hl{color:${C.onDarkAccent 
 .cr-copy h5 .hl{color:${B.highlight === 'swoosh' ? 'inherit' : (C.onDarkAccent || C.accent)}}
 .img.adsq{border-radius:var(--r)}
 .img.framed>img{visibility:hidden}
-.cr-light{color:var(--ink)}.cr-light .cr-copy small{color:var(--primary);opacity:1}
+.cr-light{color:var(--ink)}.cr-light .cr-copy h5 .hl{color:var(--hl-color,${C.highlight || C.accent})}.cr-light .cr-copy small{color:var(--primary);opacity:1}
 .cr-win{position:absolute;aspect-ratio:166/180;clip-path:polygon(50% 0,100% 17%,100% 100%,0 100%,0 17%);border-radius:0 0 1.6cqw 1.6cqw;overflow:hidden}
 .cr-win img{width:100%;height:100%;object-fit:cover;display:block}
 .cr-panel{position:absolute;left:0;right:0;bottom:0;background:var(--bg);clip-path:polygon(0 16%,50% 0,100% 16%,100% 100%,0 100%)}
@@ -281,6 +281,10 @@ ${B.highlight === 'swoosh' ? '' : `.close .hl,.slide .hl{color:${C.onDarkAccent 
 .cr-tile p{font-size:2.3cqw;line-height:1.35;opacity:.85;margin-top:.6cqw}
 .cr-tile .bub{display:inline-block;background:#D5FF9F;color:#160F29;font-size:2.4cqw;line-height:1.3;padding:1.2cqw 1.8cqw;border-radius:2cqw 2cqw 2cqw .5cqw}
 .cr-tile .btn2{display:inline-flex;align-items:center;height:4.6cqw;margin-top:1.4cqw;padding:0 2cqw;border-radius:.9cqw;background:#fff;color:#160F29;font-size:2.1cqw;font-weight:700}
+.cr-card-light{background:rgba(255,255,255,.94);border-color:rgba(255,255,255,.9);color:${C.ink};box-shadow:0 2cqw 7cqw rgba(0,0,0,.22)}
+.cr-card-light small{color:${C.accent}}.cr-card-light b{font-size:3.9cqw}.cr-card-light p{opacity:.8}
+.cr-card-light .cr-acts span{border-radius:${B.buttonRadius || '1cqw'}}
+.cr-card-light .cr-acts .go{background:${C.ink};border-color:${C.ink};color:#fff}.cr-card-light .cr-acts .ghost{border-color:${C.line || '#ddd'};color:${C.ink}}
 .cr-logo{position:absolute;height:4.4cqw;width:auto}
 .cr-logo-bl{left:7cqw;bottom:7cqw}.cr-logo-br{right:7cqw;bottom:7cqw}.cr-logo-tl{left:7cqw;top:7cqw}
 .ad-foot{display:flex;justify-content:space-between;align-items:center;gap:10px;background:#f4f4f4;margin:12px 16px 0;padding:12px;border-radius:10px;font-size:14px;line-height:1.3}
@@ -336,12 +340,12 @@ ${B.highlight === 'swoosh' ? '' : `.close .hl,.slide .hl{color:${C.onDarkAccent 
 .lp-form small{display:block;margin-top:12px;font-size:12px;color:var(--muted)}
 .match{margin-top:14px;font-weight:700;color:var(--primary);font-size:15px}
 /* brand sheet */
-.sheet{display:grid;gap:34px}
-.sw-row{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:16px}
+.sheet{display:grid;grid-template-columns:minmax(0,1fr);gap:34px}
+.sw-row{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(120px,100%),1fr));gap:16px}.sw{min-width:0}.sw small{overflow-wrap:anywhere}
 .sw i{display:block;height:88px;border-radius:var(--r);border:1px solid var(--line);margin-bottom:10px}
 .sw b{display:block;font-size:15px}.sw small{font-size:12.5px;color:var(--muted)}
 .type-row{display:grid;grid-template-columns:1fr 1fr;gap:24px}
-.ty{background:#fff;border-radius:var(--r);padding:22px}
+.ty{background:#fff;border-radius:var(--r);padding:22px;min-width:0}
 .ty small{display:block;color:var(--muted);font-size:12.5px}
 .ty .t-head{font-family:var(--head);font-weight:var(--hw);font-size:40px;line-height:1.1;margin:8px 0}
 .ty .t-body{font-size:18px;margin:8px 0 10px}
@@ -363,6 +367,11 @@ ${B.highlight === 'swoosh' ? '' : `.close .hl,.slide .hl{color:${C.onDarkAccent 
 .metrics{display:grid;grid-template-columns:repeat(auto-fit,minmax(420px,1fr));gap:0 48px}
 .metric{display:grid;grid-template-columns:190px 1fr;gap:16px;padding:14px 0;border-bottom:1px solid var(--line);font-size:15.5px}
 .metric b{font-weight:700}
+.gaps{margin-top:28px;border-top:1px solid var(--line)}
+.gap{display:grid;grid-template-columns:1fr 1.2fr 1.2fr;gap:28px;padding:20px 0;border-bottom:1px solid var(--line)}
+.gap-h{padding:12px 0;font-size:12.5px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+.gap p:last-child{color:var(--ink)}
+@media(max-width:760px){.gap{grid-template-columns:1fr;gap:8px}.gap-h{display:none}.gap p:nth-child(2)::before{content:"Today: ";font-weight:700}.gap p:nth-child(3)::before{content:"Plan: ";font-weight:700}}
 .note{margin-top:26px;background:var(--soft);border-left:4px solid var(--accent);padding:16px 20px;border-radius:0 var(--r) var(--r) 0;font-size:15.5px}
 /* plan */
 .plan{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:30px}
@@ -426,6 +435,7 @@ footer p{opacity:.6;max-width:820px;border-top:1px solid color-mix(in srgb,var(-
   .metrics{grid-template-columns:1fr}
   section{padding:64px 0}.stage{padding:20px}
   .ask,.sample-head,.ad-wrap,.two,.rules,.type-row,.plan{grid-template-columns:1fr}
+  .ty .t-head{font-size:30px}
   .loop{grid-template-columns:1fr 1fr}.metric{grid-template-columns:1fr;gap:2px}
   .pc-front{grid-template-columns:1fr;padding:18px}.pc-front .img{display:none}
   .pc-back{grid-template-columns:1fr;padding:16px;font-size:12px}.pc-right{display:none}
@@ -456,6 +466,9 @@ ${section('measure', d.measure.kicker, d.measure.title, `<p class="lede">${esc(d
   <div class="loop">${d.measure.loop.map(x => `<div>${esc(x)}</div>`).join('')}</div>
   <div class="metrics">${d.measure.metrics.map(m => `<div class="metric"><b>${esc(m[0])}</b><span>${esc(m[1])}</span></div>`).join('')}</div>
   <p class="note">${esc(d.measure.note)}</p>`)}
+
+${d.gaps ? section('gaps', d.gaps.kicker, d.gaps.title, `<p class="lede">${esc(d.gaps.intro)}</p>
+  <div class="gaps"><div class="gap gap-h"><span>${esc(d.gaps.cols?.[0] || 'They ask for')}</span><span>${esc(d.gaps.cols?.[1] || 'Where I am today')}</span><span>${esc(d.gaps.cols?.[2] || 'How I close it')}</span></div>${d.gaps.rows.map(r => `<div class="gap"><p><b>${esc(r[0])}</b></p><p>${esc(r[1])}</p><p>${esc(r[2])}</p></div>`).join('')}</div>`) : ''}
 
 ${section('plan', d.plan.kicker, d.plan.title, `<p class="lede">${esc(d.plan.intro)}</p>
   <div class="plan">${d.plan.phases.map(p => `<div class="phase"><div class="days">${esc(p.days)}</div><h4>${esc(p.title)}</h4><p>${esc(p.goal)}</p><ul>${p.items.map(x => `<li>${esc(x)}</li>`).join('')}</ul><p class="more">See the steps +</p></div>`).join('')}</div>`)}

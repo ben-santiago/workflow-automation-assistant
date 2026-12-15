@@ -48,5 +48,9 @@
     "Motion: Premiere Pro and video editing are on record; After Effects, Lottie or Remotion are not. Don't claim them.",
     "Design tokens: yours live in Claude Design + GitHub, not Figma variables or Style Dictionary. Same idea; say so plainly.",
     "Narrative/editorial: the podcast (12 episodes) and webinars count as new media; no newsroom or editorial-calendar ownership on record."
-  ]
+  ],
+  "portfolio": {
+    "url": "https://claude.ai/artifact/PTGYXSMHwhnoybuRRWnB5Q",
+    "display": "https://ben-santiago.s.gy/engine"
+  }
 }

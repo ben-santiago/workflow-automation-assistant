@@ -353,9 +353,9 @@
     ],
     "rows": [
       [
-        "Implementing a DAM: taxonomy, metadata, access tiers",
-        "I haven't launched a dedicated DAM platform. My systems keep approved copy, templates and tokens in one versioned source, which is the same discipline at a smaller scale.",
-        "Map assets and claims with Creative Production in month one. Agree on taxonomy and access tiers in month two. Pilot AI tagging with human approval in month three."
+        "A DAM with taxonomy, metadata governance and access tiers",
+        "I run the shared asset library for Point of Rental and Record360 (media.pointofrental.com, a shared Google Drive) plus Canva brand kits for both brands, with naming rules, guidelines, logos and photos. I haven't implemented a dedicated DAM platform with metadata governance and access tiers.",
+        "Take that library discipline to a real DAM: map assets and claims with Creative Production in month one, agree on taxonomy and access tiers in month two, and pilot AI tagging with human approval in month three."
       ],
       [
         "Motion through After Effects, Lottie or Remotion",

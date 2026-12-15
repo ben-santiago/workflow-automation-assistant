@@ -10,7 +10,7 @@
   ],
   "footer": "Ben Santiago · bensantiagophotography@gmail.com · linkedin.com/in/ben-santiago",
   "headline": "Creative Technologist · Brand Systems for AI · Production Automation",
-  "summary": "I'm a creative lead who builds the systems creative runs on. Over the past year I turned two B2B SaaS brands into machine-readable design systems, then built the AI workflows, code tools and self-serve templates that produce on-brand work from them. Ad sets went from about 2 days to 1–2 hours, email output tripled in a quarter of the time, and colleagues hand in one-pagers and slides that are 95–100% done. I write the training so teams can run the tools themselves, and I keep a named person reviewing everything AI makes before it ships.",
+  "summary": "I'm a creative lead who builds the systems creative runs on. Over the past year I turned two B2B SaaS brands into machine-readable design systems, then built the AI workflows, code tools and self-serve templates that produce on-brand work from them. Ad sets went from about 2 days to 1–2 hours, email output tripled in a quarter of the time, and colleagues hand in one-pagers and slides that are 95–100% done. I write the training so teams can run the tools themselves.",
   "impactPick": [
     "adsets",
     "email",
@@ -25,10 +25,11 @@
       "Built an email production system (a Claude Project feeding ActiveCampaign) with tokenized HTML templates and a voice-and-messaging knowledge base. Copy has to be approved before any HTML is generated. Output went from about 10 emails a month to 30, in a quarter of the time.",
       "Cut Record360 ad set production from ~2 days to 1–2 hours, and social carousels from 45+ minutes each to 50–70 in a ~20-minute session.",
       "Made creative self-serve: template builders and a four-part training program let product and marketing colleagues produce near-final one-pagers and conference slides. Most come back 95–100% done on the first pass.",
-      "Built code-based tools where output has to be exact: an HTML brand-pattern generator, a branded QR code generator built with Claude Code, and spreadsheet-to-print CMYK business cards.",
+      "Run both brands' shared asset libraries: media.pointofrental.com on Google Drive plus Canva brand kits, with naming rules, guidelines, logos and photos.",
+      "Built code tools where output must be exact: an HTML brand-pattern generator, a branded QR code generator and spreadsheet-to-print CMYK business cards.",
       "Used a Salesforce MCP connection to handle IC26 conference data and badges, cutting the work from several weeks to 1–2 days.",
-      "Created two 360AI Meta ad concepts with our product manager and tested them head to head with our growth marketing manager. The cost-of-a-miss message drove 27 leads to the other's 0, and after launch the account's cost per lead fell 48% with 2.3× the leads per day.",
-      "Enforce AI guardrails: no invented statistics or quotes, approved copy is never regenerated, and human review before anything is published."
+      "Created two 360AI Meta ad concepts with our product manager and tested them with our growth marketing manager: 27 leads to 0. After launch, the account's cost per lead fell 48% with 2.3× the leads per day.",
+      "Enforce AI guardrails: no invented stats or quotes, approved copy is never regenerated, and a person reviews before anything ships."
     ]
   },
   "coverLetter": {
@@ -44,7 +45,7 @@
   },
   "gaps": [
     "Years: the posting asks 8+ years across editorial, creative production, new media, brand systems or creative technology. Counting from Aug 2018 (Apptricity, Graphic Designer, Torch Runner, Creative Lead) you're at ~8.3 years. Fair to answer Yes; be ready to walk the timeline.",
-    "DAM: no digital asset management build on record (taxonomy, metadata, access tiers). Have you run a shared asset library (Drive, Canva brand kit, Asana) you can honestly describe? If not, the page owns it as a 90-day plan.",
+    "DAM: Ben runs media.pointofrental.com (shared Google Drive) and Canva brand kits for Point of Rental and Record360, with naming rules, guidelines, logos and photos (confirmed Dec 15). No dedicated DAM platform with metadata governance or access tiers; the page owns that part as a 90-day plan.",
     "Motion: Premiere Pro and video editing are on record; After Effects, Lottie or Remotion are not. Don't claim them.",
     "Design tokens: yours live in Claude Design + GitHub, not Figma variables or Style Dictionary. Same idea; say so plainly.",
     "Narrative/editorial: the podcast (12 episodes) and webinars count as new media; no newsroom or editorial-calendar ownership on record."

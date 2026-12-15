@@ -4,7 +4,7 @@ Fort Worth, TX | bensantiagophotography@gmail.com | 860-830-4013 | linkedin.com/
 Portfolio for this role: https://claude.ai/artifact/PTGYXSMHwhnoybuRRWnB5Q
 
 SUMMARY
-I'm a creative lead who builds the systems creative runs on. Over the past year I turned two B2B SaaS brands into machine-readable design systems, then built the AI workflows, code tools and self-serve templates that produce on-brand work from them. Ad sets went from about 2 days to 1–2 hours, email output tripled in a quarter of the time, and colleagues hand in one-pagers and slides that are 95–100% done. I write the training so teams can run the tools themselves, and I keep a named person reviewing everything AI makes before it ships.
+I'm a creative lead who builds the systems creative runs on. Over the past year I turned two B2B SaaS brands into machine-readable design systems, then built the AI workflows, code tools and self-serve templates that produce on-brand work from them. Ad sets went from about 2 days to 1–2 hours, email output tripled in a quarter of the time, and colleagues hand in one-pagers and slides that are 95–100% done. I write the training so teams can run the tools themselves.
 
 SELECTED IMPACT (conservative estimates)
 - 85%+ less time per Record360 ad set: from ~2 days to 1–2 hours
@@ -20,10 +20,11 @@ Point of Rental Software (Point of Rental and Record360) | Jun 2025 – Present
 - Built an email production system (a Claude Project feeding ActiveCampaign) with tokenized HTML templates and a voice-and-messaging knowledge base. Copy has to be approved before any HTML is generated. Output went from about 10 emails a month to 30, in a quarter of the time.
 - Cut Record360 ad set production from ~2 days to 1–2 hours, and social carousels from 45+ minutes each to 50–70 in a ~20-minute session.
 - Made creative self-serve: template builders and a four-part training program let product and marketing colleagues produce near-final one-pagers and conference slides. Most come back 95–100% done on the first pass.
-- Built code-based tools where output has to be exact: an HTML brand-pattern generator, a branded QR code generator built with Claude Code, and spreadsheet-to-print CMYK business cards.
+- Run both brands' shared asset libraries: media.pointofrental.com on Google Drive plus Canva brand kits, with naming rules, guidelines, logos and photos.
+- Built code tools where output must be exact: an HTML brand-pattern generator, a branded QR code generator and spreadsheet-to-print CMYK business cards.
 - Used a Salesforce MCP connection to handle IC26 conference data and badges, cutting the work from several weeks to 1–2 days.
-- Created two 360AI Meta ad concepts with our product manager and tested them head to head with our growth marketing manager. The cost-of-a-miss message drove 27 leads to the other's 0, and after launch the account's cost per lead fell 48% with 2.3× the leads per day.
-- Enforce AI guardrails: no invented statistics or quotes, approved copy is never regenerated, and human review before anything is published.
+- Created two 360AI Meta ad concepts with our product manager and tested them with our growth marketing manager: 27 leads to 0. After launch, the account's cost per lead fell 48% with 2.3× the leads per day.
+- Enforce AI guardrails: no invented stats or quotes, approved copy is never regenerated, and a person reviews before anything ships.
 
 Marketing & Sales Operations Manager
 Apptricity (enterprise supply chain SaaS, Irving, TX) | Aug 2018 – Apr 2019 · May 2022 – May 2024

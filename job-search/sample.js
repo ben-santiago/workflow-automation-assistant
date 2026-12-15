@@ -184,7 +184,7 @@ ${textcheck.CSS}
 :root{--ink:${C.ink};--primary:${C.primary};--accent:${C.accent};--accent-ink:${C.accentInk || C.ink};--bg:${C.bg};--soft:${C.soft};--line:${C.line};--muted:${C.muted};--dark:${C.dark || C.ink};--on-dark:${C.onDark || '#fff'};--ben:#F7941D;
 --head:"${B.fonts.head.family}",${B.fonts.head.fallback};--body:"${B.fonts.body.family}",${B.fonts.body.fallback};--hw:${B.fonts.head.weight || 400};--r:${B.radius || '12px'}}
 *{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;text-size-adjust:100%}
 body{font-family:var(--body);color:var(--ink);background:var(--bg);font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased}
 .wrap{max-width:1080px;margin:0 auto;padding:0 28px}
 h1,h2,h4{font-family:var(--head);font-weight:var(--hw);line-height:1.1;letter-spacing:-.01em}
@@ -279,7 +279,7 @@ ${B.highlight === 'swoosh' ? '' : `.close .hl,.slide .hl{color:${C.onDarkAccent 
 .cr-tile .th em{margin-left:auto;font-style:normal;font-weight:500;letter-spacing:0;text-transform:none;color:rgba(255,255,255,.7)}
 .cr-tile b{display:block;font-size:2.7cqw;font-weight:600;line-height:1.25}
 .cr-tile p{font-size:2.3cqw;line-height:1.35;opacity:.85;margin-top:.6cqw}
-.cr-tile .bub{display:inline-block;background:#D5FF9F;color:#160F29;font-size:2.4cqw;line-height:1.3;padding:1.2cqw 1.8cqw;border-radius:2cqw 2cqw 2cqw .5cqw}
+.cr-tile .bub{display:block;background:#D5FF9F;color:#160F29;font-size:2.4cqw;line-height:1.3;padding:1.2cqw 1.8cqw;border-radius:2cqw 2cqw 2cqw .5cqw}
 .cr-tile .btn2{display:inline-flex;align-items:center;height:4.6cqw;margin-top:1.4cqw;padding:0 2cqw;border-radius:.9cqw;background:#fff;color:#160F29;font-size:2.1cqw;font-weight:700}
 .cr-card-light{background:rgba(255,255,255,.94);border-color:rgba(255,255,255,.9);color:${C.ink};box-shadow:0 2cqw 7cqw rgba(0,0,0,.22)}
 .cr-card-light small{color:${C.accent}}.cr-card-light b{font-size:3.9cqw}.cr-card-light p{opacity:.8}

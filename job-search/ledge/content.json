@@ -1,0 +1,59 @@
+{
+  "role": "Creative Director",
+  "company": "Ledge",
+  "source": "Remotive posting 6763148 (posted Nov 30, 2026; Remote US; Ledge Lounger, Katy, TX; pay not posted; reports to the Chief Marketing and eCommerce Officer)",
+  "contact": [
+    "Fort Worth, TX",
+    "bensantiagophotography@gmail.com",
+    "860-830-4013",
+    "linkedin.com/in/ben-santiago"
+  ],
+  "footer": "Ben Santiago · bensantiagophotography@gmail.com · linkedin.com/in/ben-santiago",
+  "headline": "Creative Lead · Hands-On Design · Photography · AI Production",
+  "summary": "I'm a hands-on creative lead and photographer who designs finished work and directs it. I led two brands through a full rebrand and create all of our ad creative, across social, email, print and digital ads, web and tradeshows. I adopt AI only where testing proves it: ad sets went from about 2 days to 1–2 hours, and in one Meta test my winning concept drove 27 leads to 0. Products stay accurate, nothing invented gets through, and a person reviews everything before it ships.",
+  "impactPick": [
+    "r360test",
+    "adsets",
+    "carousels",
+    "selfserve"
+  ],
+  "impactNote": "(time savings are conservative estimates; the 48% is from Meta Ads)",
+  "includeSystemsPage": false,
+  "jobBullets": {
+    "0": [
+      "Lead creative for two brands through a full rebrand, and keep the guidelines current: social (6 platforms), email, print and digital ads, web, sales collateral, tradeshows and an international customer conference (IC26).",
+      "Create all paid ad creative, from concept to final art. In one 360AI Meta test with our growth marketing manager, my winning concept drove 27 leads to 0; after launch, cost per lead fell 48% with 2.3× the leads per day.",
+      "Cut ad set production from ~2 days to 1–2 hours, and social carousels from 45+ minutes each to 50–70 in a ~20-minute session, by testing AI steps against the old way before adopting them.",
+      "Built the brand system in Claude Code, version-controlled in GitHub, so slides, one-pagers, mockups and social graphics start from approved templates.",
+      "Run both brands' approved asset libraries: media.pointofrental.com on Google Drive plus Canva brand kits, with naming rules, guidelines, logos and photos.",
+      "Made creative self-serve: template builders and a four-part training program let colleagues produce near-final work. Most come back 95–100% done on the first pass.",
+      "Created, shot, edited and produced a 12-episode video podcast, and recorded 12 live product webinars with our product manager.",
+      "Enforce AI guardrails: no invented statistics or quotes, approved copy is never regenerated, and a person reviews before anything is published."
+    ]
+  },
+  "coverLetter": {
+    "re": "Re: Creative Director, Ledge",
+    "greeting": "Dear Ledge Hiring Team,",
+    "paragraphs": [
+      "Your posting asks for a Creative Director who designs finished work, art-directs photography and 3D, and adopts AI only where testing proves it better, without giving up product accuracy. I'm a photographer and a hands-on creative lead, and that balance is how I already work.",
+      "At Point of Rental Software I led two brands through a full rebrand. I create all of our ad creative myself, run the approved asset libraries, and built the templates and training that let colleagues hand in work that's 95–100% done. I bring AI in where a test earns it: ad sets went from about 2 days to 1–2 hours, and in one Meta test my winning concept drove 27 leads to 0. Nothing invented ships, and a person approves every piece.",
+      "For this application I built a Signature Chaise in 3D from your published spec sheets. You can turn it, change the resin and pillow, and set your own water depth; it flags when a model is outside its rated range. The ads on the same page use AI for the pool scenes only. Every chaise in them is that model, at true scale and depth.",
+      "I haven't worked for a premium consumer brand or owned a production budget of your size, and I'd say so in the room. I'm in Fort Worth, a few hours from Katy, and glad to be on site for shoots.",
+      "The QR code below opens the concept page, including where I fall short. I'd welcome a conversation."
+    ],
+    "signoff": "Thank you,"
+  },
+  "gaps": [
+    "Pay: not posted. Ask the range on the first call; your floor is $150K.",
+    "Premium/lifestyle brand: asked for in qualifications. You have none on record; lean on photography and the concept page.",
+    "Production budgets, agencies and freelancers: not on record. Say so; describe how you'd run them.",
+    "Coaching designers: two-person team and a 12+ volunteer crew. Real gap against 'build and coach the creative team.'",
+    "3D: the chaise is code-built from spec sheets, not a KeyShot/Blender pipeline. Don't claim studio CGI experience.",
+    "Portfolio brief: they want a campaign that moved a brand forward, pieces you designed, work you directed, what you kept/changed, how you judged results, how you staffed it, and one photo/3D/AI decision. The R360 test + this page's 'AI scene, 3D product' decision cover two of those; prepare the rest.",
+    "Location: HQ is Katy, TX; the posting is remote US. Fort Worth is a plus for shoots."
+  ],
+  "portfolio": {
+    "url": "https://claude.ai/artifact/74Gh9HRoGzgkNiMLZWma4C",
+    "display": "https://ben-santiago.s.gy/ledge"
+  }
+}

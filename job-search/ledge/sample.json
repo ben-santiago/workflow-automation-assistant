@@ -1,0 +1,690 @@
+{
+  "pageTitle": "Ledge · Creative Director concept · Ben Santiago",
+  "signature": "Concept work for Ledge",
+  "brand": {
+    "name": "Ledge",
+    "logo": "brand/logo-dark.png",
+    "logoWhite": "brand/logo-white.png",
+    "colors": {
+      "ink": "#001545",
+      "primary": "#001545",
+      "accent": "#0080A3",
+      "accentInk": "#FFFFFF",
+      "highlight": "#0080A3",
+      "bg": "#FFFFFF",
+      "soft": "#EAF5F7",
+      "pageSoft": "#F5FAFB",
+      "line": "#D4E0E4",
+      "muted": "#3E4A63",
+      "dark": "#001545",
+      "onDark": "#FFFFFF",
+      "onDarkAccent": "#8FD8E8"
+    },
+    "fonts": {
+      "head": {
+        "family": "DM Serif Display",
+        "fallback": "Georgia,serif",
+        "weight": 400,
+        "files": [
+          {
+            "file": "dm-serif-display-latin-400-normal.woff2",
+            "weight": 400
+          },
+          {
+            "file": "dm-serif-display-latin-400-italic.woff2",
+            "weight": 400,
+            "style": "italic"
+          }
+        ]
+      },
+      "body": {
+        "family": "Figtree",
+        "fallback": "system-ui,sans-serif",
+        "files": [
+          {
+            "file": "figtree-latin-400-normal.woff2",
+            "weight": 400
+          },
+          {
+            "file": "figtree-latin-600-normal.woff2",
+            "weight": 600
+          },
+          {
+            "file": "figtree-latin-700-normal.woff2",
+            "weight": 700
+          }
+        ]
+      }
+    },
+    "fontNote": "Ledge uses The Seasons and Mundial. Both are licensed, so this page stands in DM Serif Display and Figtree.",
+    "highlight": "italic",
+    "imageShape": "rounded",
+    "imageRatio": "4/5",
+    "radius": "4px",
+    "buttonRadius": "2px",
+    "css": "h1,h2,h3,h4{font-weight:400}.kicker{color:#0080A3}.cr-copy h5{font-weight:400}.cr-cta{border-radius:2px!important;text-transform:uppercase;letter-spacing:.06em}.cr-light .cr-copy h5{color:#001545}.m3d-view{background:#DCEFF3}"
+  },
+  "hero": {
+    "eyebrow": "For Ledge's marketing team · Creative Director",
+    "title": "Make Ledge *unmistakable*, down to the inch.",
+    "intro": "Your posting asks for a hands-on Creative Director who designs finished work, art-directs photography and 3D, and adopts AI only where testing proves it better, without giving up product accuracy. This page is that idea in practice: a Signature Chaise you can turn, recolor and set in your own water depth, built from your published spec sheets, and ads where AI makes the scene but never draws the product.",
+    "meta": [
+      [
+        "Who",
+        "Ben Santiago, Creative Lead and photographer, Fort Worth, TX"
+      ],
+      [
+        "What this is",
+        "Concept work, made for this application"
+      ]
+    ]
+  },
+  "asks": {
+    "kicker": "The role",
+    "title": "What you asked for, and *what I've done*.",
+    "intro": "Six lines from the posting, matched to work I've already shipped. Where I fall short, it's further down the page.",
+    "rows": [
+      [
+        "Set creative direction and keep brand guidelines current",
+        "I led two B2B SaaS brands through a full rebrand and built the brand system in Claude Code, versioned in GitHub, so every template starts from the current rules."
+      ],
+      [
+        "Design finished work yourself, from layout to final art",
+        "I create all of our ad creative, and I still design, write, shoot and edit: social, email, print, tradeshows and a 12-episode video podcast."
+      ],
+      [
+        "Art-direct photography and 3D, judging realism and product accuracy",
+        "I'm a photographer as well as a designer. The 3D chaise on this page is built from your spec sheets, and the ads composite it into AI scenes so the product stays true."
+      ],
+      [
+        "Adopt AI where testing proves better work or faster production",
+        "Ad sets went from ~2 days to 1–2 hours. In one Meta test, my winning concept drove 27 leads to 0. No invented claims, and a person reviews before anything ships."
+      ],
+      [
+        "Own creative workflow and hit handoff dates",
+        "Self-serve templates and a four-part training program mean colleagues hand in work that's 95–100% done, so creative time goes to the work that needs it."
+      ],
+      [
+        "Maintain an organized library of approved assets",
+        "I run both brands' shared libraries: media.pointofrental.com on Google Drive plus Canva brand kits, with naming rules, guidelines, logos and photos."
+      ]
+    ]
+  },
+  "samplesIntro": {
+    "kicker": "Samples",
+    "title": "One chaise, *every touchpoint*.",
+    "intro": "Four pieces from one system: the brand as guidelines, a 3D Signature Chaise built to spec, one campaign cut for homeowners, Ledge Contract and colorways, and the emails that carry it. The pool scenes are AI-generated; every chaise in them is my 3D model, not AI."
+  },
+  "samples": [
+    {
+      "kind": "brandsheet",
+      "title": "Brand guidelines, at a glance",
+      "why": "My read of Ledge's public brand from ledgeloungers.com, written as rules a designer, a photographer and a 3D partner can all follow. The real version would sit next to the approved asset library.",
+      "colors": [
+        {
+          "name": "Deep Water",
+          "hex": "#001545",
+          "use": "logo, headlines, type"
+        },
+        {
+          "name": "Pool Teal",
+          "hex": "#0080A3",
+          "use": "buttons, links, accents"
+        },
+        {
+          "name": "Shallows",
+          "hex": "#EAF5F7",
+          "use": "bands, product backgrounds"
+        },
+        {
+          "name": "Mist",
+          "hex": "#D4E0E4",
+          "use": "lines, quiet buttons"
+        },
+        {
+          "name": "Sale Red",
+          "hex": "#CE074C",
+          "use": "offers only, used sparingly"
+        },
+        {
+          "name": "Travertine",
+          "hex": "#E4D8C6",
+          "use": "deck tones in photography"
+        }
+      ],
+      "type": [
+        {
+          "role": "Headline (The Seasons; DM Serif Display here)",
+          "cls": "t-head",
+          "sample": "Stay a little *longer*.",
+          "note": "Soft serif, title or sentence case, Deep Water. The voice is warm and unhurried."
+        },
+        {
+          "role": "Text (Mundial; Figtree here)",
+          "cls": "t-body",
+          "sample": "Award-winning designs, made for every pool and every climate.",
+          "note": "Clean sans for product facts: dimensions, water depth, materials."
+        }
+      ],
+      "keep": [
+        "Product shown at true scale, finish and water depth",
+        "Real pools, real light, real people at ease",
+        "One product story per piece: what makes this design worth owning",
+        "Spec facts (depth range, dimensions) close to every product image"
+      ],
+      "avoid": [
+        "AI-drawn furniture or AI-edited product shapes",
+        "A chaise shown in water deeper than its rated range",
+        "Colors pushed in post so they stop matching the resin",
+        "Sale red as a brand color outside offers"
+      ]
+    },
+    {
+      "kind": "model3d",
+      "title": "The Signature Chaise, in 3D",
+      "script": "model3d/chaise.js",
+      "why": "Your posting asks for 3D visualization judged on photorealism and product accuracy. This is a working sketch: the Signature Chaise and the Chaise Deep, built in code from your published spec sheets. It answers the question customers actually ask, “Which one fits my ledge?”, and the same model renders the ad comps below.",
+      "controls": [
+        {
+          "key": "model",
+          "label": "Model",
+          "options": [
+            [
+              "standard",
+              "Signature Chaise"
+            ],
+            [
+              "deep",
+              "Signature Chaise Deep"
+            ]
+          ]
+        },
+        {
+          "key": "resin",
+          "label": "Resin color",
+          "nameClass": "m3d-resin-name",
+          "options": [
+            [
+              "White",
+              "White",
+              "#F3F4F2"
+            ],
+            [
+              "Cloud",
+              "Cloud",
+              "#E6DCD2"
+            ],
+            [
+              "Sandstone",
+              "Sandstone",
+              "#B9AFA4"
+            ],
+            [
+              "Granite Gray",
+              "Granite Gray",
+              "#8E918F"
+            ],
+            [
+              "Dark Blue",
+              "Dark Blue",
+              "#3D3F86"
+            ],
+            [
+              "Light Blue",
+              "Light Blue",
+              "#5C9DC0"
+            ],
+            [
+              "Frost",
+              "Frost",
+              "#A9C6CC"
+            ]
+          ]
+        },
+        {
+          "type": "range",
+          "label": "Water depth",
+          "min": 0,
+          "max": 15,
+          "note": "Drag to your ledge's depth. The fit check below follows your published ranges."
+        },
+        {
+          "key": "fabric",
+          "label": "Headrest pillow",
+          "nameClass": "m3d-fabric-name",
+          "options": [
+            [
+              "None",
+              "No pillow",
+              "#FFFFFF"
+            ],
+            [
+              "Captain Navy",
+              "Captain Navy",
+              "#1F2B47"
+            ],
+            [
+              "Aruba",
+              "Aruba",
+              "#1FA3B4"
+            ],
+            [
+              "Linen",
+              "Linen",
+              "#D9CDB5"
+            ],
+            [
+              "White",
+              "White",
+              "#F2F1EC"
+            ],
+            [
+              "Terracotta",
+              "Terracotta",
+              "#B65A3C"
+            ],
+            [
+              "Sunflower",
+              "Sunflower",
+              "#EFB43A"
+            ],
+            [
+              "Charcoal",
+              "Charcoal",
+              "#45474B"
+            ]
+          ]
+        },
+        {
+          "key": "count",
+          "label": "How many",
+          "options": [
+            [
+              "1",
+              "One"
+            ],
+            [
+              "2",
+              "Pair"
+            ],
+            [
+              "3",
+              "Row of three"
+            ]
+          ]
+        },
+        {
+          "key": "scene",
+          "label": "Setting",
+          "options": [
+            [
+              "pool",
+              "On the ledge"
+            ],
+            [
+              "deck",
+              "On the deck"
+            ]
+          ]
+        },
+        {
+          "key": "view",
+          "label": "View",
+          "options": [
+            [
+              "three",
+              "3/4"
+            ],
+            [
+              "side",
+              "Profile"
+            ],
+            [
+              "top",
+              "Top"
+            ]
+          ]
+        },
+        {
+          "key": "spin",
+          "label": "Turntable",
+          "options": [
+            [
+              "true",
+              "On"
+            ],
+            [
+              "false",
+              "Off"
+            ]
+          ]
+        }
+      ],
+      "note": "Dimensions from Ledge's spec sheets: 70 × 23 × 22 in (Deep: 74 × 23 × 31 in). Resin and fabric colors are matched by eye to product photos, so screen color is approximate. Built with Three.js."
+    },
+    {
+      "kind": "adset",
+      "title": "One idea, three audiences",
+      "why": "One campaign idea, “Your ledge, finally furnished,” cut for the homeowner, the Ledge Contract buyer and the color-curious. The water and the resorts are AI scenes; every chaise is the 3D model above, placed at the right scale and water depth. Tap each to compare.",
+      "domain": "ledgeloungers.com",
+      "platform": "Meta and Pinterest, 1:1. The same comps resize to 4:5, 9:16 and the catalog page.",
+      "variants": [
+        {
+          "label": "Cut A · Homeowners",
+          "hook": "The first in-pool chaise, made for the 0–9 in of water on your sun shelf.",
+          "headline": "Your ledge, finally furnished",
+          "cta": "Shop the Signature",
+          "image": "ledge-ad-a",
+          "why": "Leads with the homeowner's own pool. The chaise sits in 4 in of water, inside its rated range, with the waterline where it would really be.",
+          "creative": {
+            "pos": "bl",
+            "width": 80,
+            "theme": "light",
+            "title": "Your ledge,\n*finally furnished*.",
+            "cta": "Shop the Signature",
+            "logo": "br",
+            "logoColor": "dark"
+          }
+        },
+        {
+          "label": "Cut B · Ledge Contract",
+          "hook": "Built for five-star resorts and busy pools: specs, finishes and lead times for your property.",
+          "headline": "Built for resorts, row after row",
+          "cta": "Talk to Contract",
+          "image": "ledge-ad-b",
+          "why": "For the hospitality buyer: a full row on a resort ledge, because properties buy in quantity. It stays at product level; no client names or results without approval.",
+          "creative": {
+            "pos": "tl",
+            "width": 84,
+            "theme": "light",
+            "title": "Built for resorts,\n*row after row*.",
+            "logo": "br",
+            "logoColor": "dark"
+          }
+        },
+        {
+          "label": "Cut C · Colorways",
+          "hook": "Seven resin colors, one iconic curve. Which one is your pool?",
+          "headline": "One curve, seven colors",
+          "cta": "See all colors",
+          "image": "ledge-ad-c",
+          "why": "Pure 3D, no AI at all: four of the seven resins, straight from the model. Tests whether color choice beats lifestyle for cold audiences.",
+          "creative": {
+            "pos": "tl",
+            "width": 80,
+            "theme": "light",
+            "title": "One curve.\n*Seven colors*.",
+            "cta": "See all colors",
+            "logo": "br",
+            "logoColor": "dark"
+          }
+        }
+      ]
+    },
+    {
+      "kind": "emails",
+      "title": "Email: the same idea, in the inbox",
+      "why": "Three emails from one template, each with one job. Headlines stay live text under the image, so they read with images off.",
+      "items": [
+        {
+          "label": "1 · Launch",
+          "subject": "Your ledge, finally furnished",
+          "preheader": "The original in-pool chaise, in seven colors.",
+          "headline": "Made for the *water you have*.",
+          "body": "The Signature Chaise is made for 0–9 in of water; the Chaise Deep for 10–15 in. Measure your ledge, pick your color, and stay a little longer.",
+          "cta": "Find your fit",
+          "image": "ledge-ad-a",
+          "why": "Turns the configurator's fit check into the email's job: measure, then choose."
+        },
+        {
+          "label": "2 · Catalog",
+          "subject": "Your free Ledge catalog",
+          "preheader": "Every chaise, table and umbrella, at true scale.",
+          "headline": "The whole collection, *in print*.",
+          "body": "Request the free catalog to see every design with dimensions, finishes and water depths side by side.",
+          "cta": "Request the catalog",
+          "image": "ledge-ad-c",
+          "why": "Supports the catalog the posting names. Product pages and catalog share the same spec facts."
+        },
+        {
+          "label": "3 · Contract follow-up",
+          "subject": "Spec sheets for your property",
+          "preheader": "Dimensions, finishes and lead times, in one place.",
+          "headline": "Spec it *once*.",
+          "body": "Everything your design team needs for the pool deck: spec sheets, finishes and quantities, with a Ledge Contract specialist to help.",
+          "cta": "Get the spec pack",
+          "image": "ledge-ad-b",
+          "why": "Text-led and practical for designers and property buyers. Any client name or result needs approval before it runs."
+        }
+      ]
+    }
+  ],
+  "measure": {
+    "kicker": "The system",
+    "title": "How I'd hit every *handoff date*.",
+    "intro": "The posting asks for clear scope, approvals and on-time delivery against the commercial calendar, and for faster brief-to-final time. Here's the loop I'd run with the Chief Marketing and eCommerce Officer.",
+    "loop": [
+      "Brief tied to the commercial calendar",
+      "Scope, budget and approver agreed",
+      "Shoot, 3D or AI, chosen per asset",
+      "Check product accuracy",
+      "Ship by channel handoff date",
+      "Read results, update briefs and guidelines"
+    ],
+    "metrics": [
+      [
+        "On-time delivery",
+        "Assets ready by each channel handoff date"
+      ],
+      [
+        "Brief to final",
+        "Days from approved brief to final assets, by project type"
+      ],
+      [
+        "Budget",
+        "Shoots, freelancers and agency work vs. approved budget"
+      ],
+      [
+        "Product accuracy",
+        "Assets passing the scale, finish and depth check first time"
+      ],
+      [
+        "Campaign results",
+        "Clicks, sales and Contract inquiries, by audience"
+      ],
+      [
+        "Asset reuse",
+        "Approved assets reused from the library vs. made new"
+      ]
+    ],
+    "note": "Targets get set with the Chief Marketing and eCommerce Officer in the first 30 days, from Ledge's own baselines. These are what I'd track, not promised results."
+  },
+  "gaps": {
+    "kicker": "Honest gaps",
+    "title": "Where I *fall short*.",
+    "intro": "Your portfolio brief asks for clear attribution, so here's the same honesty about my experience.",
+    "cols": [
+      "You asked for",
+      "Where I am today",
+      "How I'd close it"
+    ],
+    "rows": [
+      [
+        "Work for a premium or lifestyle brand",
+        "My recent work is B2B SaaS. My lifestyle eye comes from photography, not a premium consumer brand.",
+        "Study Ledge's best-performing creative and customer reviews first, and keep what already makes the brand recognizable."
+      ],
+      [
+        "Production budgets for shoots, agencies and freelancers",
+        "I haven't owned a production budget of that size.",
+        "Set budgets per campaign with the CMO, track spend weekly, and flag scope changes early."
+      ],
+      [
+        "Leading designers, agencies and specialists",
+        "I led a two-person team and trained 12+ volunteer videographers. I haven't managed an agency roster.",
+        "One-on-ones and a skills map in month one; clear briefs and a review rhythm for every partner."
+      ],
+      [
+        "Professional 3D and CGI production",
+        "I built this chaise in code from your spec sheets. I haven't run a studio CGI pipeline like the one behind your silo renders.",
+        "Partner with your 3D vendor, and bring the accuracy checklist and AI scene workflow this page shows."
+      ]
+    ]
+  },
+  "plan": {
+    "kicker": "30 · 60 · 90",
+    "title": "My first *90 days*.",
+    "intro": "Listen first, organize second, scale third. Tap a phase to see the steps.",
+    "phases": [
+      {
+        "days": "30",
+        "title": "Listen and audit",
+        "goal": "Learn the brand, the customers and the team before changing anything.",
+        "items": [
+          "One-on-ones with the in-house team and key partners",
+          "Meet Marketing, eCommerce, Product, Sales and CX",
+          "Audit creative across site, catalog, paid, email and showrooms",
+          "Map the commercial calendar and where handoffs slip"
+        ]
+      },
+      {
+        "days": "60",
+        "title": "Set the system",
+        "goal": "Standards, briefs and an asset library everyone can use.",
+        "items": [
+          "Visual and verbal standards, refreshed from the strongest work",
+          "Brief template with scope, budget and approver",
+          "Product-accuracy checklist for photo, 3D and AI",
+          "Asset library cleanup with naming rules"
+        ]
+      },
+      {
+        "days": "90",
+        "title": "Ship and scale",
+        "goal": "Ship a launch through the new system and measure it.",
+        "items": [
+          "One integrated launch: site, catalog, paid, email and social",
+          "A tested AI scene workflow, with the product always real or 3D",
+          "Freelancer and agency roster with clear briefs",
+          "Brief-to-final baseline to improve against"
+        ]
+      }
+    ]
+  },
+  "ai": {
+    "kicker": "AI with judgment",
+    "title": "Where AI helps, and where *craft decides*.",
+    "intro": "The posting says adopt AI where testing shows better work or faster production, and keep products accurate. Here's my split.",
+    "helpsTitle": "Where AI helps",
+    "helps": [
+      "Scenes and backgrounds for concepts and tests",
+      "Resizes and format variants from an approved design",
+      "First drafts of email and social copy from approved messaging",
+      "Alt text, captions and file naming"
+    ],
+    "craftTitle": "Where craft decides",
+    "craft": [
+      "The product itself: real photography or 3D built to spec",
+      "Color, finish and water depth checked against the real thing",
+      "The idea, the headline and the story",
+      "Final approval on anything that ships"
+    ]
+  },
+  "proof": {
+    "kicker": "Proof",
+    "title": "What this looks like *in practice*.",
+    "intro": "I create all of our ad creative. Here's one real head-to-head test from that work, then the before-and-after results from the systems behind it. Toggle to compare.",
+    "rows": [
+      5,
+      2,
+      3,
+      0,
+      7
+    ]
+  },
+  "test": {
+    "title": "One ad test, *start to finish*.",
+    "meta": "Record360 · Meta · EMEA lookalike audience · Nov 18 – Dec 11, 2026 · same ad set, so the creative was the only variable",
+    "role": "I made both ads with our product manager. Our growth marketing manager ran the media. Results pulled from Meta Ads.",
+    "ads": [
+      {
+        "img": "r360-test-winner",
+        "tag": "Winner",
+        "name": "“Missed damage costs you.”",
+        "angle": "Cost of a miss · “See it in action” CTA",
+        "stats": [
+          [
+            "Leads",
+            "27"
+          ],
+          [
+            "Click-through",
+            "1.86%"
+          ],
+          [
+            "Budget share",
+            "89%"
+          ]
+        ]
+      },
+      {
+        "img": "r360-test-under",
+        "tag": "Underperformed",
+        "name": "“The chip your inspector missed.”",
+        "angle": "Human oversight · “Get a demo” CTA",
+        "stats": [
+          [
+            "Leads",
+            "0"
+          ],
+          [
+            "Click-through",
+            "1.58%"
+          ],
+          [
+            "Budget share",
+            "11%"
+          ]
+        ]
+      }
+    ],
+    "spendNote": "The winner received about 8× the budget as the test ran, so read the other ad's zero as a clear signal, not a final verdict. Both got clicks; only the cost-of-a-miss message turned them into leads.",
+    "accountTitle": "Across the Record360 account, after this campaign launched",
+    "account": [
+      [
+        "Leads per day",
+        "",
+        "2.3×",
+        "vs. the 6 days before launch"
+      ],
+      [
+        "Average cost per lead",
+        "",
+        "−48%",
+        "vs. the 6 days before launch"
+      ],
+      [
+        "Blended click-through",
+        "3.78%",
+        "2.98%",
+        "dipped as spend moved to broader placements"
+      ]
+    ],
+    "next": "What I'd test next: the two ads changed both the message and the CTA, so the test can't say which one did the work. The next round keeps the oversight message and swaps in “See it in action” to isolate it. That's the habit I'd bring to Ledge's campaigns: read the result, name what it can't tell you, and feed it into the next brief."
+  },
+  "cta": {
+    "kicker": "Next step",
+    "title": "Let's *talk it through*.",
+    "text": "This is a sketch from the outside, and I’m a few hours up the road in Fort Worth. I'd love to hear how the team works today and where Ledge's creative needs the most help.",
+    "email": "bensantiagophotography@gmail.com",
+    "subject": "Ledge Creative Director: let's talk",
+    "linkedin": "linkedin.com/in/ben-santiago",
+    "who": "Creative Lead · Photographer · Fort Worth, TX"
+  },
+  "disclaimer": "Concept work by Ben Santiago to show how I'd approach the Creative Director role. Not affiliated with or endorsed by Ledge Lounger. Product names, dimensions and colors are from ledgeloungers.com; the 3D chaise is my own model built from those published dimensions, not Ledge's CGI. Pool scenes are AI-generated; no real customers, properties or results are shown.",
+  "imagePrompts": {
+    "ledge-ad-a": "Background only (AI): photoreal residential Texas backyard pool, wide empty sun shelf under ~4 in of clear water, standing eye height looking down ~30°, travertine coping, warm side light from the left, no furniture. The two chaises are rendered from model3d/chaise.js and composited with a waterline at 4 in.",
+    "ledge-ad-b": "Background only (AI): photoreal five-star resort pool, long empty tanning ledge under ~4 in of water, eye-level three-quarter view, white modern building and palms, no furniture. The row of three chaises is rendered from model3d/chaise.js and composited at 4 in.",
+    "ledge-ad-c": "No AI: four resin colors rendered directly from model3d/chaise.js on Shallows (#EAF5F7)."
+  }
+}

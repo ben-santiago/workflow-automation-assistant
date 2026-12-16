@@ -1,0 +1,179 @@
+{
+  "title": "In-Pool Loungers, Chairs & Outdoor Furniture | Ledge Loungers",
+  "backgroundsByArea": [
+    {
+      "value": "#FFFFFF",
+      "weight": 514137
+    },
+    {
+      "value": "#EAF5F7",
+      "weight": 139523
+    },
+    {
+      "value": "#CE074C",
+      "weight": 2659
+    },
+    {
+      "value": "#001545",
+      "weight": 576
+    }
+  ],
+  "textColors": [
+    {
+      "value": "#001545",
+      "weight": 80
+    },
+    {
+      "value": "#FFFFFF",
+      "weight": 52
+    },
+    {
+      "value": "#1569BF",
+      "weight": 7
+    },
+    {
+      "value": "#CE074C",
+      "weight": 2
+    },
+    {
+      "value": "#EAF5F7",
+      "weight": 2
+    }
+  ],
+  "fontsByUse": [
+    {
+      "value": "mundial",
+      "weight": 123
+    },
+    {
+      "value": "the-seasons",
+      "weight": 20
+    }
+  ],
+  "typeRoles": {
+    "button": {
+      "font": "mundial",
+      "weight": "400",
+      "size": "16px",
+      "color": "#001545",
+      "bg": "#FFFFFF"
+    },
+    "other": {
+      "font": "mundial",
+      "weight": "600",
+      "size": "13.5056px",
+      "color": "#001545",
+      "bg": null
+    },
+    "a": {
+      "font": "mundial",
+      "weight": "400",
+      "size": "13.5056px",
+      "color": "#001545",
+      "bg": null
+    },
+    "h2": {
+      "font": "the-seasons",
+      "weight": "700",
+      "size": "43.0096px",
+      "color": "#EAF5F7",
+      "bg": null
+    },
+    "p": {
+      "font": "mundial",
+      "weight": "400",
+      "size": "19.5056px",
+      "color": "#EAF5F7",
+      "bg": null
+    },
+    "li": {
+      "font": "mundial",
+      "weight": "400",
+      "size": "20px",
+      "color": "#001545",
+      "bg": null
+    },
+    "h3": {
+      "font": "the-seasons",
+      "weight": "700",
+      "size": "24px",
+      "color": "#001545",
+      "bg": null
+    }
+  },
+  "cssVariables": {
+    "--color__bg-body-light": "#ffffff",
+    "--color__bg-overlay-light-1": "#FFFFFF",
+    "--color__bg-overlay-light-2": "#e0e0e0",
+    "--color__bg-overlay-light-3": "#c2c2c2",
+    "--color__bg-overlay-plp-tile": "rgba(0, 0, 0, 0.04)",
+    "--color__text-light": "#4d4e50",
+    "--color__link-light": "#0080a3",
+    "--color__text-dark": "#4d4e50",
+    "--color__border-divider-light-1": "#d7d7d7",
+    "--color__border-divider-light-2": "#b1b1b1",
+    "--color__border-divider-light-3": "#8b8b8b",
+    "--color__border-selected-light-1": "#646464",
+    "--color__border-selected-light-2": "#3e3e3e",
+    "--color-primary-button-background-light": "#0080a3",
+    "--color-primary-button-border-light": "#0080a3",
+    "--color-primary-button-text-light": "#ffffff",
+    "--color-secondary-button-background-light": "#333333",
+    "--color-secondary-button-border-light": "#333333",
+    "--color-secondary-button-text-light": "#fdfdfd",
+    "--color-tertiary-button-background-light": "#c2e812",
+    "--color-tertiary-button-border-light": "#c2e812",
+    "--color-tertiary-button-text-light": "#333333",
+    "--color-neutral-button-background-light": "#d4e0e4",
+    "--color-neutral-button-border-light": "#d4e0e4",
+    "--color-neutral-button-text-light": "#4d4e50",
+    "--color-plain-button-background-light": "#f0f0f0",
+    "--color-plain-button-border-light": "#f0f0f0",
+    "--color-plain-button-text-light": "#4d4e50",
+    "--type-font-body-family": "\"system_ui\", -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', 'Noto Sans', 'Liberation Sans', Arial, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol', 'Noto Color Emoji'",
+    "--type-font-body-style": "normal",
+    "--type-font-body-weight": "400",
+    "--type-font-header-family": "Chivo, sans-serif",
+    "--type-font-header-style": "normal",
+    "--type-font-header-weight": "900",
+    "--type-font-nav-family": "\"system_ui\", -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', 'Noto Sans', 'Liberation Sans', Arial, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol', 'Noto Color Emoji'",
+    "--type-font-nav-style": "normal",
+    "--type-font-nav-weight": "400",
+    "--type-font-base-size": "16px",
+    "--affirm-indigo": "#4e4feb",
+    "--ll-deep-end": "#001545",
+    "--ll-white": "#fff",
+    "--ll-aqua": "#1569bf",
+    "--ll-red": "#ce074c",
+    "--ll-day-break": "transparent linear-gradient(135deg, #d1e8f4 0%, #fae8cc 100%) 0% 0% no-repeat padding-box",
+    "--ll-mid-day": "transparent linear-gradient(135deg, #c8deef 0%, #cef5f1 100%) 0% 0% no-repeat padding-box",
+    "--ll-afternoon": "transparent linear-gradient(135deg, #f2d3d8 0%, #fae8cc 100%) 0% 0% no-repeat padding-box",
+    "--ll-twilight": "transparent linear-gradient(135deg, #693838 0%, #001545 100%) 0% 0% no-repeat padding-box",
+    "--ll-rainbow": "linear-gradient(90deg, #c7011f 0%, #d54c02 19.23%, #e4b406 39.42%, #2ec305 61.54%, #035ccf 81.73%, #bf0cde 100%)",
+    "--ll-shallow-end": "#eaf5f7",
+    "--ll-warm-cement": "#f7f5f6",
+    "--ll-inactive": "#6b7386",
+    "--ll-borders": "#b6bdcc",
+    "--ll-borders-active": "#1569bf",
+    "--ll-lagoon": "#c5e2e8",
+    "--oke-button-backgroundColor": "#001545",
+    "--oke-button-backgroundColorHover": "#fff",
+    "--oke-button-backgroundColorActive": "#fff",
+    "--oke-button-textColor": "#fff",
+    "--oke-button-textColorHover": "#001545",
+    "--oke-button-textColorActive": "#001545"
+  },
+  "loadedFontFaces": [
+    "Chivo 900 unloaded",
+    "ledge-hoopstr normal unloaded",
+    "ledge-partypad normal unloaded",
+    "oke-widget-icons 400 unloaded"
+  ],
+  "logo": [
+    "https://ledgeloungers.com/cdn/shop/files/Ledge_Logo-Stacked_DeepWater.png?height=100&v=1775574303",
+    "https://ledgeloungers.com/cdn/shop/files/Ledge-Lounger-Jimi-Smith-RES-ENV-HI-LL-SG-C-W-LL-SG-C-P-0022.jpg?v=1718901260&width=800",
+    "https://ledgeloungers.com/cdn/shop/files/yeti-ag-cr-env-halo-firepit-LEDGE_March_AUTOGRAPH_CHAIR_20263658_3_1720x1040_644f277a-25a5-413b-af3d-e678d10ee5f6.jpg?v=1781203213&width=800"
+  ],
+  "url": "https://ledgeloungers.com/",
+  "capturedAt": "2026-12-16T22:19:39.740Z"
+}

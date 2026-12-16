@@ -167,8 +167,29 @@ const render = {
   },
   deck(s) {
     return `<div class="deck">${s.slides.map(sl => `<div class="slide"><small>${esc(sl.kicker)}</small><h4>${hi(sl.title)}</h4><p>${esc(sl.text)}</p></div>`).join('')}</div>`;
+  },
+  // Interactive 3D product (Three.js, bundled locally). s.script is the company's module, e.g. model3d/chaise.js;
+  // it mounts on .m3d[data-auto] and reads the controls below (data-k = state key, data-v = value).
+  model3d(s) {
+    useModel3d(s.script);
+    const btns = (k, opts) => opts.map(([v, label, hex]) => `<button type="button" class="${hex ? 'sw' : 'chip'}" data-k="${k}" data-v="${esc(v)}"${hex ? ` style="--c:${hex}" title="${esc(label)}" aria-label="${esc(label)}"` : ''}>${hex ? '' : esc(label)}</button>`).join('');
+    const g = s.controls.map(c => c.type === 'range'
+      ? `<div class="m3d-g"><p>${esc(c.label)} <b class="m3d-depth"></b></p><input type="range" min="${c.min}" max="${c.max}" step="1" aria-label="${esc(c.label)}"><small>${esc(c.note || '')}</small></div>`
+      : `<div class="m3d-g"><p>${esc(c.label)}${c.nameClass ? ` <b class="${c.nameClass}"></b>` : ''}</p><div class="m3d-opts">${btns(c.key, c.options)}</div></div>`).join('');
+    return `<div class="m3d" data-auto><div class="m3d-view"><p class="m3d-hint">Drag to turn · scroll or pinch to zoom</p><p class="m3d-nogl">This 3D view needs WebGL. Try a current browser.</p></div>
+      <div class="m3d-side"><p class="m3d-spec"></p><div class="m3d-ui">${g}</div><p class="m3d-fit"></p>${s.note ? `<p class="fine">${esc(s.note)}</p>` : ''}</div></div>`;
   }
 };
+let model3dScript = null;
+function useModel3d(rel) {
+  const jsDir = path.join(out, 'js'); fs.mkdirSync(jsDir, { recursive: true });
+  const nm = path.join(__dirname, 'node_modules/three');
+  fs.copyFileSync(path.join(nm, 'build/three.module.min.js'), path.join(jsDir, 'three.module.min.js'));
+  fs.copyFileSync(path.join(nm, 'examples/jsm/controls/OrbitControls.js'), path.join(jsDir, 'OrbitControls.js'));
+  fs.copyFileSync(path.join(nm, 'examples/jsm/environments/RoomEnvironment.js'), path.join(jsDir, 'RoomEnvironment.js'));
+  fs.copyFileSync(path.join(dir, rel), path.join(jsDir, path.basename(rel)));
+  model3dScript = path.basename(rel);
+}
 
 // ---------- page ----------
 const proofRows = (d.proof.rows || []).map(i => base.systemsPage.beforeNow[i]);
@@ -242,6 +263,25 @@ ${B.highlight === 'swoosh' ? '' : `.close .hl,.slide .hl{color:${C.onDarkAccent 
 .sample-head h3{font-family:var(--head);font-weight:var(--hw);font-size:28px;line-height:1.15}
 .sample-head .num{font-size:13px;color:var(--primary);font-weight:700;letter-spacing:.1em}
 .stage{background:var(--soft);border-radius:var(--r);padding:40px}
+.m3d{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(260px,1fr);gap:28px;align-items:start}
+.m3d-view{position:sticky;top:72px;z-index:2;aspect-ratio:4/3;border-radius:calc(var(--r) - 4px);overflow:hidden;background:#DCEFF3;touch-action:none}
+.m3d-view canvas{display:block;width:100%!important;height:100%!important;cursor:grab}.m3d-view canvas:active{cursor:grabbing}
+.m3d-hint{position:absolute;left:12px;bottom:10px;margin:0;font-size:12px;background:rgba(255,255,255,.85);color:var(--ink);padding:4px 10px;border-radius:99px;pointer-events:none}
+.m3d-nogl{display:none;position:absolute;inset:0;margin:0;place-items:center;text-align:center;padding:20px}.m3d.no-webgl .m3d-nogl{display:grid}
+.m3d-spec{margin:0 0 14px;font-size:14px;line-height:1.45}
+.m3d-g{margin-bottom:16px}.m3d-g>p{margin:0 0 8px;font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}.m3d-g>p b{text-transform:none;letter-spacing:0;color:var(--ink);font-weight:600;margin-left:4px}
+.m3d-opts{display:flex;flex-wrap:wrap;gap:8px}
+.m3d .chip{font:inherit;font-size:13px;font-weight:600;border:1.5px solid var(--line);background:var(--bg);color:var(--ink);border-radius:var(--btn-r,99px);padding:7px 12px;cursor:pointer}
+.m3d .chip.on{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.m3d .sw{width:30px;height:30px;border-radius:50%;background:var(--c);border:2px solid rgba(0,0,0,.12);cursor:pointer;padding:0;box-shadow:inset 0 0 0 2px #fff}
+.m3d .sw[data-v="None"]{background:linear-gradient(135deg,#fff 45%,#C33 46%,#C33 54%,#fff 55%)}
+.m3d .sw.on{outline:2px solid var(--ink);outline-offset:2px}
+.m3d input[type=range]{width:100%;accent-color:var(--primary)}.m3d input[type=range]:disabled{opacity:.4}
+.m3d-g small{display:block;font-size:12px;color:var(--muted);margin-top:4px}
+.m3d-fit{font-size:14px;line-height:1.45;margin:0 0 10px;padding:10px 12px;border-radius:10px;background:var(--bg)}
+.m3d-fit.ok{border-left:4px solid #2E8B57}.m3d-fit.warn{border-left:4px solid #C2410C}
+.m3d-fit button{font:inherit;font-size:13px;font-weight:700;margin-top:6px;display:block;border:0;background:var(--primary);color:#fff;border-radius:var(--btn-r,99px);padding:6px 12px;cursor:pointer}
+@media (max-width:820px){.m3d{grid-template-columns:1fr}}
 .tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:24px}
 .tab{font:inherit;font-size:14px;font-weight:700;border:1.5px solid var(--line);background:var(--bg);color:var(--ink);border-radius:99px;padding:8px 16px;cursor:pointer}
 .tab.on{background:var(--ink);color:var(--bg);border-color:var(--ink)}
@@ -533,6 +573,7 @@ document.querySelectorAll('.toggle button').forEach(b=>b.onclick=()=>{
   document.querySelector('#proof').classList.toggle('show-now',b.dataset.v==='now');
 });
 </script>
+${model3dScript ? `<script type="importmap">{"imports":{"three":"./js/three.module.min.js"}}</script><script type="module" src="js/${model3dScript}"></script>` : ''}
 </body></html>`;
 fs.writeFileSync(path.join(out, 'index.html'), html);
 
@@ -552,6 +593,14 @@ let solo = html.replace(/(url\(|src=")((?:fonts|img)\/[^)"]+)/g, (m, pre, rel) =
   const mime = { woff2: 'font/woff2', svg: 'image/svg+xml', jpg: 'image/jpeg', jpeg: 'image/jpeg', png: 'image/png', webp: 'image/webp' }[ext];
   return pre + `data:${mime};base64,` + fs.readFileSync(f).toString('base64');
 });
+if (model3dScript) {
+  const js = f => fs.readFileSync(path.join(out, 'js', f), 'utf8');
+  const durl = src => 'data:text/javascript;base64,' + Buffer.from(src).toString('base64');
+  const mapped = { three: durl(js('three.module.min.js')) };
+  const rewrite = src => src.replace(/from '\.\/(OrbitControls|RoomEnvironment)\.js'/g, (m, n) => `from '${durl(js(n + '.js'))}'`);
+  solo = solo.replace(/<script type="importmap">[^<]*<\/script><script type="module" src="js\/[^"]+"><\/script>/,
+    () => `<script type="importmap">${JSON.stringify({ imports: mapped })}</script><script type="module">${rewrite(js(model3dScript))}</script>`);
+}
 fs.writeFileSync(path.join(dir, `Ben_Santiago_${path.basename(dir)}_preview.html`), solo);
 
 // Orphan check at desktop, tablet and phone widths (warns, never blocks).

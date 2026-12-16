@@ -1,0 +1,55 @@
+BEN SANTIAGO
+Creative Lead | Hands-On Design | Photography | AI Production
+Fort Worth, TX | bensantiagophotography@gmail.com | 860-830-4013 | linkedin.com/in/ben-santiago
+Portfolio for this role: https://claude.ai/artifact/74Gh9HRoGzgkNiMLZWma4C
+
+SUMMARY
+I'm a hands-on creative lead and photographer who designs finished work and directs it. I led two brands through a full rebrand and create all of our ad creative, across social, email, print and digital ads, web and tradeshows. I adopt AI only where testing proves it: ad sets went from about 2 days to 1–2 hours, and in one Meta test my winning concept drove 27 leads to 0. Products stay accurate, nothing invented gets through, and a person reviews everything before it ships.
+
+SELECTED IMPACT (conservative estimates)
+- 48% lower Record360 cost per lead, with 2.3× the leads per day, after my 360AI ad campaign launched
+- 85%+ less time per Record360 ad set: from ~2 days to 1–2 hours
+- 50–70 social carousels in a ~20-minute session, where each used to take 45+ minutes
+- 95–100% done on the first pass: what colleagues hand in from my self-serve templates
+
+EXPERIENCE
+
+Creative Lead
+Point of Rental Software (Point of Rental and Record360) | Jun 2025 – Present
+- Lead creative for two brands through a full rebrand, and keep the guidelines current: social (6 platforms), email, print and digital ads, web, sales collateral, tradeshows and an international customer conference (IC26).
+- Create all paid ad creative, from concept to final art. In one 360AI Meta test with our growth marketing manager, my winning concept drove 27 leads to 0; after launch, cost per lead fell 48% with 2.3× the leads per day.
+- Cut ad set production from ~2 days to 1–2 hours, and social carousels from 45+ minutes each to 50–70 in a ~20-minute session, by testing AI steps against the old way before adopting them.
+- Built the brand system in Claude Code, version-controlled in GitHub, so slides, one-pagers, mockups and social graphics start from approved templates.
+- Run both brands' approved asset libraries: media.pointofrental.com on Google Drive plus Canva brand kits, with naming rules, guidelines, logos and photos.
+- Made creative self-serve: template builders and a four-part training program let colleagues produce near-final work. Most come back 95–100% done on the first pass.
+- Created, shot, edited and produced a 12-episode video podcast, and recorded 12 live product webinars with our product manager.
+- Enforce AI guardrails: no invented statistics or quotes, approved copy is never regenerated, and a person reviews before anything is published.
+
+Marketing & Sales Operations Manager
+Apptricity (enterprise supply chain SaaS, Irving, TX) | Aug 2018 – Apr 2019 · May 2022 – May 2024
+- Led a two-person creative and marketing team through a brand overhaul. We redesigned the commercial and government websites, the email program, the sales deck and the sales demo, and the trade show presence. That repositioned Apptricity as a trusted SaaS vendor for commercial and government buyers.
+- Created the visual mockups that guided the UI team's redesign of the core software, for six months until a dedicated designer was hired.
+- Rebuilt lead generation on a minimal budget. I took over Salesforce, HubSpot and ZoomInfo and added Software Advice and Quartz Network partnerships. That produced 100+ legitimate B2B leads in 2023, replacing lead reports full of spam and personal email addresses.
+- Built industry-specific HubSpot drip campaigns and automated workflows, then took on leading the sales team as well.
+- Launched the brand's video presence. I created, shot, edited and produced the Supply Change video podcast (12 episodes in 6 months) and recorded 12 live product webinars with the product manager.
+
+Graphic Designer
+Point of Rental Software | Jul 2019 – May 2022
+- Global content creator for tradeshows, advertising and sales collateral. Planned design strategy with the marketing team in Asana.
+
+COO (1-year contract)
+Torch Runner Books | May 2024 – May 2025
+- Launched the imprint's website, newsletter and blog. A lead-magnet summit I ran (interviews, ads and funnel) doubled the email list.
+
+Live Broadcast Coordinator
+The Creek Church | Jan 2021 – May 2022
+- Built and trained a team of 12+ volunteer videographers, most with little or no prior experience.
+
+SKILLS & TOOLS
+AI creative systems: Claude (Code, Projects, artifacts, skills, MCP connectors), Magnific / Nano Banana, prompt and character libraries, HTML/CSS templates, GitHub
+Design and production: Adobe Illustrator, Photoshop, InDesign, Premiere Pro, Figma, Canva, photography, video production and editing, print
+Marketing ops: HubSpot, Salesforce, ActiveCampaign, ZoomInfo, WordPress / Elementor, Stripo, Asana
+
+EDUCATION
+M.A., Practical Theology | Oral Roberts University
+B.A., Evangelism & Outreach | Oral Roberts University

@@ -1,0 +1,591 @@
+{
+  "pageTitle": "SPS Commerce · Creative Director concept · Ben Santiago",
+  "signature": "Concept work for SPS Commerce",
+  "brand": {
+    "name": "SPS Commerce",
+    "logo": "brand/logo-dark.svg",
+    "logoWhite": "brand/logo-white.svg",
+    "colors": {
+      "ink": "#1F282C",
+      "primary": "#0279A5",
+      "accent": "#0279A5",
+      "accentInk": "#FFFFFF",
+      "highlight": "#0279A5",
+      "bg": "#FFFFFF",
+      "soft": "#F1FBFF",
+      "pageSoft": "#F7FCFE",
+      "line": "#D9F2FB",
+      "muted": "#4A565B",
+      "dark": "#1F282C",
+      "onDark": "#FFFFFF",
+      "onDarkAccent": "#00AAE5"
+    },
+    "fonts": {
+      "head": {
+        "family": "Source Sans 3",
+        "fallback": "system-ui,sans-serif",
+        "weight": 700,
+        "files": [
+          {
+            "file": "source-sans-3-latin-700-normal.woff2",
+            "weight": 700
+          }
+        ]
+      },
+      "body": {
+        "family": "Source Sans 3",
+        "fallback": "system-ui,sans-serif",
+        "files": [
+          {
+            "file": "source-sans-3-latin-400-normal.woff2",
+            "weight": 400
+          },
+          {
+            "file": "source-sans-3-latin-600-normal.woff2",
+            "weight": 600
+          },
+          {
+            "file": "source-sans-3-latin-700-normal.woff2",
+            "weight": 700
+          }
+        ]
+      }
+    },
+    "fontNote": "SPS Commerce sets its site in Source Sans Pro. It's an open font, so this page uses it too (as Source Sans 3, its current release).",
+    "highlight": "color",
+    "imageShape": "rounded",
+    "imageRatio": "4/5",
+    "radius": "8px",
+    "buttonRadius": "999px",
+    "css": "h1,h2{letter-spacing:-.01em}.kicker{color:#0279A5;font-weight:700;letter-spacing:.08em}.hero{background:linear-gradient(180deg,#F1FBFF,#FFFFFF)}.cr-card:not(.cr-card-light){background:rgba(31,40,44,.62);border-color:rgba(255,255,255,.22)}.cr-card small{color:#00AAE5}.cr-acts .go{background:#00AAE5;border-color:#00AAE5;color:#fff}.cr-win{clip-path:none;aspect-ratio:90/54;border-radius:2.2cqw}.cr-card-light .cr-acts .go{background:#0279A5;border-color:#0279A5;color:#fff}.cr-card-light b{font-weight:600}"
+  },
+  "hero": {
+    "eyebrow": "For SPS Commerce's marketing team · Creative Director",
+    "title": "One network. *One brand story.*",
+    "intro": "Your posting asks for a creative leader who can make a complex B2B SaaS brand clear and consistent worldwide, tell customer stories that scale, and use AI to do it faster without losing the craft. I spent years marketing enterprise supply chain software, and the past year building AI-enabled brand systems. This page shows how I'd bring both to SPS Commerce: brand rules a global team can share, one campaign idea for three audiences in the network, a customer-story film plan, and the standards that keep it all accurate.",
+    "meta": [
+      [
+        "Who",
+        "Ben Santiago, Creative Lead"
+      ],
+      [
+        "What this is",
+        "Concept work, made for this application"
+      ]
+    ]
+  },
+  "asks": {
+    "kicker": "The role",
+    "title": "What you asked for, and *what I've built*.",
+    "intro": "Six lines from the posting, matched to work I've already shipped. Where I fall short, it's further down the page.",
+    "rows": [
+      [
+        "Own the brand worldwide: design systems, storytelling frameworks, guidelines",
+        "I led creative for two B2B SaaS brands through a full rebrand, then turned them into a machine-readable design system in Claude Code, versioned in GitHub. Slides, one-pagers, mockups and social start from the brand's rules, not a blank page."
+      ],
+      [
+        "Supply chain, explained clearly",
+        "At Apptricity, an enterprise supply chain SaaS company, I led a two-person creative and marketing team through a brand overhaul: websites, email, the sales deck and demo, and the trade show presence."
+      ],
+      [
+        "Video, events and experience design",
+        "I created, shot, edited and produced the Supply Change video podcast (12 episodes in 6 months) and recorded 12 live product webinars. I run creative for an international customer conference, IC26, and our tradeshows."
+      ],
+      [
+        "Customer voices and success stories, scaled with AI",
+        "I build the systems that turn one approved story into many outputs: a Claude Project that drafts emails only after the copy is approved, and ad sets that went from ~2 days to 1–2 hours. No invented quotes or stats, ever."
+      ],
+      [
+        "Multi-channel: digital, social, video, events, environmental",
+        "Social on 6 platforms, email, print and digital ads, web, tradeshows and conference signage, all from one brand system."
+      ],
+      [
+        "Build the team's capability",
+        "I wrote a four-part training program for my self-serve templates. Colleagues now hand in one-pagers and slides that are 95–100% done on the first pass."
+      ]
+    ]
+  },
+  "samplesIntro": {
+    "kicker": "Samples",
+    "title": "One system, *every channel*.",
+    "intro": "Four pieces from one system: the brand as rules a global team can share, one campaign idea cut for three parts of the network, a customer-story film plan for video and events, and the emails that carry it. Product cards use demo data only."
+  },
+  "samples": [
+    {
+      "kind": "brandsheet",
+      "title": "The brand, as rules a global team can share",
+      "why": "My read of SPS Commerce's public brand from spscommerce.com, written as rules a designer in any office, a video editor, an offshore partner and an AI tool can all apply. The real version would live in one versioned source with templates and the prompt library next to it.",
+      "colors": [
+        {
+          "name": "SPS Blue",
+          "hex": "#00AAE5",
+          "use": "header, large accents, on dark"
+        },
+        {
+          "name": "Deep Blue",
+          "hex": "#0279A5",
+          "use": "buttons, links, highlight on white"
+        },
+        {
+          "name": "Network Ink",
+          "hex": "#1F282C",
+          "use": "text, dark sections"
+        },
+        {
+          "name": "Sky Tint",
+          "hex": "#D9F2FB",
+          "use": "borders, quiet sections"
+        },
+        {
+          "name": "Faint Sky",
+          "hex": "#F1FBFF",
+          "use": "cards, backgrounds"
+        },
+        {
+          "name": "White",
+          "hex": "#FFFFFF",
+          "use": "page, type on dark"
+        }
+      ],
+      "type": [
+        {
+          "role": "Headlines, Source Sans bold",
+          "cls": "t-head",
+          "sample": "Smarter connections for *stronger supply chains*.",
+          "note": "Plain, confident and short. Blue on the words that carry the idea, never a whole line."
+        },
+        {
+          "role": "Text, Source Sans regular",
+          "cls": "t-body",
+          "sample": "Connect with trading partners, share data and keep orders moving.",
+          "note": "Say what the network does for the person reading. Explain acronyms like EDI and ASN the first time."
+        }
+      ],
+      "keep": [
+        "Real people at work in warehouses, stores and docks, in honest light",
+        "Lead with the partner's outcome, then the network that got them there",
+        "Product UI with approved demo data, never a real retailer's or supplier's",
+        "Every customer story and figure approved by the customer"
+      ],
+      "avoid": [
+        "Retailer logos or names without written approval",
+        "Glossy stock handshakes and floating globes",
+        "AI-made packaging, labels or trucks that wouldn't pass a buyer's eye",
+        "SPS Blue body text on white (fails contrast); use Deep Blue"
+      ]
+    },
+    {
+      "kind": "adset",
+      "title": "One idea, three parts of the network",
+      "why": "One idea, “Every partner, connected,” cut for suppliers, retail buyers and logistics teams. AI drafts the cuts and resizes from the brand rules; a person writes the idea, picks the photography and approves every claim. Tap each to compare.",
+      "domain": "spscommerce.com",
+      "platform": "LinkedIn feed, 1:1. The same system resizes each cut to 4:5, 9:16, display and the event screen.",
+      "variants": [
+        {
+          "label": "Cut A · Suppliers",
+          "hook": "Your retailers each want orders, ship notices and invoices their own way. Meet every requirement from one network.",
+          "headline": "Every retailer's rules, one network",
+          "cta": "Learn more",
+          "image": "sps-ad-a",
+          "why": "Leads with the supplier's daily problem, not the technology. No figures in the ad. The order card is demo data. Before it runs, a product owner confirms the wording matches what the service does.",
+          "creative": {
+            "pos": "tl",
+            "width": 90,
+            "theme": "light",
+            "title": "Every order,\n*on their terms*.",
+            "logo": "br",
+            "card": {
+              "x": 4,
+              "y": 58,
+              "w": 40,
+              "eyebrow": "ORDER · DEMO",
+              "title": "PO 4471 received",
+              "text": "Acknowledged and sent to fulfillment.",
+              "actions": [
+                "View order",
+                "Ship notice"
+              ],
+              "theme": "light"
+            },
+            "bg": "#F1FBFF",
+            "logoColor": "dark",
+            "windows": [
+              {
+                "img": "self",
+                "x": 5,
+                "y": 31,
+                "w": 90,
+                "pos": "center 35%"
+              }
+            ]
+          }
+        },
+        {
+          "label": "Cut B · Retail buyers",
+          "hook": "New items, complete product data and fewer chargebacks to chase. Get suppliers set up faster.",
+          "headline": "New items, ready for the shelf",
+          "cta": "See retailer solutions",
+          "image": "sps-ad-b",
+          "why": "Speaks to the retail side of the network. Tests whether speed to shelf beats accuracy as the opening for buyers. Any retailer named in a later version needs their written approval.",
+          "creative": {
+            "pos": "tl",
+            "width": 90,
+            "theme": "light",
+            "title": "New items,\n*ready for the shelf*.",
+            "logo": "br",
+            "card": {
+              "x": 4,
+              "y": 58,
+              "w": 36,
+              "eyebrow": "ITEM SETUP · DEMO",
+              "title": "18 new items ready",
+              "text": "Supplier data complete for review.",
+              "actions": [
+                "Review",
+                "Approve"
+              ],
+              "theme": "light"
+            },
+            "bg": "#F1FBFF",
+            "logoColor": "dark",
+            "windows": [
+              {
+                "img": "self",
+                "x": 5,
+                "y": 31,
+                "w": 90,
+                "pos": "center 35%"
+              }
+            ]
+          }
+        },
+        {
+          "label": "Cut C · Logistics",
+          "hook": "The ship notice is sent before the truck leaves the dock, so the receiving team knows what's coming.",
+          "headline": "The data arrives before the truck",
+          "cta": "Learn more",
+          "image": "sps-ad-c",
+          "why": "For 3PLs and distribution teams. The image gets an accuracy review from someone who knows docks and trailers, because that's where generated imagery fails first.",
+          "creative": {
+            "pos": "tl",
+            "width": 90,
+            "theme": "light",
+            "title": "The data arrives\n*before the truck*.",
+            "logo": "br",
+            "card": {
+              "x": 4,
+              "y": 58,
+              "w": 40,
+              "eyebrow": "SHIP NOTICE · DEMO",
+              "title": "ASN sent for Load 2207",
+              "text": "Carton labels match the order.",
+              "actions": [
+                "Track",
+                "Details"
+              ],
+              "theme": "light"
+            },
+            "bg": "#F1FBFF",
+            "logoColor": "dark",
+            "windows": [
+              {
+                "img": "self",
+                "x": 5,
+                "y": 31,
+                "w": 90,
+                "pos": "center 35%"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "kind": "deck",
+      "title": "Customer-story film: shot plan for video and events",
+      "why": "The posting asks for customer voices and success stories, scaled across channels. Here's the frame for one: a short film shot on location, built so the same interview becomes the event opener, three social cuts and a written case study. Every quote and figure comes from the customer and is approved by them.",
+      "slides": [
+        {
+          "kicker": "01 · The problem",
+          "title": "Open on the *people*, not the platform.",
+          "text": "The customer, in their own warehouse, says what was hard, in their words."
+        },
+        {
+          "kicker": "02 · The connection",
+          "title": "Show the network *working*.",
+          "text": "Orders, ship notices and invoices moving between partners, with demo data on screen."
+        },
+        {
+          "kicker": "03 · The result",
+          "title": "Let the customer *close it*.",
+          "text": "Their result, their numbers, approved by them. Then SPS Commerce's own line."
+        }
+      ]
+    },
+    {
+      "kind": "emails",
+      "title": "The same story, in the inbox",
+      "why": "Three emails from one template, each with one job. Headlines stay live text under the image, so they read with images off.",
+      "items": [
+        {
+          "label": "1 · Supplier nurture",
+          "subject": "Every retailer, one network",
+          "preheader": "Meet each partner's requirements without the scramble.",
+          "headline": "Every order, *on their terms*.",
+          "body": "Each retailer asks for orders, ship notices and invoices a little differently. See how suppliers meet every requirement from one network, with a team that keeps the connections current.",
+          "cta": "See how it works",
+          "image": "sps-ad-a",
+          "why": "Carries cut A into a nurture series. Plain-language explanation first; product names come second."
+        },
+        {
+          "label": "2 · Customer story",
+          "subject": "How one team stopped chasing orders",
+          "preheader": "A short film, in the customer's own words.",
+          "headline": "In their words, *on their floor*.",
+          "body": "Watch the three-minute story of a supplier that connected its retail partners, in their own words. The full case study is one click away.",
+          "cta": "Watch the story",
+          "image": "sps-ad-c",
+          "why": "Built from the customer film. The subject line and body change once the real, approved story exists."
+        },
+        {
+          "label": "3 · Event invite",
+          "subject": "Join us live",
+          "preheader": "Customer stories, product news and time with the team.",
+          "headline": "Stronger supply chains, *together*.",
+          "body": "Hear customers share what changed, see what's new in the network and meet the people behind it. Save your seat.",
+          "cta": "Save your seat",
+          "image": "sps-ad-b",
+          "why": "An invite template for live or virtual events. Event name, dates and speakers fill in from the approved brief."
+        }
+      ]
+    }
+  ],
+  "measure": {
+    "kicker": "The pipeline",
+    "title": "How a story becomes *every channel*.",
+    "intro": "The posting asks for storytelling that scales across channels and offices. Here's the loop I'd build, with a named person owning every gate.",
+    "loop": [
+      "Approved customer story + claims",
+      "People write the idea",
+      "AI drafts cuts, sizes, languages",
+      "Human review: brand, accuracy, rights",
+      "Ship + tag assets",
+      "Read results, fix the system"
+    ],
+    "metrics": [
+      [
+        "Cycle time",
+        "Days from brief to launch, per asset type"
+      ],
+      [
+        "First-pass approval",
+        "Share of drafts approved with light edits"
+      ],
+      [
+        "Consistency",
+        "Assets that pass brand review across offices and partners"
+      ],
+      [
+        "Story reuse",
+        "Channels each approved customer story reaches"
+      ],
+      [
+        "Adoption",
+        "Who uses the templates and workflows each week"
+      ],
+      [
+        "Performance",
+        "Engagement and pipeline, read with demand gen"
+      ]
+    ],
+    "note": "Targets get set with marketing leadership in the first 30 days, from SPS Commerce's own baselines. These are what I'd track, not promised results."
+  },
+  "gaps": {
+    "kicker": "Honest gaps",
+    "title": "Where I *fall short*.",
+    "intro": "The posting is specific, so I'll be too. Here's where my experience is lighter than the list, and how I'd close each gap.",
+    "cols": [
+      "You asked for",
+      "Where I am today",
+      "How I'd close it"
+    ],
+    "rows": [
+      [
+        "8–10 years of experience; 7+ years leading in-house teams",
+        "About 8 years across design, marketing and creative lead roles, in B2B SaaS since 2018. My title is Creative Lead, and my team leadership is smaller and shorter than 7 years.",
+        "Let the systems and results on this page make the case, and be clear about the title in every conversation."
+      ],
+      [
+        "Managing managers: designers, video producers and project managers",
+        "I led a two-person creative and marketing team through a brand overhaul, led a sales team, and trained 12+ volunteer videographers. I haven't managed managers.",
+        "Start with one-on-ones and a skills map, agree on clear ownership with each lead, and run the team through shared systems rather than through me."
+      ],
+      [
+        "Global teams and offshore resources",
+        "My work has reached an international customer conference and global tradeshows, but I haven't run offshore teams.",
+        "Write the brand rules and briefs so they travel, set review gates and time-zone handoffs in month one, and learn from the people already doing it."
+      ],
+      [
+        "Budgets at department scale",
+        "I rebuilt lead generation on a minimal budget and plan creative spend by project. No department budget on record.",
+        "Map current spend by channel and partner in the first 30 days; decide build, partner or automate per workflow by day 90."
+      ]
+    ]
+  },
+  "plan": {
+    "kicker": "30 · 60 · 90",
+    "title": "My first *90 days*.",
+    "intro": "Listen first, build second, scale third. Tap a phase to see the steps.",
+    "phases": [
+      {
+        "days": "30",
+        "title": "Listen and map",
+        "goal": "Learn the brand, the team and the network before changing any of it.",
+        "items": [
+          "One-on-ones with every lead, designer, video producer and project manager",
+          "Map every recurring asset: who asks, who makes it, who approves",
+          "Audit the brand system, templates, offshore workflows and AI tools in use",
+          "Agree on review gates for customer stories with Legal and customer marketing"
+        ]
+      },
+      {
+        "days": "60",
+        "title": "Build the core",
+        "goal": "One brand system every office and partner can use.",
+        "items": [
+          "Brand rules, templates and prompt library in one versioned source",
+          "Storytelling framework: how a customer story becomes film, event, social and case study",
+          "AI drafts for the two highest-volume asset types",
+          "Weekly office hours and open docs for the team"
+        ]
+      },
+      {
+        "days": "90",
+        "title": "Scale and prove",
+        "goal": "Prove it with cycle time, quality and reuse.",
+        "items": [
+          "One customer story shipped through the full pipeline",
+          "Event toolkit: keynote, booth and screens from the same system",
+          "Build, partner or automate decision for each offshore workflow",
+          "Results read-out feeding the next briefs"
+        ]
+      }
+    ]
+  },
+  "ai": {
+    "kicker": "Responsible AI",
+    "title": "Where AI drafts, and where people *decide*.",
+    "intro": "The posting asks for AI-enhanced creativity. Here's where I'd use it, and where I wouldn't.",
+    "helpsTitle": "Where AI drafts",
+    "helps": [
+      "Copy variants, cuts and resizes from an approved idea",
+      "Translations and local versions for review by native speakers",
+      "Captions, transcripts, alt text and tagging",
+      "Checks against the brand rules before review"
+    ],
+    "craftTitle": "Where people decide",
+    "craft": [
+      "The idea, the story and the headline",
+      "Every customer quote, name and result",
+      "Whether a warehouse, truck or label looks real and right",
+      "Final approval on anything that ships"
+    ]
+  },
+  "proof": {
+    "kicker": "Proof",
+    "title": "What this looks like *in practice*.",
+    "intro": "I create all of our ad creative. Here's one real head-to-head test from that work, then the before-and-after results from the systems behind it. Toggle to compare.",
+    "rows": [
+      5,
+      2,
+      3,
+      0,
+      7
+    ]
+  },
+  "test": {
+    "title": "One ad test, *start to finish*.",
+    "meta": "Record360 · Meta · EMEA lookalike audience · Nov 18 – Dec 11, 2026 · same ad set, so the creative was the only variable",
+    "role": "I made both ads with our product manager. Our growth marketing manager ran the media. Results pulled from Meta Ads.",
+    "ads": [
+      {
+        "img": "r360-test-winner",
+        "tag": "Winner",
+        "name": "“Missed damage costs you.”",
+        "angle": "Cost of a miss · “See it in action” CTA",
+        "stats": [
+          [
+            "Leads",
+            "27"
+          ],
+          [
+            "Click-through",
+            "1.86%"
+          ],
+          [
+            "Budget share",
+            "89%"
+          ]
+        ]
+      },
+      {
+        "img": "r360-test-under",
+        "tag": "Underperformed",
+        "name": "“The chip your inspector missed.”",
+        "angle": "Human oversight · “Get a demo” CTA",
+        "stats": [
+          [
+            "Leads",
+            "0"
+          ],
+          [
+            "Click-through",
+            "1.58%"
+          ],
+          [
+            "Budget share",
+            "11%"
+          ]
+        ]
+      }
+    ],
+    "spendNote": "The winner received about 8× the budget as the test ran, so read the other ad's zero as a clear signal, not a final verdict. Both got clicks; only the cost-of-a-miss message turned them into leads.",
+    "accountTitle": "Across the Record360 account, after this campaign launched",
+    "account": [
+      [
+        "Leads per day",
+        "",
+        "2.3×",
+        "vs. the 6 days before launch"
+      ],
+      [
+        "Average cost per lead",
+        "",
+        "−48%",
+        "vs. the 6 days before launch"
+      ],
+      [
+        "Blended click-through",
+        "3.78%",
+        "2.98%",
+        "dipped as spend moved to broader placements"
+      ]
+    ],
+    "next": "What I'd test next: the two ads changed both the message and the CTA, so the test can't say which one did the work. The next round keeps the oversight message and swaps in “See it in action” to isolate it. That's the habit I'd build into SPS Commerce's pipeline: read the result, name what it can't tell you, and feed it into the next brief."
+  },
+  "cta": {
+    "kicker": "Next step",
+    "title": "Let's *talk it through*.",
+    "text": "This is a sketch from the outside. I'd love to hear how the brand and creative teams work today and where a stronger system would help first.",
+    "email": "bensantiagophotography@gmail.com",
+    "subject": "SPS Commerce Creative Director: let's talk",
+    "linkedin": "linkedin.com/in/ben-santiago",
+    "who": "Creative Lead · AI Creative Systems · Fort Worth, TX"
+  },
+  "disclaimer": "Concept work by Ben Santiago to show how I'd approach the Creative Director role. Not affiliated with or endorsed by SPS Commerce. Brand elements are my read of spscommerce.com; “Smarter Connections for Stronger Supply Chains” is SPS Commerce's published line. Photos are AI-generated concepts; product cards and order numbers are demo data.",
+  "imagePrompts": {
+    "sps-ad-a": "Warm, natural documentary photograph inside a mid-size consumer goods brand's warehouse and office, bright daylight from high windows, candid and unposed, not stock. An operations manager in her late thirties stands beside packed shipping cartons on a pallet, checking orders on a tablet with a calm, confident expression. Real skin texture, everyday work clothes. She stands in the right third of the frame; the upper left third is soft, out-of-focus shelving with clean empty space. No legible text, no logos, no brand names, no screens with readable content.",
+    "sps-ad-b": "Warm, natural documentary photograph in a bright modern grocery store early in the morning before opening, candid and unposed, not stock. A merchandising lead in his forties restocks a well-organized shelf of unbranded packaged goods and glances at a handheld scanner, focused and at ease. Real skin texture, everyday work clothes. He is in the right third of the frame; the upper left of the frame is a soft, out-of-focus store aisle with clean space. No legible text, no logos, no brand names, all packaging plain or blurred.",
+    "sps-ad-c": "Warm, natural documentary photograph at a distribution center loading dock at golden hour, candid and unposed, not stock. A logistics coordinator in her fifties in a high-visibility vest talks with a truck driver beside an open trailer being loaded with pallets. Real skin texture, everyday work clothes. The two people are in the right half of the frame; the upper left third is open sky and the soft dock building with clean empty space. No legible text, no logos, no brand names, no license plates."
+  }
+}

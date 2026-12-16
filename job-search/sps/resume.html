@@ -1,0 +1,120 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><style>
+@font-face{font-family:'Poppins';font-weight:400;src:url('file:///home/user/workflow-automation-assistant/job-search/_template/assets/fonts/poppins-latin-400-normal.woff2') format('woff2')}
+@font-face{font-family:'Poppins';font-weight:500;src:url('file:///home/user/workflow-automation-assistant/job-search/_template/assets/fonts/poppins-latin-500-normal.woff2') format('woff2')}
+@font-face{font-family:'Poppins';font-weight:600;src:url('file:///home/user/workflow-automation-assistant/job-search/_template/assets/fonts/poppins-latin-600-normal.woff2') format('woff2')}
+@font-face{font-family:'Poppins';font-weight:700;src:url('file:///home/user/workflow-automation-assistant/job-search/_template/assets/fonts/poppins-latin-700-normal.woff2') format('woff2')}
+@font-face{font-family:'Inter';font-weight:400;src:url('file:///home/user/workflow-automation-assistant/job-search/_template/assets/fonts/inter-latin-400-normal.woff2') format('woff2')}
+@font-face{font-family:'Inter';font-weight:500;src:url('file:///home/user/workflow-automation-assistant/job-search/_template/assets/fonts/inter-latin-500-normal.woff2') format('woff2')}
+@font-face{font-family:'Inter';font-weight:600;src:url('file:///home/user/workflow-automation-assistant/job-search/_template/assets/fonts/inter-latin-600-normal.woff2') format('woff2')}
+@font-face{font-family:'Inter';font-weight:700;src:url('file:///home/user/workflow-automation-assistant/job-search/_template/assets/fonts/inter-latin-700-normal.woff2') format('woff2')}
+:root{--orange:#F7941D;--side:#F4F2EE;--ink:#1d1d1b;--body:#2b2b2a;--muted:#6b6a67;--rule:#d9d6d0}
+@page{size:8.5in 11in;margin:0}
+p,li,small,b,span,a,h1,h2,h3,h4,h5,.headline,.re{text-wrap:pretty}
+h1,h2,h3,h4{text-wrap:balance}
+p,li{orphans:2;widows:2}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Inter,sans-serif;color:var(--body);font-size:9.3pt;line-height:1.38;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.page{width:8.5in;height:11in;position:relative;overflow:hidden;page-break-after:always;display:flex}
+.page:last-child{page-break-after:auto}
+.side{width:2.8in;background:var(--side);padding:.55in .35in .5in .49in;flex:none;position:relative;display:flex;flex-direction:column}
+.qrside{margin-top:auto;padding-bottom:0;display:flex;gap:9pt;align-items:center;border-top:1.6pt solid var(--orange);padding-top:10pt;margin-bottom:-.05in}
+.qrside .qr,.qrletter .qr{width:.78in;height:.78in;flex:none}.qr svg{width:100%;height:100%;display:block}
+.qrside b,.qrletter b{display:block;font-family:Poppins;font-weight:600;font-size:9pt;line-height:1.25;color:var(--ink)}
+.qrside span,.qrletter span{display:block;font-size:7.8pt;color:var(--muted);margin-top:3pt;overflow-wrap:anywhere}
+.qrletter{display:flex;gap:10pt;align-items:center;margin-top:20pt;padding-top:12pt;border-top:1pt solid var(--rule);max-width:3.6in}
+.main{flex:1;padding:.52in .55in .9in .39in;position:relative}
+.h,.job h3,.big,.lbl,h1,h2,.sys h4{font-family:Poppins,sans-serif}
+h1{font-size:28pt;font-weight:600;color:var(--ink);line-height:1.1;letter-spacing:-.01em}
+.headline{font-family:Poppins;font-weight:600;font-size:10.5pt;color:var(--ink);margin-top:4pt;padding-bottom:9pt;border-bottom:2.2pt solid var(--orange)}
+.lbl{font-size:8.8pt;font-weight:600;color:var(--orange);letter-spacing:.16em;text-transform:uppercase;margin:18pt 0 7pt}
+.lbl .cont{letter-spacing:0;text-transform:none;color:var(--muted);font-weight:400;font-size:10pt}
+.lbl.ruled{padding-bottom:9pt;border-bottom:1.6pt solid var(--orange);margin-top:0}
+.photo{width:1.96in;height:1.96in;object-fit:cover;display:block}
+.side .lbl:first-of-type{margin-top:26pt}
+.side p,.side li{font-size:9.3pt;line-height:1.5}
+.note{color:var(--muted);line-height:1.5!important}
+.stat{margin-top:13pt}
+.big{font-size:23pt;font-weight:600;color:var(--orange);line-height:1.15}
+.stat p{line-height:1.5!important}
+.job{margin-top:12pt}
+.job h3{font-size:12pt;font-weight:600;color:var(--ink)}
+.meta{display:flex;justify-content:space-between;gap:14pt;margin:1pt 0 6pt}
+.meta .dates{white-space:nowrap}
+ul{padding-left:12pt}
+li{margin-bottom:4pt}
+.foot{position:absolute;left:.39in;right:.55in;bottom:.5in;border-top:.6pt solid var(--rule);padding-top:7pt;font-size:8.6pt;color:var(--muted)}
+.skill b,.route b{font-weight:600;color:var(--ink)}
+.skill{margin-bottom:8pt}
+.route p{margin-bottom:2pt;line-height:1.4!important}
+.add{margin-top:12pt}
+.add .row{display:flex;justify-content:space-between;align-items:baseline}
+.add h3{font-family:Poppins;font-size:11.5pt;font-weight:600;color:var(--ink);line-height:1.3}
+/* systems page */
+.full .lbl{margin:13pt 0 6pt}
+.full .guard .lbl{margin:0 0 5pt}
+.full{display:block;padding:.5in .55in .9in}
+.full .grid{row-gap:6pt}
+.full .sub{padding-bottom:9pt}
+.full .foot{left:.55in}
+h2{font-size:21pt;font-weight:600;color:var(--ink)}
+.sub{font-family:Poppins;font-weight:600;font-size:10.5pt;color:var(--ink);margin:3pt 0 0;padding-bottom:12pt;border-bottom:1.6pt solid var(--orange)}
+.intro{margin:10pt 0 0;font-size:10pt;max-width:6.6in}
+.grid{display:grid;grid-template-columns:1fr 1fr;column-gap:.28in;row-gap:9pt}
+.sys{border-top:.8pt solid var(--ink);padding-top:6pt}
+.sys h4{font-size:10pt;font-weight:600;color:var(--ink);margin-bottom:3pt}
+.sys p{font-size:9pt;line-height:1.35}
+.guard{background:var(--side);padding:9pt 12pt;grid-row:span 1}
+.guard .lbl{margin:0 0 5pt}
+.guard li{font-size:9pt;margin-bottom:2pt}
+table{width:100%;border-collapse:collapse;font-size:8.8pt;line-height:1.3}col.a{width:20%}col.b{width:28%}col.c{width:26%}
+th{text-align:left;font-weight:600;color:var(--ink);padding:3pt 6pt 3pt 0;border-bottom:1.2pt solid var(--ink)}
+td{padding:2.5pt 6pt 2.5pt 0;border-bottom:.6pt solid var(--rule);vertical-align:middle}
+td:first-child{font-weight:600;color:var(--ink)}
+td .chg{font-family:Poppins;font-weight:600;color:var(--orange);font-size:11pt}
+td .chg small{font-size:8.6pt}
+.working{display:grid;grid-template-columns:1.55in 1fr;gap:.2in;margin-top:10pt;align-items:start}
+.working .lbl{margin:0;line-height:1.6}
+/* cover letter */
+.letter{display:block;padding:.6in .9in .9in}
+.letter .foot{left:.9in;right:.9in}
+.letter h1{font-size:24pt}
+.letter .contact{font-size:9pt;color:var(--muted);margin-top:6pt}
+.letter .body{margin-top:24pt;font-size:10.2pt;line-height:1.55}
+.letter .body p{margin-bottom:10pt}
+.letter .re{font-family:Poppins;font-weight:600;color:var(--orange);font-size:9pt;letter-spacing:.16em;text-transform:uppercase;margin-bottom:12pt}
+</style></head><body><section class="page">
+  <aside class="side">
+    <img class="photo" src="file:///home/user/workflow-automation-assistant/job-search/_template/assets/headshot.jpg">
+    <div class="lbl">Contact</div><p>Fort Worth, TX</p><p>bensantiagophotography<wbr>@gmail.com</p><p>860-830-4013</p><p>linkedin.com/in/ben-santiago</p>
+    <div class="lbl">Selected Impact</div><p class="note">(time savings are conservative estimates; the 48% is from Meta Ads)</p>
+    <div class="stat"><div class="big">85%+</div><p>less time per Record360 ad set: from ~2 days to 1–2 hours</p></div><div class="stat"><div class="big">48%</div><p>lower Record360 cost per lead, with 2.3× the leads per day, after my 360AI ad campaign launched</p></div><div class="stat"><div class="big">95–100%</div><p>done on the first pass: what colleagues hand in from my self-serve templates</p></div><div class="stat"><div class="big">12</div><p>video podcast episodes created, shot, edited and produced in 6 months</p></div>
+    <div class="qrside"><div class="qr"><svg xmlns="http://www.w3.org/2000/svg" viewBox="-1 -1 31 31" shape-rendering="crispEdges"><rect x="-1" y="-1" width="31" height="31" fill="#fff"/><path d="M0 0h1v1h-1zM1 0h1v1h-1zM2 0h1v1h-1zM3 0h1v1h-1zM4 0h1v1h-1zM5 0h1v1h-1zM6 0h1v1h-1zM9 0h1v1h-1zM10 0h1v1h-1zM11 0h1v1h-1zM12 0h1v1h-1zM15 0h1v1h-1zM16 0h1v1h-1zM17 0h1v1h-1zM18 0h1v1h-1zM19 0h1v1h-1zM22 0h1v1h-1zM23 0h1v1h-1zM24 0h1v1h-1zM25 0h1v1h-1zM26 0h1v1h-1zM27 0h1v1h-1zM28 0h1v1h-1zM0 1h1v1h-1zM6 1h1v1h-1zM10 1h1v1h-1zM11 1h1v1h-1zM17 1h1v1h-1zM20 1h1v1h-1zM22 1h1v1h-1zM28 1h1v1h-1zM0 2h1v1h-1zM2 2h1v1h-1zM3 2h1v1h-1zM4 2h1v1h-1zM6 2h1v1h-1zM8 2h1v1h-1zM9 2h1v1h-1zM12 2h1v1h-1zM14 2h1v1h-1zM16 2h1v1h-1zM18 2h1v1h-1zM19 2h1v1h-1zM22 2h1v1h-1zM24 2h1v1h-1zM25 2h1v1h-1zM26 2h1v1h-1zM28 2h1v1h-1zM0 3h1v1h-1zM2 3h1v1h-1zM3 3h1v1h-1zM4 3h1v1h-1zM6 3h1v1h-1zM8 3h1v1h-1zM9 3h1v1h-1zM10 3h1v1h-1zM11 3h1v1h-1zM16 3h1v1h-1zM17 3h1v1h-1zM20 3h1v1h-1zM22 3h1v1h-1zM24 3h1v1h-1zM25 3h1v1h-1zM26 3h1v1h-1zM28 3h1v1h-1zM0 4h1v1h-1zM2 4h1v1h-1zM3 4h1v1h-1zM4 4h1v1h-1zM6 4h1v1h-1zM8 4h1v1h-1zM12 4h1v1h-1zM13 4h1v1h-1zM14 4h1v1h-1zM15 4h1v1h-1zM18 4h1v1h-1zM19 4h1v1h-1zM20 4h1v1h-1zM22 4h1v1h-1zM24 4h1v1h-1zM25 4h1v1h-1zM26 4h1v1h-1zM28 4h1v1h-1zM0 5h1v1h-1zM6 5h1v1h-1zM8 5h1v1h-1zM11 5h1v1h-1zM13 5h1v1h-1zM14 5h1v1h-1zM15 5h1v1h-1zM16 5h1v1h-1zM17 5h1v1h-1zM22 5h1v1h-1zM28 5h1v1h-1zM0 6h1v1h-1zM1 6h1v1h-1zM2 6h1v1h-1zM3 6h1v1h-1zM4 6h1v1h-1zM5 6h1v1h-1zM6 6h1v1h-1zM8 6h1v1h-1zM10 6h1v1h-1zM12 6h1v1h-1zM14 6h1v1h-1zM16 6h1v1h-1zM18 6h1v1h-1zM20 6h1v1h-1zM22 6h1v1h-1zM23 6h1v1h-1zM24 6h1v1h-1zM25 6h1v1h-1zM26 6h1v1h-1zM27 6h1v1h-1zM28 6h1v1h-1zM8 7h1v1h-1zM9 7h1v1h-1zM10 7h1v1h-1zM12 7h1v1h-1zM13 7h1v1h-1zM15 7h1v1h-1zM19 7h1v1h-1zM20 7h1v1h-1zM0 8h1v1h-1zM2 8h1v1h-1zM3 8h1v1h-1zM4 8h1v1h-1zM5 8h1v1h-1zM6 8h1v1h-1zM10 8h1v1h-1zM12 8h1v1h-1zM14 8h1v1h-1zM15 8h1v1h-1zM17 8h1v1h-1zM19 8h1v1h-1zM22 8h1v1h-1zM23 8h1v1h-1zM24 8h1v1h-1zM25 8h1v1h-1zM26 8h1v1h-1zM2 9h1v1h-1zM5 9h1v1h-1zM7 9h1v1h-1zM10 9h1v1h-1zM11 9h1v1h-1zM15 9h1v1h-1zM16 9h1v1h-1zM17 9h1v1h-1zM19 9h1v1h-1zM22 9h1v1h-1zM23 9h1v1h-1zM24 9h1v1h-1zM28 9h1v1h-1zM3 10h1v1h-1zM4 10h1v1h-1zM5 10h1v1h-1zM6 10h1v1h-1zM11 10h1v1h-1zM18 10h1v1h-1zM20 10h1v1h-1zM21 10h1v1h-1zM23 10h1v1h-1zM24 10h1v1h-1zM0 11h1v1h-1zM2 11h1v1h-1zM3 11h1v1h-1zM5 11h1v1h-1zM7 11h1v1h-1zM8 11h1v1h-1zM9 11h1v1h-1zM11 11h1v1h-1zM12 11h1v1h-1zM14 11h1v1h-1zM16 11h1v1h-1zM19 11h1v1h-1zM20 11h1v1h-1zM22 11h1v1h-1zM23 11h1v1h-1zM25 11h1v1h-1zM27 11h1v1h-1zM0 12h1v1h-1zM2 12h1v1h-1zM6 12h1v1h-1zM7 12h1v1h-1zM8 12h1v1h-1zM10 12h1v1h-1zM16 12h1v1h-1zM17 12h1v1h-1zM18 12h1v1h-1zM19 12h1v1h-1zM25 12h1v1h-1zM26 12h1v1h-1zM0 13h1v1h-1zM1 13h1v1h-1zM2 13h1v1h-1zM8 13h1v1h-1zM9 13h1v1h-1zM12 13h1v1h-1zM13 13h1v1h-1zM14 13h1v1h-1zM15 13h1v1h-1zM17 13h1v1h-1zM18 13h1v1h-1zM19 13h1v1h-1zM20 13h1v1h-1zM21 13h1v1h-1zM22 13h1v1h-1zM24 13h1v1h-1zM28 13h1v1h-1zM0 14h1v1h-1zM1 14h1v1h-1zM3 14h1v1h-1zM4 14h1v1h-1zM6 14h1v1h-1zM7 14h1v1h-1zM13 14h1v1h-1zM14 14h1v1h-1zM15 14h1v1h-1zM16 14h1v1h-1zM17 14h1v1h-1zM20 14h1v1h-1zM21 14h1v1h-1zM25 14h1v1h-1zM26 14h1v1h-1zM0 15h1v1h-1zM1 15h1v1h-1zM2 15h1v1h-1zM3 15h1v1h-1zM4 15h1v1h-1zM7 15h1v1h-1zM8 15h1v1h-1zM9 15h1v1h-1zM13 15h1v1h-1zM15 15h1v1h-1zM19 15h1v1h-1zM20 15h1v1h-1zM23 15h1v1h-1zM27 15h1v1h-1zM0 16h1v1h-1zM3 16h1v1h-1zM6 16h1v1h-1zM10 16h1v1h-1zM14 16h1v1h-1zM15 16h1v1h-1zM17 16h1v1h-1zM25 16h1v1h-1zM26 16h1v1h-1zM0 17h1v1h-1zM8 17h1v1h-1zM10 17h1v1h-1zM11 17h1v1h-1zM12 17h1v1h-1zM15 17h1v1h-1zM16 17h1v1h-1zM19 17h1v1h-1zM20 17h1v1h-1zM21 17h1v1h-1zM22 17h1v1h-1zM23 17h1v1h-1zM24 17h1v1h-1zM26 17h1v1h-1zM28 17h1v1h-1zM0 18h1v1h-1zM2 18h1v1h-1zM5 18h1v1h-1zM6 18h1v1h-1zM7 18h1v1h-1zM9 18h1v1h-1zM10 18h1v1h-1zM17 18h1v1h-1zM18 18h1v1h-1zM20 18h1v1h-1zM22 18h1v1h-1zM23 18h1v1h-1zM24 18h1v1h-1zM26 18h1v1h-1zM0 19h1v1h-1zM2 19h1v1h-1zM3 19h1v1h-1zM4 19h1v1h-1zM8 19h1v1h-1zM10 19h1v1h-1zM11 19h1v1h-1zM12 19h1v1h-1zM14 19h1v1h-1zM16 19h1v1h-1zM21 19h1v1h-1zM22 19h1v1h-1zM23 19h1v1h-1zM24 19h1v1h-1zM27 19h1v1h-1zM0 20h1v1h-1zM3 20h1v1h-1zM4 20h1v1h-1zM6 20h1v1h-1zM7 20h1v1h-1zM11 20h1v1h-1zM16 20h1v1h-1zM17 20h1v1h-1zM20 20h1v1h-1zM21 20h1v1h-1zM22 20h1v1h-1zM23 20h1v1h-1zM24 20h1v1h-1zM26 20h1v1h-1zM27 20h1v1h-1zM28 20h1v1h-1zM8 21h1v1h-1zM10 21h1v1h-1zM12 21h1v1h-1zM13 21h1v1h-1zM14 21h1v1h-1zM15 21h1v1h-1zM20 21h1v1h-1zM24 21h1v1h-1zM25 21h1v1h-1zM26 21h1v1h-1zM27 21h1v1h-1zM28 21h1v1h-1zM0 22h1v1h-1zM1 22h1v1h-1zM2 22h1v1h-1zM3 22h1v1h-1zM4 22h1v1h-1zM5 22h1v1h-1zM6 22h1v1h-1zM9 22h1v1h-1zM10 22h1v1h-1zM11 22h1v1h-1zM13 22h1v1h-1zM14 22h1v1h-1zM15 22h1v1h-1zM16 22h1v1h-1zM18 22h1v1h-1zM19 22h1v1h-1zM20 22h1v1h-1zM22 22h1v1h-1zM24 22h1v1h-1zM25 22h1v1h-1zM26 22h1v1h-1zM0 23h1v1h-1zM6 23h1v1h-1zM8 23h1v1h-1zM9 23h1v1h-1zM11 23h1v1h-1zM12 23h1v1h-1zM13 23h1v1h-1zM15 23h1v1h-1zM18 23h1v1h-1zM19 23h1v1h-1zM20 23h1v1h-1zM24 23h1v1h-1zM0 24h1v1h-1zM2 24h1v1h-1zM3 24h1v1h-1zM4 24h1v1h-1zM6 24h1v1h-1zM8 24h1v1h-1zM9 24h1v1h-1zM11 24h1v1h-1zM12 24h1v1h-1zM14 24h1v1h-1zM15 24h1v1h-1zM17 24h1v1h-1zM20 24h1v1h-1zM21 24h1v1h-1zM22 24h1v1h-1zM23 24h1v1h-1zM24 24h1v1h-1zM26 24h1v1h-1zM28 24h1v1h-1zM0 25h1v1h-1zM2 25h1v1h-1zM3 25h1v1h-1zM4 25h1v1h-1zM6 25h1v1h-1zM8 25h1v1h-1zM10 25h1v1h-1zM11 25h1v1h-1zM12 25h1v1h-1zM15 25h1v1h-1zM16 25h1v1h-1zM19 25h1v1h-1zM25 25h1v1h-1zM26 25h1v1h-1zM0 26h1v1h-1zM2 26h1v1h-1zM3 26h1v1h-1zM4 26h1v1h-1zM6 26h1v1h-1zM8 26h1v1h-1zM9 26h1v1h-1zM13 26h1v1h-1zM14 26h1v1h-1zM17 26h1v1h-1zM18 26h1v1h-1zM20 26h1v1h-1zM22 26h1v1h-1zM23 26h1v1h-1zM24 26h1v1h-1zM25 26h1v1h-1zM26 26h1v1h-1zM27 26h1v1h-1zM0 27h1v1h-1zM6 27h1v1h-1zM16 27h1v1h-1zM20 27h1v1h-1zM25 27h1v1h-1zM27 27h1v1h-1zM0 28h1v1h-1zM1 28h1v1h-1zM2 28h1v1h-1zM3 28h1v1h-1zM4 28h1v1h-1zM5 28h1v1h-1zM6 28h1v1h-1zM8 28h1v1h-1zM11 28h1v1h-1zM12 28h1v1h-1zM14 28h1v1h-1zM18 28h1v1h-1zM19 28h1v1h-1zM21 28h1v1h-1zM24 28h1v1h-1zM26 28h1v1h-1z" fill="#1d1d1b"/></svg></div><div><b>See the curated portfolio for this role</b><span>ben-santiago.s.gy/<wbr>sps</span></div></div>
+  </aside>
+  <main class="main">
+    <h1>Ben Santiago</h1><div class="headline">Creative Lead · Brand Systems · Video &amp; Events · AI Production</div>
+    <div class="lbl">Summary</div><p>I'm a creative lead who has marketed enterprise supply chain software and now builds AI-enabled brand systems for B2B SaaS. At Apptricity I led a brand overhaul and launched the brand's video presence. Over the past year at Point of Rental I led two brands through a full rebrand, turned them into a machine-readable design system, and built the AI pipelines and templates that produce on-brand work from it across social, email, ads, web, tradeshows and a customer conference. I'm hands-on in design, copy, photo and video, and a person reviews everything before it ships.</p>
+    <div class="lbl">Experience</div>
+    <div class="job"><h3>Creative Lead</h3>
+  <div class="meta"><span>Point of Rental Software (Point of Rental and Record360)</span><span class="dates">Jun 2025 – Present</span></div>
+  <ul><li>Lead creative for two B2B SaaS brands through a full rebrand, across social (6 platforms), email, print and digital ads, web, tradeshows and an international customer conference (IC26).</li><li>Built a machine-readable brand design system in Claude Code, version-controlled in GitHub, with artifacts tied to it, so slides, one-pagers, mockups and social start from the brand's rules instead of a blank page.</li><li>Made creative self-serve: template builders and a four-part training program let product and marketing colleagues produce near-final one-pagers and conference slides. Most come back 95–100% done on the first pass.</li><li>Built an email production system (a Claude Project feeding ActiveCampaign) with tokenized HTML templates and a voice-and-messaging knowledge base. Copy has to be approved before any HTML is generated. Output went from about 10 emails a month to 30, in a quarter of the time.</li><li>Cut Record360 ad set production from ~2 days to 1–2 hours, and social carousels from 45+ minutes each to 50–70 in a ~20-minute session.</li><li>Create all paid ad creative. In one 360AI Meta test with our growth marketing manager, my winning concept drove 27 leads to 0; after launch, cost per lead fell 48% with 2.3× the leads per day.</li><li>Used a Salesforce MCP connection to handle IC26 conference data and badges, cutting the work from several weeks to 1–2 days.</li><li>Enforce AI guardrails: no invented stats or quotes, approved copy is never regenerated, and a person reviews before anything ships.</li></ul></div>
+    <div class="foot">Ben Santiago · bensantiagophotography@gmail.com · linkedin.com/in/ben-santiago</div>
+  </main></section><section class="page">
+  <aside class="side">
+    <div class="lbl ruled">Skills &amp; Tools</div>
+    <div class="skill"><p><b>AI creative systems</b><br>Claude (Code, Projects, artifacts, skills, MCP connectors), Magnific / Nano Banana, prompt and character libraries, HTML/CSS templates, GitHub</p></div><div class="skill"><p><b>Design and production</b><br>Adobe Illustrator, Photoshop, InDesign, Premiere Pro, Figma, Canva, photography, video production and editing, print</p></div><div class="skill"><p><b>Marketing ops</b><br>HubSpot, Salesforce, ActiveCampaign, ZoomInfo, WordPress / Elementor, Stripo, Asana</p></div>
+    <div class="lbl">Education</div><p>M.A., Practical Theology</p><p>B.A., Evangelism &amp; Outreach</p><p><b style="font-weight:600;color:var(--ink)">Oral Roberts University</b></p>
+    <div class="lbl">Tool Routing</div><div class="route"><p style="margin-bottom:7pt">I choose the tool by the job, not by novelty.</p>
+    <p><b>Claude Code + artifacts:</b> slides, one-pagers, mockups</p><p><b>Canva:</b> batched social with the brand kit</p><p><b>Magnific:</b> photographic and character images</p><p><b>Custom pointillism generator:</b> Brand patterns that must be exact every time</p><p><b>Claude Project → ActiveCampaign:</b> email</p><p><b>Illustrator:</b> print finishing</p><p><b>Salesforce MCP:</b> data matching</p></div>
+  </aside>
+  <main class="main">
+    <div class="lbl ruled">Experience <span class="cont">(continued)</span></div>
+    <div class="job" style="margin-top:6pt"><h3>Marketing &amp; Sales Operations Manager</h3>
+  <div class="meta"><span>Apptricity (enterprise supply chain SaaS, Irving, TX)</span><span class="dates">Aug 2018 – Apr 2019 · May 2022 – May 2024</span></div>
+  <ul><li>Led a two-person creative and marketing team through a brand overhaul. We redesigned the commercial and government websites, the email program, the sales deck and the sales demo, and the trade show presence. That repositioned Apptricity as a trusted SaaS vendor for commercial and government buyers.</li><li>Created the visual mockups that guided the UI team's redesign of the core software, for six months until a dedicated designer was hired.</li><li>Rebuilt lead generation on a minimal budget. I took over Salesforce, HubSpot and ZoomInfo and added Software Advice and Quartz Network partnerships. That produced 100+ legitimate B2B leads in 2023, replacing lead reports full of spam and personal email addresses.</li><li>Built industry-specific HubSpot drip campaigns and automated workflows, then took on leading the sales team as well.</li><li>Launched the brand's video presence. I created, shot, edited and produced the Supply Change video podcast (12 episodes in 6 months) and recorded 12 live product webinars with the product manager.</li></ul></div><div class="job"><h3>Graphic Designer</h3>
+  <div class="meta"><span>Point of Rental Software</span><span class="dates">Jul 2019 – May 2022</span></div>
+  <ul><li>Global content creator for tradeshows, advertising and sales collateral. Planned design strategy with the marketing team in Asana.</li></ul></div>
+    <div class="lbl">Additional Experience</div>
+    <div class="add"><div class="row"><h3>COO (1-year contract),<br>Torch Runner Books</h3><span>May 2024 – May 2025</span></div><p style="margin-top:3pt">Launched the imprint's website, newsletter and blog. A lead-magnet summit I ran (interviews, ads and funnel) doubled the email list.</p></div><div class="add"><div class="row"><h3>Live Broadcast Coordinator,<br>The Creek Church</h3><span>Jan 2021 – May 2022</span></div><p style="margin-top:3pt">Built and trained a team of 12+ volunteer videographers, most with little or no prior experience.</p></div>
+    <div class="lbl">The Team Effect</div><p>Colleagues build their own emails. The product team drafts one-pagers from my templates, and most come back 95–100% done. Conference presenters hand in essentially finished slides; I updated 30+ slides for colleagues in one day. My time has moved from producing everything to building systems and doing final review.</p>
+    <div class="foot">Ben Santiago · bensantiagophotography@gmail.com · linkedin.com/in/ben-santiago</div>
+  </main></section></body></html>

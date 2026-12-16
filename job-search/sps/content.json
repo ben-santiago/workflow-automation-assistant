@@ -1,0 +1,58 @@
+{
+  "role": "Creative Director",
+  "company": "SPS Commerce",
+  "source": "Remotive posting 6885267 (posted Dec 10, 2026; Remote US; $130,000–$190,000 + bonus and equity)",
+  "contact": [
+    "Fort Worth, TX",
+    "bensantiagophotography@gmail.com",
+    "860-830-4013",
+    "linkedin.com/in/ben-santiago"
+  ],
+  "footer": "Ben Santiago · bensantiagophotography@gmail.com · linkedin.com/in/ben-santiago",
+  "headline": "Creative Lead · Brand Systems · Video & Events · AI Production",
+  "summary": "I'm a creative lead who has marketed enterprise supply chain software and now builds AI-enabled brand systems for B2B SaaS. At Apptricity I led a brand overhaul and launched the brand's video presence. Over the past year at Point of Rental I led two brands through a full rebrand, turned them into a machine-readable design system, and built the AI pipelines and templates that produce on-brand work from it across social, email, ads, web, tradeshows and a customer conference. I'm hands-on in design, copy, photo and video, and a person reviews everything before it ships.",
+  "impactPick": [
+    "adsets",
+    "r360test",
+    "selfserve",
+    "podcast"
+  ],
+  "impactNote": "(time savings are conservative estimates; the 48% is from Meta Ads)",
+  "includeSystemsPage": false,
+  "jobBullets": {
+    "0": [
+      "Lead creative for two B2B SaaS brands through a full rebrand, across social (6 platforms), email, print and digital ads, web, tradeshows and an international customer conference (IC26).",
+      "Built a machine-readable brand design system in Claude Code, version-controlled in GitHub, with artifacts tied to it, so slides, one-pagers, mockups and social start from the brand's rules instead of a blank page.",
+      "Made creative self-serve: template builders and a four-part training program let product and marketing colleagues produce near-final one-pagers and conference slides. Most come back 95–100% done on the first pass.",
+      "Built an email production system (a Claude Project feeding ActiveCampaign) with tokenized HTML templates and a voice-and-messaging knowledge base. Copy has to be approved before any HTML is generated. Output went from about 10 emails a month to 30, in a quarter of the time.",
+      "Cut Record360 ad set production from ~2 days to 1–2 hours, and social carousels from 45+ minutes each to 50–70 in a ~20-minute session.",
+      "Create all paid ad creative. In one 360AI Meta test with our growth marketing manager, my winning concept drove 27 leads to 0; after launch, cost per lead fell 48% with 2.3× the leads per day.",
+      "Used a Salesforce MCP connection to handle IC26 conference data and badges, cutting the work from several weeks to 1–2 days.",
+      "Enforce AI guardrails: no invented stats or quotes, approved copy is never regenerated, and a person reviews before anything ships."
+    ]
+  },
+  "coverLetter": {
+    "re": "Re: Creative Director, SPS Commerce",
+    "greeting": "Dear SPS Commerce Hiring Team,",
+    "paragraphs": [
+      "Your posting asks for a creative leader who can make a complex B2B SaaS brand clear and consistent worldwide, tell customer stories across video, events and digital, and use AI to scale the work without losing the craft. I've done each of those, and I know the supply chain side of the story.",
+      "At Apptricity, an enterprise supply chain SaaS company, I led a two-person creative and marketing team through a brand overhaul: the websites, email program, sales deck and demo, and the trade show presence. I also launched the brand's video presence, creating, shooting, editing and producing the Supply Change video podcast (12 episodes in 6 months) and 12 live product webinars.",
+      "At Point of Rental Software I lead creative for two B2B SaaS brands through a full rebrand, across six social platforms, email, ads, web, tradeshows and an international customer conference. I turned both brands into a machine-readable design system in Claude Code, versioned in GitHub, then built the AI workflows on top of it. Ad sets went from about 2 days to 1–2 hours, and colleagues now hand in one-pagers and slides that are 95–100% done. The guardrails are the point: no invented claims or quotes, and a person reviews every output.",
+      "I'm hands-on. I still design, write, shoot and edit, and I create all of our ad creative. In one recent head-to-head test, my winning concept drove 27 leads to the other's 0.",
+      "I built a concept page showing how I'd apply this to SPS Commerce, including where my experience is lighter than your list. The QR code below opens it. I'd welcome a conversation."
+    ],
+    "signoff": "Thank you,"
+  },
+  "gaps": [
+    "Team leadership: they prefer 7+ years leading in-house teams and managing managers. You've led a two-person team, a sales team and a volunteer crew. Real gap; don't overstate it.",
+    "Global and offshore teams: none on record. International conference and global tradeshow work is the closest.",
+    "Department budgets: none on record.",
+    "Years: 8–10 asked; you have ~8. Bachelor's is on record (B.A., Oral Roberts University).",
+    "Supply chain: Apptricity is real supply chain SaaS experience. Lead with it. Don't describe the Supply Change podcast's topics beyond what's on record.",
+    "Pay: $130K–$190K + bonus and equity. Ask where Texas lands in the band early."
+  ],
+  "portfolio": {
+    "url": "https://claude.ai/artifact/8vHWDnBEnUdVDryiLpPXyC",
+    "display": "https://ben-santiago.s.gy/sps"
+  }
+}

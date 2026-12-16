@@ -1,0 +1,391 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Cyera · Creative Director concept · Ben Santiago</title><meta name="robots" content="noindex">
+<style>
+@font-face{font-family:"DM Sans";src:url(fonts/dm-sans-latin-500-normal.woff2) format("woff2");font-weight:500;font-style:normal;font-display:swap}
+@font-face{font-family:"DM Sans";src:url(fonts/dm-sans-latin-700-normal.woff2) format("woff2");font-weight:700;font-style:normal;font-display:swap}
+@font-face{font-family:"Inter";src:url(fonts/inter-latin-400-normal.woff2) format("woff2");font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:"Inter";src:url(fonts/inter-latin-500-normal.woff2) format("woff2");font-weight:500;font-style:normal;font-display:swap}
+@font-face{font-family:"Inter";src:url(fonts/inter-latin-600-normal.woff2) format("woff2");font-weight:600;font-style:normal;font-display:swap}
+p,li,small,b,span,a,h1,h2,h3,h4,h5,.headline,.re{text-wrap:pretty}
+h1,h2,h3,h4{text-wrap:balance}
+p,li{orphans:2;widows:2}
+:root{--ink:#160923;--primary:#160923;--accent:#6D2D93;--accent-ink:#FFFFFF;--bg:#F6F5F1;--soft:#EEEDE7;--line:#D4D2C8;--muted:#524E56;--dark:#160923;--on-dark:#F6F5F1;--ben:#F7941D;
+--head:"DM Sans",system-ui,sans-serif;--body:"Inter",system-ui,sans-serif;--hw:500;--r:14px}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;text-size-adjust:100%}
+body{font-family:var(--body);color:var(--ink);background:var(--bg);font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased}
+.wrap{max-width:1080px;margin:0 auto;padding:0 28px}
+h1,h2,h4{font-family:var(--head);font-weight:var(--hw);line-height:1.1;letter-spacing:-.01em}
+h2{font-size:clamp(30px,4.2vw,46px);margin-bottom:18px}
+section{padding:88px 0;border-top:1px solid var(--line)}
+.kicker{font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--primary);font-weight:700;margin-bottom:10px}
+.lede{font-size:19px;max-width:720px;color:var(--ink)}
+.muted{color:var(--muted)}
+.fine{font-size:12.5px;color:var(--muted);line-height:1.45;margin-top:10px}
+.hl{color:var(--hl-color,#6D2D93)}
+.btn{display:inline-block;background:var(--accent);color:var(--accent-ink);font-weight:700;border-radius:8px;padding:10px 18px;font-size:15px;white-space:nowrap}
+.btn.wide{display:block;text-align:center}
+.logo{height:22px;width:auto;display:block}
+/* image slots */
+.img{position:relative;overflow:hidden;background:var(--soft);aspect-ratio:4/5}
+.img>img{width:100%;height:100%;object-fit:cover;display:block}
+.img.ph{display:flex;align-items:center;justify-content:center;text-align:center;color:var(--muted);font-size:13px;font-weight:700;letter-spacing:.04em;background:linear-gradient(160deg,var(--soft),color-mix(in srgb,var(--accent) 22%,var(--soft)))}
+.img.ph small{font-weight:400;letter-spacing:0}
+.img.shape{border-radius:var(--r)}
+/* top bar + hero */
+.sig{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.sig .wrap{display:flex;justify-content:space-between;align-items:center;height:56px;font-size:14px}
+.sig b{font-weight:700}.sig nav a{color:var(--ink);text-decoration:none;margin-left:20px;opacity:.75}.sig nav a:hover{opacity:1}
+.sig .talk{white-space:nowrap;background:var(--ben);color:#fff;padding:7px 14px;border-radius:6px;opacity:1;font-weight:700}
+.hero{padding:96px 0 72px;border:0}
+.hero h1{font-size:clamp(40px,6.4vw,76px);max-width:900px;margin:8px 0 24px}
+.hero .meta{display:flex;gap:28px;flex-wrap:wrap;margin-top:36px;font-size:14px;color:var(--muted)}
+.hero .meta b{display:block;color:var(--ink);font-size:15px}
+
+.close .hl,.slide .hl{color:#D390FF}
+/* asks table */
+.asks{margin-top:28px;border-top:1px solid var(--line)}
+.ask{display:grid;grid-template-columns:1fr 1.25fr;gap:32px;padding:20px 0;border-bottom:1px solid var(--line)}
+.ask p:first-child{font-weight:700}
+.ask p:last-child{color:var(--ink)}
+.ask .arrow{color:var(--primary);font-weight:700;margin-right:6px}
+/* samples */
+.sample{margin-top:64px}
+.sample-head{display:grid;grid-template-columns:1fr 1.4fr;gap:32px;align-items:end;margin-bottom:24px}
+.sample-head h3{font-family:var(--head);font-weight:var(--hw);font-size:28px;line-height:1.15}
+.sample-head .num{font-size:13px;color:var(--primary);font-weight:700;letter-spacing:.1em}
+.stage{background:var(--soft);border-radius:var(--r);padding:40px}
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:24px}
+.tab{font:inherit;font-size:14px;font-weight:700;border:1.5px solid var(--line);background:var(--bg);color:var(--ink);border-radius:99px;padding:8px 16px;cursor:pointer}
+.tab.on{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.ad-wrap{display:grid;grid-template-columns:360px 1fr;gap:40px;align-items:start}
+.phone{background:#fff;border-radius:22px;box-shadow:0 18px 50px rgba(0,0,0,.12);padding:16px 0 14px;overflow:hidden}
+.ad,.mail,.vnote{display:none}.ad.on,.mail.on,.vnote.on{display:block}
+.ad-top{display:flex;align-items:center;gap:10px;padding:0 16px 10px;font-size:13px;line-height:1.2}
+.ad-top .logo{height:16px}.ad-top small{display:block;color:#888;font-size:11.5px}
+.ad-hook{padding:0 16px 12px;font-size:15px;line-height:1.4}
+.ad .img{aspect-ratio:1/1;margin:0 16px}
+/* creative layer */
+.img.cr{container-type:inline-size}
+.cr-layer{position:absolute;inset:0;color:#fff;font-family:var(--body)}
+.cr-copy{position:absolute;max-width:62%}
+.cr-tl{left:7cqw;top:7cqw}.cr-tc{left:7cqw;right:7cqw;top:8cqw;max-width:none;text-align:center}.cr-bl{left:7cqw;bottom:8cqw}
+.cr-copy small{display:block;font-size:3cqw;font-weight:600;letter-spacing:.12em;text-transform:uppercase;opacity:.85;margin-bottom:2.6cqw}
+.cr-copy h5{font-family:var(--head);font-weight:var(--hw,400);font-size:8.6cqw;line-height:1.04;letter-spacing:-.01em;text-wrap:balance}
+.cr-copy h5 .hl{color:#D390FF}
+.img.adsq{border-radius:var(--r)}
+.ad-flat{display:none;width:calc(100% - 32px);margin:0 16px;height:auto;border-radius:var(--r)}
+@media(max-width:760px){.ad-media.has-flat .img.cr{display:none}.ad-media .ad-flat{display:block}}
+.img.framed>img{visibility:hidden}
+.cr-light{color:var(--ink)}.cr-light .cr-copy h5 .hl{color:var(--hl-color,#6D2D93)}.cr-light .cr-copy small{color:var(--primary);opacity:1}
+.cr-win{position:absolute;aspect-ratio:166/180;clip-path:polygon(50% 0,100% 17%,100% 100%,0 100%,0 17%);border-radius:0 0 1.6cqw 1.6cqw;overflow:hidden}
+.cr-win img{width:100%;height:100%;object-fit:cover;display:block}
+.cr-panel{position:absolute;left:0;right:0;bottom:0;background:var(--bg);clip-path:polygon(0 16%,50% 0,100% 16%,100% 100%,0 100%)}
+.cr-cta{display:inline-block;margin-top:4cqw;background:var(--accent);color:var(--accent-ink);font-weight:700;font-size:3.4cqw;padding:2.2cqw 3.8cqw;border-radius:1cqw;white-space:nowrap}
+.cr-field{display:flex;align-items:stretch;gap:1.6cqw;margin-top:4.4cqw;background:#fff;padding:2.2cqw;border-radius:1.6cqw;box-shadow:0 1.4cqw 4cqw rgba(30,40,60,.10)}
+.cr-field span{flex:1;border:1px solid var(--line);border-radius:.8cqw;padding:2.4cqw 2.6cqw;font-size:3.2cqw;color:var(--muted);white-space:nowrap}
+.cr-field b{background:var(--accent);color:var(--accent-ink);border-radius:.8cqw;padding:2.4cqw 3.4cqw;font-size:3.2cqw;white-space:nowrap;display:flex;align-items:center}
+.cr-copy p{font-size:3.6cqw;line-height:1.35;margin-top:2.6cqw;opacity:.92;text-wrap:balance}
+.cr-label{position:absolute;transform:translate(-50%,-50%);font-size:3.2cqw;font-weight:600;letter-spacing:.02em;white-space:nowrap;text-shadow:0 1px 8px rgba(0,0,0,.25)}
+.cr-quad{position:absolute;left:0;top:0;transform-origin:0 0;display:flex;align-items:center;justify-content:center;font-weight:600;letter-spacing:.02em;white-space:nowrap;color:rgba(255,255,255,.96);text-shadow:0 1px 6px rgba(0,30,40,.28)}
+.cr-quad>span{position:absolute;left:0;right:0;text-align:center;transform:translateY(-50%)}
+.cr-card{position:absolute;padding:3.2cqw 3.4cqw;border-radius:2.6cqw;background:rgba(255,250,246,.16);border:1px solid rgba(255,255,255,.38);backdrop-filter:blur(14px) saturate(1.2);-webkit-backdrop-filter:blur(14px) saturate(1.2);box-shadow:0 2cqw 6cqw rgba(10,20,30,.18)}
+.cr-card small{display:block;font-size:2.2cqw;font-weight:700;letter-spacing:.12em;color:#D5FF9F;margin-bottom:1.4cqw}
+.cr-card b{display:block;font-family:var(--head);font-weight:400;font-size:4.4cqw;line-height:1.12;margin-bottom:1.4cqw;text-wrap:balance}
+.cr-card p{font-size:2.8cqw;line-height:1.35;opacity:.95}
+.cr-acts{display:flex;gap:1.4cqw;margin-top:2.4cqw}
+.cr-acts span{flex:1 1 0;min-width:0;display:inline-flex;align-items:center;justify-content:center;box-sizing:border-box;height:6cqw;padding:0 1.2cqw;font-size:2.2cqw;line-height:1;font-weight:700;border-radius:1cqw;white-space:nowrap;border:1px solid transparent}
+.cr-acts .go{background:#D5FF9F;border-color:#D5FF9F;color:#160F29}.cr-acts .ghost{border-color:rgba(255,255,255,.6)}
+/* channel tiles: message mockups in code around a hub, joined by lines */
+.cr-links{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+.cr-links line{stroke:rgba(213,255,159,.55);stroke-width:.25;stroke-dasharray:.8 .9}
+.cr-tile{position:absolute;transform:translate(-50%,-50%);padding:2.2cqw 2.4cqw;border-radius:2.2cqw;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.34);backdrop-filter:blur(12px) saturate(1.2);-webkit-backdrop-filter:blur(12px) saturate(1.2);box-shadow:0 1.6cqw 5cqw rgba(8,12,30,.28);color:#fff}
+.cr-tile .th{display:flex;align-items:center;gap:1.2cqw;font-size:1.9cqw;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:#D5FF9F;margin-bottom:1.2cqw}
+.cr-tile .th i{display:inline-flex;align-items:center;justify-content:center;width:3.4cqw;height:3.4cqw;border-radius:.9cqw;background:rgba(213,255,159,.18);font-style:normal;font-size:2cqw}
+.cr-tile .th em{margin-left:auto;font-style:normal;font-weight:500;letter-spacing:0;text-transform:none;color:rgba(255,255,255,.7)}
+.cr-tile b{display:block;font-size:2.7cqw;font-weight:600;line-height:1.25}
+.cr-tile p{font-size:2.3cqw;line-height:1.35;opacity:.85;margin-top:.6cqw}
+.cr-tile .bub{display:block;background:#D5FF9F;color:#160F29;font-size:2.4cqw;line-height:1.3;padding:1.2cqw 1.8cqw;border-radius:2cqw 2cqw 2cqw .5cqw}
+.cr-tile .btn2{display:inline-flex;align-items:center;height:4.6cqw;margin-top:1.4cqw;padding:0 2cqw;border-radius:.9cqw;background:#fff;color:#160F29;font-size:2.1cqw;font-weight:700}
+.cr-card-light{background:rgba(255,255,255,.94);border-color:rgba(255,255,255,.9);color:#160923;box-shadow:0 2cqw 7cqw rgba(0,0,0,.22)}
+.cr-card-light small{color:#6D2D93}.cr-card-light b{font-size:3.9cqw}.cr-card-light p{opacity:.8}
+.cr-card-light .cr-acts span{border-radius:8px}
+.cr-card-light .cr-acts .go{background:#160923;border-color:#160923;color:#fff}.cr-card-light .cr-acts .ghost{border-color:#D4D2C8;color:#160923}
+.cr-logo{position:absolute;height:4.4cqw;width:auto}
+.cr-logo-bl{left:7cqw;bottom:7cqw}.cr-logo-br{right:7cqw;bottom:7cqw}.cr-logo-tl{left:7cqw;top:7cqw}
+.ad-foot{display:flex;justify-content:space-between;align-items:center;gap:10px;background:#f4f4f4;margin:12px 16px 0;padding:12px;border-radius:10px;font-size:14px;line-height:1.3}
+.ad-foot small{display:block;color:#888;font-size:11.5px;text-transform:uppercase}
+.ad-foot .btn{font-size:13px;padding:8px 12px}
+.ad .fine{padding:0 16px}
+.vnotes b{font-family:var(--head);font-weight:var(--hw);font-size:24px;display:block;margin-bottom:8px}
+.vnotes p{font-size:17px}
+/* postcard */
+.postcard-wrap{text-align:center}
+.postcard{perspective:1600px;max-width:760px;margin:0 auto}
+.pc-inner{position:relative;aspect-ratio:9/6;transition:transform .8s cubic-bezier(.2,.7,.2,1);transform-style:preserve-3d}
+.postcard.flipped .pc-inner{transform:rotateY(180deg)}
+.pc-face{position:absolute;inset:0;backface-visibility:hidden;background:#fff;border-radius:6px;box-shadow:0 18px 50px rgba(0,0,0,.14);display:grid;text-align:left;overflow:hidden}
+.pc-front{grid-template-columns:1.15fr 1fr;align-items:center;gap:20px;padding:34px}
+.pc-front .logo{margin-bottom:22px}
+.pc-front h4{font-size:clamp(22px,3.2vw,36px);margin-bottom:12px}
+.pc-front p{font-size:14.5px;margin-bottom:18px}
+.pc-front .img{aspect-ratio:4/5}
+.pc-back{transform:rotateY(180deg);grid-template-columns:1.2fr 1fr;gap:24px;padding:28px 30px;font-size:13.5px}
+.pc-left{display:flex;flex-direction:column;justify-content:space-between}
+.pc-back h4{font-size:26px;margin-bottom:12px}
+.pc-back ol{font-size:15px}
+.pc-back ol{padding-left:18px;margin-bottom:14px}.pc-back li{margin:3px 0}
+.qr{display:flex;align-items:center;gap:10px;margin-bottom:12px}
+.mock{margin:34px auto 0;max-width:900px;text-align:left}.mock .img{border-radius:var(--r)}
+.mock figcaption{font-size:14px;color:var(--muted);margin-top:10px;text-align:center}
+.mock-face{mix-blend-mode:multiply;display:block;overflow:hidden}.mock-face img{position:absolute;inset:0;width:100%;height:100%;display:block;max-width:none}
+.qr-real{width:64px;height:64px;color:var(--ink);flex:none}.qr-real svg{width:100%;height:100%;display:block}
+.qr-box{width:58px;height:58px;background:repeating-conic-gradient(var(--ink) 0 25%,#fff 0 50%) 0 0/14.5px 14.5px;border:4px solid #fff;outline:2px solid var(--ink)}
+.qr small{font-size:11.5px;line-height:1.35}
+.disclose{border:1.5px dashed var(--muted);color:var(--muted);font-size:10.5px;line-height:1.35;padding:7px 9px;border-radius:4px}
+.pc-right{border-left:1px solid var(--line);padding-left:22px;display:flex;flex-direction:column;justify-content:space-between}
+.stamp{align-self:flex-end;border:1.5px solid var(--ink);font-size:10px;padding:8px 10px;text-align:center;line-height:1.2}
+.addr i{display:block;height:9px;background:var(--line);border-radius:3px;margin:9px 0;width:85%}.addr i:first-child{width:60%}
+.code{font-size:11px;color:var(--muted)}
+.flip{font:inherit;font-weight:700;margin-top:22px;background:none;border:1.5px solid var(--ink);color:var(--ink);border-radius:99px;padding:9px 20px;cursor:pointer}
+/* landing */
+.browser{background:#fff;border-radius:12px;box-shadow:0 18px 50px rgba(0,0,0,.12);overflow:hidden}
+.bar{display:flex;align-items:center;gap:6px;background:#eceff2;padding:10px 14px}
+.bar i{width:10px;height:10px;border-radius:50%;background:#cfd3d8}
+.bar span{margin-left:14px;background:#fff;border-radius:6px;padding:3px 12px;font-size:12px;color:#777;flex:1;max-width:360px}
+.lp{background:#FBFBFB;padding:0 0 44px}
+.lp-nav{display:flex;justify-content:space-between;align-items:center;padding:18px 28px;font-size:14px}
+.lp-hero{text-align:center;max-width:620px;margin:0 auto;padding:12px 24px 0}
+.lp-imgs{display:flex;gap:10px;justify-content:center;margin-bottom:22px}
+.lp-imgs .img{width:130px}
+.lp-imgs .img:nth-child(2){transform:translateY(-12px)}
+.lp-hero h4{font-size:clamp(30px,4.4vw,48px);margin-bottom:14px}
+.lp-hero p{font-size:16px;margin-bottom:22px}
+.lp-form{background:#fff;border-radius:14px;padding:18px;box-shadow:0 10px 30px rgba(0,0,0,.08);text-align:center}
+.field{border:1px solid #dcdfe3;border-radius:6px;padding:12px;color:#999;margin-bottom:10px;font-size:15px}
+.lp-form small{display:block;margin-top:12px;font-size:12px;color:var(--muted)}
+.match{margin-top:14px;font-weight:700;color:var(--primary);font-size:15px}
+/* brand sheet */
+.sheet{display:grid;grid-template-columns:minmax(0,1fr);gap:34px}
+.sw-row{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(120px,100%),1fr));gap:16px}.sw{min-width:0}.sw small{overflow-wrap:anywhere}
+.sw i{display:block;height:88px;border-radius:var(--r);border:1px solid var(--line);margin-bottom:10px}
+.sw b{display:block;font-size:15px}.sw small{font-size:12.5px;color:var(--muted)}
+.type-row{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+.ty{background:#fff;border-radius:var(--r);padding:22px;min-width:0}
+.ty small{display:block;color:var(--muted);font-size:12.5px}
+.ty .t-head{font-family:var(--head);font-weight:var(--hw);font-size:40px;line-height:1.1;margin:8px 0}
+.ty .t-body{font-size:18px;margin:8px 0 10px}
+.rules{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+.rules h5{font-size:13px;letter-spacing:.12em;text-transform:uppercase;margin-bottom:8px}
+.rules ul{padding-left:18px;font-size:15.5px}.rules li{margin:5px 0}
+/* email + deck */
+.inbox{background:#fff;border-radius:14px;box-shadow:0 18px 50px rgba(0,0,0,.12);overflow:hidden}
+.mail-head{padding:14px 18px;border-bottom:1px solid #eee;font-size:14px;line-height:1.35}.mail-head small{display:block;color:#888}
+.mail-body{padding:24px}.mail-body .logo{margin-bottom:18px}.mail-body .img{aspect-ratio:16/9;border-radius:8px;margin-bottom:18px}
+.mail-body h4{font-size:26px;margin-bottom:10px}.mail-body p{font-size:15px;margin-bottom:18px}
+.deck{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}
+.slide{aspect-ratio:16/9;background:var(--dark);color:var(--on-dark);border-radius:10px;padding:22px;display:flex;flex-direction:column;justify-content:flex-end}
+.slide small{opacity:.7;font-size:11px;letter-spacing:.1em;text-transform:uppercase}.slide h4{font-size:22px;margin:6px 0}.slide p{font-size:13px;opacity:.85}
+/* measure */
+.loop{display:grid;grid-template-columns:repeat(6,1fr);gap:10px;margin:30px 0 40px;counter-reset:s}
+.loop div{background:var(--soft);border-radius:var(--r);padding:16px;font-size:14.5px;line-height:1.4;position:relative}
+.loop div::before{counter-increment:s;content:counter(s);display:block;font-family:var(--head);font-size:30px;color:var(--primary);margin-bottom:6px}
+.metrics{display:grid;grid-template-columns:repeat(auto-fit,minmax(420px,1fr));gap:0 48px}
+.metric{display:grid;grid-template-columns:190px 1fr;gap:16px;padding:14px 0;border-bottom:1px solid var(--line);font-size:15.5px}
+.metric b{font-weight:700}
+.gaps{margin-top:28px;border-top:1px solid var(--line)}
+.gap{display:grid;grid-template-columns:1fr 1.2fr 1.2fr;gap:28px;padding:20px 0;border-bottom:1px solid var(--line)}
+.gap-h{padding:12px 0;font-size:12.5px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+.gap p:last-child{color:var(--ink)}
+@media(max-width:760px){.gap{grid-template-columns:1fr;gap:8px}.gap-h{display:none}.gap p:nth-child(2)::before{content:"Today: ";font-weight:700}.gap p:nth-child(3)::before{content:"Plan: ";font-weight:700}}
+.note{margin-top:26px;background:var(--soft);border-left:4px solid var(--accent);padding:16px 20px;border-radius:0 var(--r) var(--r) 0;font-size:15.5px}
+/* plan */
+.plan{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:30px}
+.phase{background:var(--soft);border-radius:var(--r);padding:26px;cursor:pointer;transition:transform .2s}
+.phase:hover{transform:translateY(-3px)}
+.phase .days{font-family:var(--head);font-size:54px;line-height:1;color:var(--primary)}
+.phase h4{font-size:22px;margin:10px 0 6px}
+.phase ul{padding-left:18px;font-size:15px;margin-top:12px;display:none}.phase.open ul{display:block}.phase li{margin:6px 0}
+.phase .more{font-size:13px;font-weight:700;color:var(--primary);margin-top:10px}
+.phase.open .more{display:none}
+/* AI + proof */
+.two{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-top:26px}
+.card{background:var(--soft);border-radius:var(--r);padding:26px}
+.card h4{font-size:22px;margin-bottom:10px}.card ul{padding-left:18px;font-size:15.5px}.card li{margin:6px 0}
+.toggle{display:inline-flex;border:1.5px solid var(--ink);border-radius:99px;overflow:hidden;margin:20px 0}
+.toggle button{font:inherit;font-weight:700;font-size:14px;border:0;background:none;color:var(--ink);padding:8px 18px;cursor:pointer}
+.toggle button.on{background:var(--ink);color:var(--bg)}
+.proof-row{display:grid;grid-template-columns:1.1fr 1.4fr .8fr;gap:20px;padding:16px 0;border-bottom:1px solid var(--line);align-items:baseline}
+.proof-row .v{font-size:17px}.proof-row .v .now{display:none}.show-now .proof-row .v .now{display:inline}.show-now .proof-row .v .before{display:none}
+.proof-row .big{font-family:var(--head);font-size:30px;color:var(--primary);line-height:1}.proof-row .big small{display:block;font-family:var(--body);font-size:12.5px;color:var(--muted)}
+/* test case */
+.test{margin:34px 0 54px}
+.test h3{font-family:var(--head);font-weight:var(--hw);font-size:clamp(26px,3vw,34px);margin-bottom:6px}
+.t-meta{color:var(--muted);font-size:14.5px;margin-bottom:24px}
+.t-ads{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+.t-ad{position:relative;background:var(--soft);border-radius:var(--r);padding:18px;border:2px solid transparent}
+.t-ad.win{border-color:var(--accent);background:#fff;box-shadow:0 14px 40px rgba(0,0,0,.07)}
+.t-tag{display:inline-block;font-size:12px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;padding:5px 12px;border-radius:99px;background:var(--line);color:var(--ink);margin-bottom:12px}
+.t-ad.win .t-tag{background:var(--accent);color:var(--accentInk,var(--ink))}
+.t-frame{aspect-ratio:1/1;background:var(--dark);border-radius:10px;overflow:hidden;display:flex;justify-content:center}
+.t-frame img{height:100%;width:auto;max-width:100%;object-fit:contain;display:block}
+.t-ad h4{font-size:21px;margin:16px 0 2px}.t-angle{font-size:14px;color:var(--muted);margin-bottom:14px}
+.t-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.t-stats div{background:#fff;border-radius:8px;padding:10px 12px;border:1px solid var(--line)}
+.t-ad.win .t-stats div{background:var(--soft);border-color:transparent}
+.t-stats small{display:block;font-size:12px;color:var(--muted)}
+.t-stats b{font-family:var(--head);font-size:clamp(22px,2.4vw,30px);line-height:1.15;color:var(--ink)}
+.t-ad.win .t-stats b{color:var(--primary)}
+.test h5{font-size:13px;letter-spacing:.12em;text-transform:uppercase;margin:34px 0 12px}
+.t-acct{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.t-acct div{border-top:3px solid var(--primary);padding-top:12px}
+.t-acct small{display:block;font-size:13px;color:var(--muted)}
+.t-acct p{font-size:17px;margin:4px 0}.t-acct .was{color:var(--muted)}.t-acct b{font-family:var(--head);font-size:30px;color:var(--primary)}
+.t-acct em{font-style:normal;font-size:13px;color:var(--muted)}
+.t-sub{font-family:var(--head);font-weight:var(--hw);font-size:clamp(24px,2.6vw,30px);margin-top:10px}
+@media (max-width:760px){.t-ads,.t-acct{grid-template-columns:1fr}.t-stats{gap:6px}.t-stats div{padding:9px 8px}.t-stats small{font-size:11px;white-space:nowrap}}
+/* close */
+.close{background:var(--dark);color:var(--on-dark);border:0}
+.close .kicker{color:#D390FF}
+.close .lede{color:var(--on-dark);opacity:.9}
+.close .ctas{display:flex;gap:14px;flex-wrap:wrap;margin-top:30px}
+.close a{font-weight:700;text-decoration:none;border-radius:6px;padding:14px 22px}
+.close .go{background:var(--ben);color:#fff}.close .alt{border:1.5px solid color-mix(in srgb,var(--on-dark) 50%,transparent);color:var(--on-dark)}
+.who{display:flex;gap:16px;align-items:center;margin-top:40px}
+.who img{width:64px;height:64px;border-radius:50%;object-fit:cover}
+.who small{display:block;opacity:.75}
+footer{background:var(--dark);color:var(--on-dark);opacity:.96;font-size:12.5px;padding:0 0 40px}
+footer p{opacity:.6;max-width:820px;border-top:1px solid color-mix(in srgb,var(--on-dark) 20%,transparent);padding-top:20px}
+@media (max-width:820px){
+  .sig .sigtxt{display:none}.hero{padding:56px 0 40px}
+  .metrics{grid-template-columns:1fr}
+  section{padding:64px 0}.stage{padding:20px}
+  .ask,.sample-head,.ad-wrap,.two,.rules,.type-row,.plan{grid-template-columns:1fr}
+  .ty .t-head{font-size:30px}
+  .loop{grid-template-columns:1fr 1fr}.metric{grid-template-columns:1fr;gap:2px}
+  .pc-front{grid-template-columns:1fr;padding:18px}.pc-front .img{display:none}
+  .pc-back{grid-template-columns:1fr;padding:16px;font-size:12px}.pc-right{display:none}
+  .postcard .pc-inner{aspect-ratio:4/5}
+  .proof-row{grid-template-columns:1fr}.sig nav a:not(.talk){display:none}
+  .lp-imgs .img{width:90px}
+}
+</style></head><body>
+<header class="sig"><div class="wrap"><span><b>Ben Santiago</b><span class="sigtxt"> · Concept work for Cyera</span></span>
+<nav><a href="#samples">Samples</a><a href="#measure">Measurement</a><a href="#plan">90 days</a><a class="talk" href="#talk">Let's talk</a></nav></div></header>
+
+<section class="hero"><div class="wrap">
+  <p class="kicker">For Cyera's brand team · Creative Director</p>
+  <h1>Move faster with AI. <span class="hl">Stay on brand</span> while you do it.</h1>
+  <p class="lede">Cyera's own line is the brief for this role: move fast with AI and stay in control of what it does. Your posting asks for the same thing in creative: one idea carried across every touchpoint, visuals and words working as one, AI that raises quality and speed together, and guardrails that let partners move fast. This page shows how I'd do it, with one campaign idea taken from brief to ads, launch page and executive slides.</p>
+  <div class="meta"><div><b>Who</b>Ben Santiago, Creative Lead</div><div><b>What this is</b>Concept work, made for this application</div></div>
+</div></section>
+
+<section id="asks" class=""><div class="wrap"><p class="kicker">The role</p><h2>What you asked for, and <span class="hl">what I've done</span>.</h2><p class="lede">Six lines from the posting, matched to work I've already shipped. Where I fall short, it's further down the page.</p><div class="asks"><div class="ask"><p>Campaigns that fuse strong visuals with strong copy</p><p><span class="arrow">→</span>I create all of the paid ad creative for two B2B SaaS brands and write the headline as often as I design the layout. One example: in a head-to-head Meta test, my cost-of-a-miss concept drove 27 leads to 0. Full results are in the proof section.</p></div><div class="ask"><p>One idea, carried across launches, events, web, sales and social</p><p><span class="arrow">→</span>I lead creative for two brands through a full rebrand: social on 6 platforms, email, print and digital ads, web, sales collateral, tradeshows and an international customer conference.</p></div><div class="ask"><p>Make a serious, technical brand feel human</p><p><span class="arrow">→</span>Both of my brands sell complex B2B software. Before that I repositioned Apptricity, an enterprise supply chain platform, for commercial and government buyers: websites, email, sales deck, demo and tradeshow.</p></div><div class="ask"><p>Hands-on craft: sketch, headline, shoot</p><p><span class="arrow">→</span>I'm a player-coach. I design, write, shoot and edit. I created, shot and edited a 12-episode video podcast and trained a crew of 12+ volunteer videographers.</p></div><div class="ask"><p>AI fluency that raises quality and velocity together</p><p><span class="arrow">→</span>I built a machine-readable brand system in Claude Code, versioned in GitHub, with artifacts tied to it. Ad sets went from ~2 days to 1–2 hours. The rules stay firm: no invented claims, and a person reviews before anything ships.</p></div><div class="ask"><p>Guardrails so partners move fast without losing consistency</p><p><span class="arrow">→</span>Self-serve templates and a four-part training program let product and marketing partners make their own one-pagers and slides. Most come back 95–100% done on the first pass.</p></div></div></div></section>
+
+<section id="samples" class=""><div class="wrap"><p class="kicker">Samples</p><h2>One idea, <span class="hl">every touchpoint</span>.</h2><p class="lede">A campaign concept built on Cyera's own positioning: “Know every move.” First the brand as a brief anyone can follow, then the idea as three ad cuts, the launch page they click into and the executive slides sales would use. Product cards use demo data only.</p>
+  <div class="sample" data-kind="brandsheet">
+    <div class="sample-head"><div><p class="num">SAMPLE 01</p><h3>The brand as a brief partners can follow</h3></div><p class="muted">My read of Cyera's public brand from cyera.com, written as rules a designer, a sales partner and an AI tool can all apply. The real version would live in one versioned source that Design Studio keeps current, so every template pulls from it.</p></div>
+    <div class="stage"><div class="sheet">
+      <div class="sw-row"><div class="sw"><i style="background:#160923"></i><b>Dark Violet</b><small>#160923 · text, dark sections</small></div><div class="sw"><i style="background:#F6F5F1"></i><b>Alabaster</b><small>#F6F5F1 · page background</small></div><div class="sw"><i style="background:#EEEDE7"></i><b>Muted Yellow</b><small>#EEEDE7 · cards, quiet sections</small></div><div class="sw"><i style="background:#6D2D93"></i><b>Deep Purple</b><small>#6D2D93 · accent on light</small></div><div class="sw"><i style="background:#D390FF"></i><b>Heliotrope</b><small>#D390FF · accent on dark</small></div><div class="sw"><i style="background:#E8C6FF"></i><b>Lavender</b><small>#E8C6FF · highlights, tags</small></div></div>
+      <div class="type-row"><div class="ty"><small>Display sans (Cyera uses Haffer)</small><div class="t-head">Know <span class="hl">every move</span>.</div><small>Sentence case, medium weight. One accent word per headline: Deep Purple on light, Heliotrope on dark.</small></div><div class="ty"><small>Text sans (stand-in for Haffer text)</small><div class="t-body">See, secure and govern your data, identities and AI agents.</div><small>Plain and confident. Say what it does before what it is.</small></div></div>
+      <div class="rules"><div><h5>Keep</h5><ul><li>Illustrated dusk landscapes: violet skies, teal stone, one glowing object</li><li>A serious claim, said plainly, then one human line</li><li>Clean product cards with approved demo data</li><li>One idea per piece, the same words from ad to page to slide</li></ul></div><div><h5>Avoid</h5><ul><li>Hackers in hoodies, padlocks and green code rain</li><li>Fear-only headlines with no way forward</li><li>A statistic or customer name that isn't approved</li><li>Heliotrope text on Alabaster (fails contrast)</li></ul></div></div></div></div>
+  </div>
+  <div class="sample" data-kind="adset">
+    <div class="sample-head"><div><p class="num">SAMPLE 02</p><h3>The idea as three ad cuts to test</h3></div><p class="muted">One campaign idea, “Know every move,” carried through three audiences: the security leader, the business team rolling out AI, and the board. Same visual world, same voice, different job. Tap each to compare.</p></div>
+    <div class="stage"><div class="adset"><div class="tabs"><button class="tab on" data-i="0">Cut A · Security leader</button><button class="tab" data-i="1">Cut B · AI rollout</button><button class="tab" data-i="2">Cut C · Board</button></div><div class="ad-wrap"><div class="phone">
+      <div class="ad on" data-i="0">
+        <div class="ad-top"><img class="logo" src="img/logo-dark.svg" alt="Cyera logo"><div><b>Cyera</b><small>Sponsored</small></div></div>
+        <p class="ad-hook">Your AI agents move faster than any review queue. Cyera shows you what they touch, in real time.</p>
+        <div class="ad-media has-flat"><div class="img adsq cr" data-id="cyera-ad-a"><img src="img/cyera-ad-a.jpg" alt=""><div class="cr-layer"><div class="cr-copy cr-tl" style="max-width:82%"><h5>Your agents move fast.<br><span class="hl">Know every move.</span></h5></div><div class="cr-card" style="left:6%;top:55%;width:46%"><small>AGENT ACTIVITY · DEMO</small><b>Support agent asked for customer records</b><p>Sensitive data, outside its approved scope.</p><div class="cr-acts"><span class="go">Allow scoped</span><span class="ghost">Block</span></div></div><img class="cr-logo cr-logo-br" src="img/logo-white.svg" alt="Cyera"></div></div><img class="ad-flat" src="img/ad-cyera-ad-a.jpg" alt=""></div>
+        <div class="ad-foot"><div><small>cyera.com</small><b>Know every move your AI makes</b></div><span class="btn">Get a demo</span></div>
+        
+      </div>
+      <div class="ad" data-i="1">
+        <div class="ad-top"><img class="logo" src="img/logo-dark.svg" alt="Cyera logo"><div><b>Cyera</b><small>Sponsored</small></div></div>
+        <p class="ad-hook">Say yes to the AI rollout your teams are asking for, without handing over the keys.</p>
+        <div class="ad-media has-flat"><div class="img adsq cr" data-id="cyera-ad-b"><img src="img/cyera-ad-b.jpg" alt=""><div class="cr-layer"><div class="cr-copy cr-tl" style="max-width:82%"><h5>Say yes to AI.<br><span class="hl">Keep the keys.</span></h5></div><div class="cr-card" style="left:6%;top:55%;width:46%"><small>AI ROLLOUT · DEMO</small><b>Finance copilot is ready to launch</b><p>Access is limited to approved data.</p><div class="cr-acts"><span class="go">Launch</span><span class="ghost">Review policy</span></div></div><img class="cr-logo cr-logo-br" src="img/logo-white.svg" alt="Cyera"></div></div><img class="ad-flat" src="img/ad-cyera-ad-b.jpg" alt=""></div>
+        <div class="ad-foot"><div><small>cyera.com</small><b>Say yes to AI. Keep the keys.</b></div><span class="btn">See how it works</span></div>
+        
+      </div>
+      <div class="ad" data-i="2">
+        <div class="ad-top"><img class="logo" src="img/logo-dark.svg" alt="Cyera logo"><div><b>Cyera</b><small>Sponsored</small></div></div>
+        <p class="ad-hook">When the board asks about AI risk, answer with what your agents actually did this quarter.</p>
+        <div class="ad-media has-flat"><div class="img adsq cr" data-id="cyera-ad-c"><img src="img/cyera-ad-c.jpg" alt=""><div class="cr-layer"><div class="cr-copy cr-tl" style="max-width:82%"><h5>The board asks about AI.<br><span class="hl">Have the answer.</span></h5></div><div class="cr-card" style="left:6%;top:55%;width:46%"><small>Q3 SUMMARY · DEMO</small><b>AI agent exposure, reviewed</b><p>Over-permissioned agents found and fixed.</p><div class="cr-acts"><span class="go">Share report</span><span class="ghost">Details</span></div></div><img class="cr-logo cr-logo-br" src="img/logo-white.svg" alt="Cyera"></div></div><img class="ad-flat" src="img/ad-cyera-ad-c.jpg" alt=""></div>
+        <div class="ad-foot"><div><small>cyera.com</small><b>Have the answer when the board asks</b></div><span class="btn">Read the guide</span></div>
+        
+      </div></div><div class="vnotes"><div class="vnote on" data-i="0"><b>Cut A · Security leader</b><p>Leads with control for the CISO. No figures in the ad; the product line is Cyera's own (“see, secure and govern your data, identities and AI agents”). The card is demo data.</p></div><div class="vnote" data-i="1"><b>Cut B · AI rollout</b><p>Leads with enablement for the business buyer, the “move faster” half of Cyera's line. Tests whether permission beats protection as the opening idea.</p></div><div class="vnote" data-i="2"><b>Cut C · Board</b><p>Leads with executive accountability, written for the person who has to present AI risk upstairs. The card is a demo summary; real numbers would come from the product, approved before use.</p></div><p class="fine">LinkedIn feed, 1:1. The same system resizes each cut to 4:5, 9:16, display and the event screen.</p></div></div></div></div>
+  </div>
+  <div class="sample" data-kind="landing">
+    <div class="sample-head"><div><p class="num">SAMPLE 03</p><h3>Launch page: the ad's promise, kept</h3></div><p class="muted">Whoever taps Cut A lands on the same words, in the same visual world. The page is a template, so Integrated Marketing can launch a version per audience without a new design.</p></div>
+    <div class="stage"><div class="browser"><div class="bar"><i></i><i></i><i></i><span>cyera.com/know-every-move</span></div>
+      <div class="lp"><div class="lp-nav"><img class="logo" src="img/logo-dark.svg" alt="Cyera logo"><span>Platform  ·  Get a demo</span></div>
+        <div class="lp-hero"><div class="lp-imgs"><div class="img shape" data-id="cyera-ad-b"><img src="img/cyera-ad-b.jpg" alt=""></div><div class="img shape" data-id="cyera-ad-a"><img src="img/cyera-ad-a.jpg" alt=""></div><div class="img shape" data-id="cyera-ad-c"><img src="img/cyera-ad-c.jpg" alt=""></div></div>
+          <h4>Your agents move fast. <span class="hl">Know every move.</span></h4><p>See, secure and govern your data, identities and AI agents in one platform, in real time.</p>
+          <div class="lp-form"><div class="field">Work email</div><span class="btn wide">Get a personalized demo</span><small>Customer logos and quotes as published by Cyera</small></div>
+        </div></div></div>
+      <p class="match">↳ Matches Cut A word for word. Cuts B and C each get their own headline on the same template.</p></div>
+  </div>
+  <div class="sample" data-kind="deck">
+    <div class="sample-head"><div><p class="num">SAMPLE 04</p><h3>Executive slides: the same idea, told in three</h3></div><p class="muted">Three slides from a sales and exec deck system: one idea per slide, dark violet, Heliotrope only on the words that matter. Built as templates, so sales and executives can adapt them without breaking the brand.</p></div>
+    <div class="stage"><div class="deck"><div class="slide"><small>The shift</small><h4>AI is your biggest opportunity and <span class="hl">your fastest-growing risk</span>.</h4><p>Cyera's own framing. Open on the tension the buyer already feels.</p></div><div class="slide"><small>The answer</small><h4>Know, secure and govern <span class="hl">every agent</span>.</h4><p>One product view with approved demo data, no feature list.</p></div><div class="slide"><small>Next step</small><h4>Start with one AI rollout. <span class="hl">Prove control</span> in 30 days.</h4><p>A small, clear yes for the executive in the room.</p></div></div></div>
+  </div></div></section>
+
+<section id="measure" class=""><div class="wrap"><p class="kicker">The loop</p><h2>How I'd know <span class="hl">it's working</span>.</h2><p class="lede">A campaign is only as good as what it teaches the next one. Here's the loop I'd run with Integrated Marketing, with creative built into the plan from the start.</p>
+  <div class="loop"><div>Positioning + one-idea brief</div><div>Concepts: visual and copy together</div><div>Design Studio builds the system</div><div>Launch across channels</div><div>Read results with Marketing</div><div>Sharpen the next brief</div></div>
+  <div class="metrics"><div class="metric"><b>Brand consistency</b><span>Share of reviewed work that passes the brand bar first time</span></div><div class="metric"><b>Speed to market</b><span>Days from approved brief to launch, per campaign</span></div><div class="metric"><b>Self-serve use</b><span>How often partners build from templates instead of requesting</span></div><div class="metric"><b>Engagement</b><span>Click-through and time on page, by cut and audience</span></div><div class="metric"><b>Pipeline</b><span>Demo requests and influenced pipeline, read with Marketing</span></div><div class="metric"><b>Team growth</b><span>Skills each person adds, AI included, each quarter</span></div></div>
+  <p class="note">Targets get set with the Head of Corporate Marketing in the first 30 days, from Cyera's own baselines. These are what I'd track, not promised results.</p></div></section>
+
+<section id="gaps" class=""><div class="wrap"><p class="kicker">Honest gaps</p><h2>Where I <span class="hl">fall short</span>.</h2><p class="lede">The posting is specific, so I'll be too. Here's where my experience is lighter than the list, and how I'd close each gap.</p>
+  <div class="gaps"><div class="gap gap-h"><span>You asked for</span><span>Where I am today</span><span>How I'd close it</span></div><div class="gap"><p><b>10–12 years of creative experience</b></p><p>About 8 years across design, marketing and creative lead roles, in B2B SaaS since 2018.</p><p>Let the work make the case: the campaigns, the systems and the results on this page.</p></div><div class="gap"><p><b>Hired, coached and grown creative talent</b></p><p>I led a two-person creative and marketing team through a brand overhaul and trained 12+ volunteer videographers. I haven't hired a full team.</p><p>Start with listening and a skills map for the Copy and Video team, then a growth plan per person, AI fluency included.</p></div><div class="gap"><p><b>Enterprise security brand experience</b></p><p>Enterprise software, yes: supply chain SaaS sold to commercial and government buyers, and two B2B SaaS brands now. Security is new.</p><p>Learn the buyer first: ride along on sales calls, read the analyst coverage and build a claims list with Product Marketing.</p></div><div class="gap"><p><b>Leading dedicated copywriters and video producers</b></p><p>I write and edit my own work and produced a 12-episode video podcast. I haven't managed dedicated writers or editors.</p><p>Lead by example on the work, set one shared brief format and keep a weekly critique.</p></div></div></div></section>
+
+<section id="plan" class=""><div class="wrap"><p class="kicker">30 · 60 · 90</p><h2>My first <span class="hl">90 days</span>.</h2><p class="lede">Listen first, focus second, scale third. Tap a phase to see the steps.</p>
+  <div class="plan"><div class="phase"><div class="days">30</div><h4>Listen and map</h4><p>Learn the brand, the buyer and the team before changing anything.</p><ul><li>Meet Corporate Marketing, Design Studio, Integrated Marketing, Product Marketing and Sales</li><li>One-on-ones with the Copy and Video team: strengths, goals, what slows them down</li><li>Audit the last six months of campaigns across every touchpoint</li><li>Agree on the creative bar and one brief format</li></ul><p class="more">See the steps +</p></div><div class="phase"><div class="days">60</div><h4>One idea, end to end</h4><p>Ship one campaign that proves the approach.</p><ul><li>Take one launch from brief to ads, web, event and sales deck</li><li>Guardrails and templates for the most-requested partner assets</li><li>Define where AI drafts and where people decide, with Design Studio</li><li>Set baselines with Integrated Marketing</li></ul><p class="more">See the steps +</p></div><div class="phase"><div class="days">90</div><h4>Scale and grow</h4><p>Make it repeatable and grow the team.</p><ul><li>Brand stewardship guide for marketing, sales and product partners</li><li>AI workflow for variants and resizes, with human review on every piece</li><li>Campaign read-out feeding the next briefs</li><li>Growth plan for each person on the team</li></ul><p class="more">See the steps +</p></div></div></div></section>
+
+<section id="ai" class=""><div class="wrap"><p class="kicker">AI fluency</p><h2>Where AI helps, and where <span class="hl">craft decides</span>.</h2><p class="lede">Cyera's line works for creative too: move faster with AI, and stay in control of what it does.</p>
+  <div class="two"><div class="card"><h4>Where AI helps</h4><ul><li>Resizes, channel cuts and copy variants from an approved idea</li><li>First-pass layouts from the brand system</li><li>Exploring visual directions before the shoot</li><li>Checking work against the brand rules before review</li></ul></div>
+  <div class="card"><h4>Where craft decides</h4><ul><li>The idea, the headline and the story</li><li>Which claims are true and approved</li><li>Final approval on anything that ships</li><li>Coaching the team on taste and judgment</li></ul></div></div></div></section>
+
+<section id="proof" class=""><div class="wrap"><p class="kicker">Proof</p><h2>What this looks like <span class="hl">in practice</span>.</h2><p class="lede">I create all of our ad creative. Here's one real head-to-head test from that work, then the before-and-after results from the systems behind it. Toggle to compare.</p>
+  <div class="test"><h3>One ad test, <span class="hl">start to finish</span>.</h3><p class="t-meta">Record360 · Meta · EMEA lookalike audience · Nov 18 – Dec 11, 2026 · same ad set, so the creative was the only variable</p><div class="t-ads"><div class="t-ad win"><span class="t-tag">Winner</span><div class="t-frame"><img src="img/r360-test-winner.jpg" alt="“Missed damage costs you.” ad" loading="lazy"></div><h4>“Missed damage costs you.”</h4><p class="t-angle">Cost of a miss · “See it in action” CTA</p><div class="t-stats"><div><small>Leads</small><b>27</b></div><div><small>Click-through</small><b>1.86%</b></div><div><small>Budget share</small><b>89%</b></div></div></div><div class="t-ad"><span class="t-tag">Underperformed</span><div class="t-frame"><img src="img/r360-test-under.jpg" alt="“The chip your inspector missed.” ad" loading="lazy"></div><h4>“The chip your inspector missed.”</h4><p class="t-angle">Human oversight · “Get a demo” CTA</p><div class="t-stats"><div><small>Leads</small><b>0</b></div><div><small>Click-through</small><b>1.58%</b></div><div><small>Budget share</small><b>11%</b></div></div></div></div><p class="fine">The winner received about 8× the budget as the test ran, so read the other ad's zero as a clear signal, not a final verdict. Both got clicks; only the cost-of-a-miss message turned them into leads.</p><h5>Across the Record360 account, after this campaign launched</h5><div class="t-acct"><div><small>Leads per day</small><p><b>2.3×</b></p><em>vs. the 6 days before launch</em></div><div><small>Average cost per lead</small><p><b>−48%</b></p><em>vs. the 6 days before launch</em></div><div><small>Blended click-through</small><p><span class="was">3.78%</span> → <b>2.98%</b></p><em>dipped as spend moved to broader placements</em></div></div><p class="note">What I'd test next: the two ads changed both the message and the CTA, so the test can't say which one did the work. The next round keeps the oversight message and swaps in “See it in action” to isolate it. That's the habit I'd bring to Cyera's campaigns: read the result, name what it can't tell you, and feed it into the next brief.</p><p class="fine">I made both ads with our product manager. Our growth marketing manager ran the media. Results pulled from Meta Ads.</p></div>
+  <h3 class="t-sub">Production speed</h3><div class="toggle"><button class="on" data-v="before">Before</button><button data-v="now">Now</button></div>
+  <div class="proof"><div class="proof-row"><b>Record360 ad sets</b><span class="v"><span class="before">~2 days per set</span><span class="now">1–2 hrs</span></span><span class="big">85%+<small>less time</small></span></div><div class="proof-row"><b>Marketing emails</b><span class="v"><span class="before">~½ day each; 10/month</span><span class="now">Minutes each; up to 30/month</span></span><span class="big">3×<small>output, ~90% less time</small></span></div><div class="proof-row"><b>Social carousels</b><span class="v"><span class="before">45+ min each</span><span class="now">50–70 in ~20 min</span></span><span class="big">95%+<small>less time</small></span></div><div class="proof-row"><b>Slide decks</b><span class="v"><span class="before">~1 day of design, 2–3 day turnaround</span><span class="now">~4 min from outline</span></span><span class="big">90%+<small>less time</small></span></div><div class="proof-row"><b>Conference data and badges (IC26)</b><span class="v"><span class="before">Several weeks</span><span class="now">1–2 days (Salesforce MCP)</span></span><span class="big">~80%<small>less time</small></span></div></div>
+  <p class="fine">(conservative estimates, refined over 6–9 months of iteration). Real numbers from my current role at Point of Rental Software.</p></div></section>
+
+<section id="talk" class="close"><div class="wrap">
+  <p class="kicker">Next step</p>
+  <h2>Let's <span class="hl">talk it through</span>.</h2>
+  <p class="lede">This is a sketch from the outside. I'd love to hear where Cyera's brand is today and what the next campaign needs to do.</p>
+  <div class="ctas"><a class="go" href="mailto:bensantiagophotography@gmail.com?subject=Cyera%20Creative%20Director%3A%20let's%20talk">Email me</a><a class="alt" href="https://linkedin.com/in/ben-santiago" target="_blank" rel="noopener">Connect on LinkedIn</a></div>
+  <div class="who"><img src="img/headshot.jpg" alt="Ben Santiago"><div><b>Ben Santiago</b><small>Creative Lead · AI Creative Systems · Fort Worth, TX</small></div></div>
+</div></section>
+<footer><div class="wrap"><p>Concept work by Ben Santiago to show how I'd approach the Creative Director role. Not affiliated with or endorsed by Cyera. Brand elements are my read of cyera.com. The campaign line is my concept; product cards use demo data, and no figures or customer names are used.</p></div></footer>
+
+<script>
+// Map each quad label onto its tile face (corner points in % of the image: TL,TR,BR,BL).
+window.fitQuads=function(){document.querySelectorAll('.cr-quad').forEach(el=>{
+  const R=el.closest('.img').getBoundingClientRect(), W=R.width, H=R.height; if(!W) return;
+  const q=el.dataset.quad.split(',').map((n,i)=>n/100*(i%2?H:W)), [x0,y0,x1,y1,x2,y2,x3,y3]=q;
+  const w=(Math.hypot(x1-x0,y1-y0)+Math.hypot(x2-x3,y2-y3))/2, h=(Math.hypot(x3-x0,y3-y0)+Math.hypot(x2-x1,y2-y1))/2;
+  const dx1=x1-x2,dx2=x3-x2,dx3=x0-x1+x2-x3,dy1=y1-y2,dy2=y3-y2,dy3=y0-y1+y2-y3,det=dx1*dy2-dx2*dy1;
+  const g=(dx3*dy2-dx2*dy3)/det, k=(dx1*dy3-dx3*dy1)/det;
+  const a=x1-x0+g*x1,b=x3-x0+k*x3,d=y1-y0+g*y1,e=y3-y0+k*y3;
+  el.style.width=w+'px';el.style.height=h+'px';el.style.fontSize=(0.032*W)+'px';
+  el.style.transform='matrix3d('+[a/w,d/w,0,g/w,b/h,e/h,0,k/h,0,0,1,0,x0,y0,0,1].join(',')+')';
+});};
+document.querySelectorAll('.adset').forEach(set=>{
+  set.querySelectorAll('.tab').forEach(t=>t.onclick=()=>{
+    const i=t.dataset.i;
+    set.querySelectorAll('[data-i]').forEach(el=>el.classList.toggle('on',el.dataset.i===i));
+    fitQuads();
+  });
+});
+fitQuads();addEventListener('resize',fitQuads);document.fonts&&document.fonts.ready.then(fitQuads);
+document.querySelectorAll('.flip').forEach(b=>b.onclick=()=>b.previousElementSibling.classList.toggle('flipped'));
+document.querySelectorAll('.phase').forEach(p=>p.onclick=()=>p.classList.toggle('open'));
+document.querySelectorAll('.toggle button').forEach(b=>b.onclick=()=>{
+  b.parentNode.querySelectorAll('button').forEach(x=>x.classList.toggle('on',x===b));
+  document.querySelector('#proof').classList.toggle('show-now',b.dataset.v==='now');
+});
+</script>
+</body></html>

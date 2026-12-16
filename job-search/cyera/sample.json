@@ -1,0 +1,536 @@
+{
+  "pageTitle": "Cyera · Creative Director concept · Ben Santiago",
+  "signature": "Concept work for Cyera",
+  "brand": {
+    "name": "Cyera",
+    "logo": "brand/logo-dark.svg",
+    "logoWhite": "brand/logo-white.svg",
+    "colors": {
+      "ink": "#160923",
+      "primary": "#160923",
+      "accent": "#6D2D93",
+      "accentInk": "#FFFFFF",
+      "highlight": "#6D2D93",
+      "bg": "#F6F5F1",
+      "soft": "#EEEDE7",
+      "pageSoft": "#FBFBFB",
+      "line": "#D4D2C8",
+      "muted": "#524E56",
+      "dark": "#160923",
+      "onDark": "#F6F5F1",
+      "onDarkAccent": "#D390FF"
+    },
+    "fonts": {
+      "head": {
+        "family": "DM Sans",
+        "fallback": "system-ui,sans-serif",
+        "weight": 500,
+        "files": [
+          {
+            "file": "dm-sans-latin-500-normal.woff2",
+            "weight": 500
+          },
+          {
+            "file": "dm-sans-latin-700-normal.woff2",
+            "weight": 700
+          }
+        ]
+      },
+      "body": {
+        "family": "Inter",
+        "fallback": "system-ui,sans-serif",
+        "files": [
+          {
+            "file": "inter-latin-400-normal.woff2",
+            "weight": 400
+          },
+          {
+            "file": "inter-latin-500-normal.woff2",
+            "weight": 500
+          },
+          {
+            "file": "inter-latin-600-normal.woff2",
+            "weight": 600
+          }
+        ]
+      }
+    },
+    "fontNote": "Cyera uses Haffer and Season Mix. Both are licensed, so this page stands in DM Sans and Inter, the closest open fonts.",
+    "highlight": "color",
+    "imageShape": "rounded",
+    "imageRatio": "4/5",
+    "radius": "14px",
+    "buttonRadius": "8px"
+  },
+  "hero": {
+    "eyebrow": "For Cyera's brand team · Creative Director",
+    "title": "Move faster with AI. *Stay on brand* while you do it.",
+    "intro": "Cyera's own line is the brief for this role: move fast with AI and stay in control of what it does. Your posting asks for the same thing in creative: one idea carried across every touchpoint, visuals and words working as one, AI that raises quality and speed together, and guardrails that let partners move fast. This page shows how I'd do it, with one campaign idea taken from brief to ads, launch page and executive slides.",
+    "meta": [
+      [
+        "Who",
+        "Ben Santiago, Creative Lead"
+      ],
+      [
+        "What this is",
+        "Concept work, made for this application"
+      ]
+    ]
+  },
+  "asks": {
+    "kicker": "The role",
+    "title": "What you asked for, and *what I've done*.",
+    "intro": "Six lines from the posting, matched to work I've already shipped. Where I fall short, it's further down the page.",
+    "rows": [
+      [
+        "Campaigns that fuse strong visuals with strong copy",
+        "I create all of the paid ad creative for two B2B SaaS brands and write the headline as often as I design the layout. One example: in a head-to-head Meta test, my cost-of-a-miss concept drove 27 leads to 0. Full results are in the proof section."
+      ],
+      [
+        "One idea, carried across launches, events, web, sales and social",
+        "I lead creative for two brands through a full rebrand: social on 6 platforms, email, print and digital ads, web, sales collateral, tradeshows and an international customer conference."
+      ],
+      [
+        "Make a serious, technical brand feel human",
+        "Both of my brands sell complex B2B software. Before that I repositioned Apptricity, an enterprise supply chain platform, for commercial and government buyers: websites, email, sales deck, demo and tradeshow."
+      ],
+      [
+        "Hands-on craft: sketch, headline, shoot",
+        "I'm a player-coach. I design, write, shoot and edit. I created, shot and edited a 12-episode video podcast and trained a crew of 12+ volunteer videographers."
+      ],
+      [
+        "AI fluency that raises quality and velocity together",
+        "I built a machine-readable brand system in Claude Code, versioned in GitHub, with artifacts tied to it. Ad sets went from ~2 days to 1–2 hours. The rules stay firm: no invented claims, and a person reviews before anything ships."
+      ],
+      [
+        "Guardrails so partners move fast without losing consistency",
+        "Self-serve templates and a four-part training program let product and marketing partners make their own one-pagers and slides. Most come back 95–100% done on the first pass."
+      ]
+    ]
+  },
+  "samplesIntro": {
+    "kicker": "Samples",
+    "title": "One idea, *every touchpoint*.",
+    "intro": "A campaign concept built on Cyera's own positioning: “Know every move.” First the brand as a brief anyone can follow, then the idea as three ad cuts, the launch page they click into and the executive slides sales would use. Product cards use demo data only."
+  },
+  "samples": [
+    {
+      "kind": "brandsheet",
+      "title": "The brand as a brief partners can follow",
+      "why": "My read of Cyera's public brand from cyera.com, written as rules a designer, a sales partner and an AI tool can all apply. The real version would live in one versioned source that Design Studio keeps current, so every template pulls from it.",
+      "colors": [
+        {
+          "name": "Dark Violet",
+          "hex": "#160923",
+          "use": "text, dark sections"
+        },
+        {
+          "name": "Alabaster",
+          "hex": "#F6F5F1",
+          "use": "page background"
+        },
+        {
+          "name": "Muted Yellow",
+          "hex": "#EEEDE7",
+          "use": "cards, quiet sections"
+        },
+        {
+          "name": "Deep Purple",
+          "hex": "#6D2D93",
+          "use": "accent on light"
+        },
+        {
+          "name": "Heliotrope",
+          "hex": "#D390FF",
+          "use": "accent on dark"
+        },
+        {
+          "name": "Lavender",
+          "hex": "#E8C6FF",
+          "use": "highlights, tags"
+        }
+      ],
+      "type": [
+        {
+          "role": "Display sans (Cyera uses Haffer)",
+          "cls": "t-head",
+          "sample": "Know *every move*.",
+          "note": "Sentence case, medium weight. One accent word per headline: Deep Purple on light, Heliotrope on dark."
+        },
+        {
+          "role": "Text sans (stand-in for Haffer text)",
+          "cls": "t-body",
+          "sample": "See, secure and govern your data, identities and AI agents.",
+          "note": "Plain and confident. Say what it does before what it is."
+        }
+      ],
+      "keep": [
+        "Illustrated dusk landscapes: violet skies, teal stone, one glowing object",
+        "A serious claim, said plainly, then one human line",
+        "Clean product cards with approved demo data",
+        "One idea per piece, the same words from ad to page to slide"
+      ],
+      "avoid": [
+        "Hackers in hoodies, padlocks and green code rain",
+        "Fear-only headlines with no way forward",
+        "A statistic or customer name that isn't approved",
+        "Heliotrope text on Alabaster (fails contrast)"
+      ]
+    },
+    {
+      "kind": "adset",
+      "title": "The idea as three ad cuts to test",
+      "why": "One campaign idea, “Know every move,” carried through three audiences: the security leader, the business team rolling out AI, and the board. Same visual world, same voice, different job. Tap each to compare.",
+      "domain": "cyera.com",
+      "platform": "LinkedIn feed, 1:1. The same system resizes each cut to 4:5, 9:16, display and the event screen.",
+      "variants": [
+        {
+          "label": "Cut A · Security leader",
+          "hook": "Your AI agents move faster than any review queue. Cyera shows you what they touch, in real time.",
+          "headline": "Know every move your AI makes",
+          "cta": "Get a demo",
+          "image": "cyera-ad-a",
+          "why": "Leads with control for the CISO. No figures in the ad; the product line is Cyera's own (“see, secure and govern your data, identities and AI agents”). The card is demo data.",
+          "creative": {
+            "pos": "tl",
+            "width": 82,
+            "title": "Your agents move fast.\n*Know every move.*",
+            "logo": "br",
+            "card": {
+              "x": 6,
+              "y": 55,
+              "w": 46,
+              "eyebrow": "AGENT ACTIVITY · DEMO",
+              "title": "Support agent asked for customer records",
+              "text": "Sensitive data, outside its approved scope.",
+              "actions": [
+                "Allow scoped",
+                "Block"
+              ]
+            }
+          }
+        },
+        {
+          "label": "Cut B · AI rollout",
+          "hook": "Say yes to the AI rollout your teams are asking for, without handing over the keys.",
+          "headline": "Say yes to AI. Keep the keys.",
+          "cta": "See how it works",
+          "image": "cyera-ad-b",
+          "why": "Leads with enablement for the business buyer, the “move faster” half of Cyera's line. Tests whether permission beats protection as the opening idea.",
+          "creative": {
+            "pos": "tl",
+            "width": 82,
+            "title": "Say yes to AI.\n*Keep the keys.*",
+            "logo": "br",
+            "card": {
+              "x": 6,
+              "y": 55,
+              "w": 46,
+              "eyebrow": "AI ROLLOUT · DEMO",
+              "title": "Finance copilot is ready to launch",
+              "text": "Access is limited to approved data.",
+              "actions": [
+                "Launch",
+                "Review policy"
+              ]
+            }
+          }
+        },
+        {
+          "label": "Cut C · Board",
+          "hook": "When the board asks about AI risk, answer with what your agents actually did this quarter.",
+          "headline": "Have the answer when the board asks",
+          "cta": "Read the guide",
+          "image": "cyera-ad-c",
+          "why": "Leads with executive accountability, written for the person who has to present AI risk upstairs. The card is a demo summary; real numbers would come from the product, approved before use.",
+          "creative": {
+            "pos": "tl",
+            "width": 82,
+            "title": "The board asks about AI.\n*Have the answer.*",
+            "logo": "br",
+            "card": {
+              "x": 6,
+              "y": 55,
+              "w": 46,
+              "eyebrow": "Q3 SUMMARY · DEMO",
+              "title": "AI agent exposure, reviewed",
+              "text": "Over-permissioned agents found and fixed.",
+              "actions": [
+                "Share report",
+                "Details"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "kind": "landing",
+      "title": "Launch page: the ad's promise, kept",
+      "why": "Whoever taps Cut A lands on the same words, in the same visual world. The page is a template, so Integrated Marketing can launch a version per audience without a new design.",
+      "url": "cyera.com/know-every-move",
+      "nav": "Platform  ·  Get a demo",
+      "images": [
+        "cyera-ad-b",
+        "cyera-ad-a",
+        "cyera-ad-c"
+      ],
+      "headline": "Your agents move fast. *Know every move.*",
+      "sub": "See, secure and govern your data, identities and AI agents in one platform, in real time.",
+      "field": "Work email",
+      "cta": "Get a personalized demo",
+      "proof": "Customer logos and quotes as published by Cyera",
+      "match": "Matches Cut A word for word. Cuts B and C each get their own headline on the same template."
+    },
+    {
+      "kind": "deck",
+      "title": "Executive slides: the same idea, told in three",
+      "why": "Three slides from a sales and exec deck system: one idea per slide, dark violet, Heliotrope only on the words that matter. Built as templates, so sales and executives can adapt them without breaking the brand.",
+      "slides": [
+        {
+          "kicker": "The shift",
+          "title": "AI is your biggest opportunity and *your fastest-growing risk*.",
+          "text": "Cyera's own framing. Open on the tension the buyer already feels."
+        },
+        {
+          "kicker": "The answer",
+          "title": "Know, secure and govern *every agent*.",
+          "text": "One product view with approved demo data, no feature list."
+        },
+        {
+          "kicker": "Next step",
+          "title": "Start with one AI rollout. *Prove control* in 30 days.",
+          "text": "A small, clear yes for the executive in the room."
+        }
+      ]
+    }
+  ],
+  "measure": {
+    "kicker": "The loop",
+    "title": "How I'd know *it's working*.",
+    "intro": "A campaign is only as good as what it teaches the next one. Here's the loop I'd run with Integrated Marketing, with creative built into the plan from the start.",
+    "loop": [
+      "Positioning + one-idea brief",
+      "Concepts: visual and copy together",
+      "Design Studio builds the system",
+      "Launch across channels",
+      "Read results with Marketing",
+      "Sharpen the next brief"
+    ],
+    "metrics": [
+      [
+        "Brand consistency",
+        "Share of reviewed work that passes the brand bar first time"
+      ],
+      [
+        "Speed to market",
+        "Days from approved brief to launch, per campaign"
+      ],
+      [
+        "Self-serve use",
+        "How often partners build from templates instead of requesting"
+      ],
+      [
+        "Engagement",
+        "Click-through and time on page, by cut and audience"
+      ],
+      [
+        "Pipeline",
+        "Demo requests and influenced pipeline, read with Marketing"
+      ],
+      [
+        "Team growth",
+        "Skills each person adds, AI included, each quarter"
+      ]
+    ],
+    "note": "Targets get set with the Head of Corporate Marketing in the first 30 days, from Cyera's own baselines. These are what I'd track, not promised results."
+  },
+  "gaps": {
+    "kicker": "Honest gaps",
+    "title": "Where I *fall short*.",
+    "intro": "The posting is specific, so I'll be too. Here's where my experience is lighter than the list, and how I'd close each gap.",
+    "cols": [
+      "You asked for",
+      "Where I am today",
+      "How I'd close it"
+    ],
+    "rows": [
+      [
+        "10–12 years of creative experience",
+        "About 8 years across design, marketing and creative lead roles, in B2B SaaS since 2018.",
+        "Let the work make the case: the campaigns, the systems and the results on this page."
+      ],
+      [
+        "Hired, coached and grown creative talent",
+        "I led a two-person creative and marketing team through a brand overhaul and trained 12+ volunteer videographers. I haven't hired a full team.",
+        "Start with listening and a skills map for the Copy and Video team, then a growth plan per person, AI fluency included."
+      ],
+      [
+        "Enterprise security brand experience",
+        "Enterprise software, yes: supply chain SaaS sold to commercial and government buyers, and two B2B SaaS brands now. Security is new.",
+        "Learn the buyer first: ride along on sales calls, read the analyst coverage and build a claims list with Product Marketing."
+      ],
+      [
+        "Leading dedicated copywriters and video producers",
+        "I write and edit my own work and produced a 12-episode video podcast. I haven't managed dedicated writers or editors.",
+        "Lead by example on the work, set one shared brief format and keep a weekly critique."
+      ]
+    ]
+  },
+  "plan": {
+    "kicker": "30 · 60 · 90",
+    "title": "My first *90 days*.",
+    "intro": "Listen first, focus second, scale third. Tap a phase to see the steps.",
+    "phases": [
+      {
+        "days": "30",
+        "title": "Listen and map",
+        "goal": "Learn the brand, the buyer and the team before changing anything.",
+        "items": [
+          "Meet Corporate Marketing, Design Studio, Integrated Marketing, Product Marketing and Sales",
+          "One-on-ones with the Copy and Video team: strengths, goals, what slows them down",
+          "Audit the last six months of campaigns across every touchpoint",
+          "Agree on the creative bar and one brief format"
+        ]
+      },
+      {
+        "days": "60",
+        "title": "One idea, end to end",
+        "goal": "Ship one campaign that proves the approach.",
+        "items": [
+          "Take one launch from brief to ads, web, event and sales deck",
+          "Guardrails and templates for the most-requested partner assets",
+          "Define where AI drafts and where people decide, with Design Studio",
+          "Set baselines with Integrated Marketing"
+        ]
+      },
+      {
+        "days": "90",
+        "title": "Scale and grow",
+        "goal": "Make it repeatable and grow the team.",
+        "items": [
+          "Brand stewardship guide for marketing, sales and product partners",
+          "AI workflow for variants and resizes, with human review on every piece",
+          "Campaign read-out feeding the next briefs",
+          "Growth plan for each person on the team"
+        ]
+      }
+    ]
+  },
+  "ai": {
+    "kicker": "AI fluency",
+    "title": "Where AI helps, and where *craft decides*.",
+    "intro": "Cyera's line works for creative too: move faster with AI, and stay in control of what it does.",
+    "helpsTitle": "Where AI helps",
+    "helps": [
+      "Resizes, channel cuts and copy variants from an approved idea",
+      "First-pass layouts from the brand system",
+      "Exploring visual directions before the shoot",
+      "Checking work against the brand rules before review"
+    ],
+    "craftTitle": "Where craft decides",
+    "craft": [
+      "The idea, the headline and the story",
+      "Which claims are true and approved",
+      "Final approval on anything that ships",
+      "Coaching the team on taste and judgment"
+    ]
+  },
+  "proof": {
+    "kicker": "Proof",
+    "title": "What this looks like *in practice*.",
+    "intro": "I create all of our ad creative. Here's one real head-to-head test from that work, then the before-and-after results from the systems behind it. Toggle to compare.",
+    "rows": [
+      5,
+      2,
+      3,
+      0,
+      7
+    ]
+  },
+  "test": {
+    "title": "One ad test, *start to finish*.",
+    "meta": "Record360 · Meta · EMEA lookalike audience · Nov 18 – Dec 11, 2026 · same ad set, so the creative was the only variable",
+    "role": "I made both ads with our product manager. Our growth marketing manager ran the media. Results pulled from Meta Ads.",
+    "ads": [
+      {
+        "img": "r360-test-winner",
+        "tag": "Winner",
+        "name": "“Missed damage costs you.”",
+        "angle": "Cost of a miss · “See it in action” CTA",
+        "stats": [
+          [
+            "Leads",
+            "27"
+          ],
+          [
+            "Click-through",
+            "1.86%"
+          ],
+          [
+            "Budget share",
+            "89%"
+          ]
+        ]
+      },
+      {
+        "img": "r360-test-under",
+        "tag": "Underperformed",
+        "name": "“The chip your inspector missed.”",
+        "angle": "Human oversight · “Get a demo” CTA",
+        "stats": [
+          [
+            "Leads",
+            "0"
+          ],
+          [
+            "Click-through",
+            "1.58%"
+          ],
+          [
+            "Budget share",
+            "11%"
+          ]
+        ]
+      }
+    ],
+    "spendNote": "The winner received about 8× the budget as the test ran, so read the other ad's zero as a clear signal, not a final verdict. Both got clicks; only the cost-of-a-miss message turned them into leads.",
+    "accountTitle": "Across the Record360 account, after this campaign launched",
+    "account": [
+      [
+        "Leads per day",
+        "",
+        "2.3×",
+        "vs. the 6 days before launch"
+      ],
+      [
+        "Average cost per lead",
+        "",
+        "−48%",
+        "vs. the 6 days before launch"
+      ],
+      [
+        "Blended click-through",
+        "3.78%",
+        "2.98%",
+        "dipped as spend moved to broader placements"
+      ]
+    ],
+    "next": "What I'd test next: the two ads changed both the message and the CTA, so the test can't say which one did the work. The next round keeps the oversight message and swaps in “See it in action” to isolate it. That's the habit I'd bring to Cyera's campaigns: read the result, name what it can't tell you, and feed it into the next brief."
+  },
+  "cta": {
+    "kicker": "Next step",
+    "title": "Let's *talk it through*.",
+    "text": "This is a sketch from the outside. I'd love to hear where Cyera's brand is today and what the next campaign needs to do.",
+    "email": "bensantiagophotography@gmail.com",
+    "subject": "Cyera Creative Director: let's talk",
+    "linkedin": "linkedin.com/in/ben-santiago",
+    "who": "Creative Lead · AI Creative Systems · Fort Worth, TX"
+  },
+  "disclaimer": "Concept work by Ben Santiago to show how I'd approach the Creative Director role. Not affiliated with or endorsed by Cyera. Brand elements are my read of cyera.com. The campaign line is my concept; product cards use demo data, and no figures or customer names are used.",
+  "imagePrompts": {
+    "cyera-ad-a": "Stylized digital illustration of a dusk landscape. Violet-to-magenta gradient sky, flat-shaded angular teal mesas and cliffs in the lower half, clean matte shading with subtle grain, calm and premium tech-brand feel. On the right, a large translucent lavender sphere hovers above the cliffs and casts a soft cone of light down onto a small glowing lime-green cube resting on a rock ledge. Large empty sky across the upper left. No text, no logos, no UI, no people.",
+    "cyera-ad-b": "Stylized digital illustration of a dusk landscape. Violet-to-magenta gradient sky, flat-shaded angular teal stone plateaus in the lower half, clean matte shading with subtle grain, calm and premium tech-brand feel. On the right, a faceted lavender crystal stands on a plateau while several small glowing violet orbs travel around it along thin dashed orbit lines, like agents moving under watch. Large empty sky across the upper left. No text, no logos, no UI, no people.",
+    "cyera-ad-c": "Stylized digital illustration of a wide twilight vista from a high cliff. Deep violet to soft pink gradient sky, layered flat-shaded teal ridges receding into haze, clean matte shading with subtle grain, calm and premium tech-brand feel. On a distant ridge to the right, a slim observatory-like tower glows lavender with a gentle beam reaching into the sky. Large empty sky across the upper left. No text, no logos, no UI, no people."
+  }
+}

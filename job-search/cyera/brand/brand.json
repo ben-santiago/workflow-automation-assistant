@@ -1,0 +1,207 @@
+{
+  "title": "The Data, Identity & AI Security Platform | Cyera",
+  "backgroundsByArea": [
+    {
+      "value": "#F6F5F1",
+      "weight": 14264098
+    },
+    {
+      "value": "#160923",
+      "weight": 2875262
+    },
+    {
+      "value": "#EEEDE7",
+      "weight": 1211030
+    },
+    {
+      "value": "#FFFFFF",
+      "weight": 955580
+    },
+    {
+      "value": "#441363",
+      "weight": 898560
+    },
+    {
+      "value": "#BFFFA2",
+      "weight": 54720
+    },
+    {
+      "value": "#FBFBFB",
+      "weight": 15397
+    },
+    {
+      "value": "#E8C6FF",
+      "weight": 12983
+    },
+    {
+      "value": "#D4D2C8",
+      "weight": 2880
+    },
+    {
+      "value": "#D390FF",
+      "weight": 885
+    }
+  ],
+  "textColors": [
+    {
+      "value": "#160923",
+      "weight": 60
+    },
+    {
+      "value": "#D4D2C8",
+      "weight": 48
+    },
+    {
+      "value": "#FFFFFF",
+      "weight": 17
+    },
+    {
+      "value": "#524E56",
+      "weight": 17
+    },
+    {
+      "value": "#787771",
+      "weight": 14
+    },
+    {
+      "value": "#222222",
+      "weight": 8
+    },
+    {
+      "value": "#D390FF",
+      "weight": 5
+    },
+    {
+      "value": "#000000",
+      "weight": 2
+    },
+    {
+      "value": "#FBFBFB",
+      "weight": 2
+    }
+  ],
+  "fontsByUse": [
+    {
+      "value": "Haffer Uprights VF",
+      "weight": 171
+    },
+    {
+      "value": "Season Mix Uprights VF",
+      "weight": 2
+    }
+  ],
+  "typeRoles": {
+    "p": {
+      "font": "Haffer Uprights VF",
+      "weight": "400",
+      "size": "16px",
+      "color": "#160923",
+      "bg": null
+    },
+    "other": {
+      "font": "Haffer Uprights VF",
+      "weight": "400",
+      "size": "16px",
+      "color": "#FFFFFF",
+      "bg": null
+    },
+    "a": {
+      "font": "Haffer Uprights VF",
+      "weight": "400",
+      "size": "16px",
+      "color": "#FFFFFF",
+      "bg": null
+    },
+    "button": {
+      "font": "Haffer Uprights VF",
+      "weight": "500",
+      "size": "16px",
+      "color": "#FFFFFF",
+      "bg": null
+    },
+    "h1": {
+      "font": "Haffer Uprights VF",
+      "weight": "500",
+      "size": "56px",
+      "color": "#FFFFFF",
+      "bg": null
+    },
+    "h2": {
+      "font": "Haffer Uprights VF",
+      "weight": "500",
+      "size": "20px",
+      "color": "#160923",
+      "bg": null
+    },
+    "h3": {
+      "font": "Haffer Uprights VF",
+      "weight": "500",
+      "size": "32px",
+      "color": "#160923",
+      "bg": null
+    }
+  },
+  "cssVariables": {
+    "--_colors---base-color-brand--dark-violet": "#160923",
+    "--_colors---base-color-brand--muted-yellow": "#eeede7",
+    "--_colors---base-color-brand--helio-purple": "#d390ff",
+    "--_colors---base-color-brand--alabaster": "#f6f5f1",
+    "--_colors---base-color-brand--lavender": "#e8c6ff",
+    "--_colors---base-color-brand--pale-purple": "#f6e8ff",
+    "--_colors---base-color-brand--white-smoke": "#fbfbfb",
+    "--_colors---base-color-brand--charcoal": "#441363",
+    "--_colors---base-color-brand--grey": "#787771",
+    "--_colors---base-color-brand--deep-purple": "#6d2d93",
+    "--base-color-neutral--black": "#000",
+    "--_colors---base-color-brand--ash-taupe": "#d4d2c8",
+    "--_colors---base-color-brand--linen": "#efefef",
+    "--_colors---base-color-brand--dolphin": "#524e56",
+    "--_colors---base-color-brand--azure-blue": "#6880e4",
+    "--_colors---base-color-brand--soft-blue": "#eaedff",
+    "--_colors---base-color-brand--midnight-blue": "#172973",
+    "--_colors---base-color-brand--heliotrope-purple": "#c266ff",
+    "--_colors---base-color-brand--forest-green": "#043a40",
+    "--_colors---base-color-brand--pale-green": "#d5f6f0",
+    "--_colors---base-color-brand--lawngreen": "#b2fb95",
+    "--base-color-neutral--white": "#fff",
+    "--_colors---base-color-brand--ultra-green": "#7bf583",
+    "--base-color-brand--blue-dark": "#080331",
+    "--_colors---base-color-brand--medium-blue": "#a7b5f6",
+    "--base-color-neutral--neutral-lightest": "#eee",
+    "--_colors---base-color-brand--pale-blue": "#c1d1ef",
+    "--_colors---base-color-brand--dark-blue": "#3147a1",
+    "--accessible-components--dark-grey": "#9b9b9b",
+    "--_colors---base-color-brand--forest-lightgreen": "#005c66",
+    "--base-color-neutral--neutral-lighter": "#ccc",
+    "--_colors---base-color-brand--red": "#cf3a3a",
+    "--base-color-brand--blue-light": "#d9e5ff",
+    "--base-color-brand--blue": "#2d62ff",
+    "--base-color-brand--pink-light": "#ffaefe",
+    "--base-color-brand--pink": "#dd23bb",
+    "--base-color-brand--pink-dark": "#3c043b",
+    "--base-color-neutral--neutral-light": "#aaa",
+    "--base-color-neutral--neutral": "#666",
+    "--base-color-neutral--neutral-dark": "#444",
+    "--base-color-neutral--neutral-darker": "#222",
+    "--base-color-neutral--neutral-darkest": "#111",
+    "--base-color-system--success-green": "#cef5ca",
+    "--base-color-system--success-green-dark": "#114e0b",
+    "--base-color-system--warning-yellow": "#fcf8d8",
+    "--base-color-system--warning-yellow-dark": "#5e5515",
+    "--base-color-system--error-red": "#f8e4e4",
+    "--base-color-system--error-red-dark": "#3b0b0b",
+    "--base-color-system--focus-state": "#2d62ff"
+  },
+  "loadedFontFaces": [
+    "webflow-icons 400 unloaded",
+    "Haffer Uprights VF 100 1000 loaded",
+    "Season Mix Uprights VF 300 900 loaded"
+  ],
+  "logo": [
+    "inline svg",
+    "inline svg",
+    "inline svg"
+  ],
+  "url": "https://www.cyera.com/",
+  "capturedAt": "2026-12-16T19:37:47.480Z"
+}

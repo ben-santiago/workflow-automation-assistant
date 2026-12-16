@@ -1,0 +1,58 @@
+{
+  "role": "Creative Director",
+  "company": "Cyera",
+  "source": "Cyera Creative Director posting via Built In NYC (posted Sep 21, 2026; Remote US; $190K–$230K)",
+  "contact": [
+    "Fort Worth, TX",
+    "bensantiagophotography@gmail.com",
+    "860-830-4013",
+    "linkedin.com/in/ben-santiago"
+  ],
+  "footer": "Ben Santiago · bensantiagophotography@gmail.com · linkedin.com/in/ben-santiago",
+  "headline": "Creative Lead · B2B Brand Storytelling · AI Systems",
+  "summary": "I'm a hands-on creative lead who makes technical B2B brands feel human without losing credibility. I run creative for two SaaS brands across campaigns, launches, events, web, sales collateral and social, and I write as much as I design. Over the past year I defined where AI fits in our process: a machine-readable brand system, guardrails and self-serve templates that let partners move fast and stay on brand. Ad sets went from about 2 days to 1–2 hours, colleagues hand in work that's 95–100% done, and a person still reviews everything before it ships.",
+  "impactPick": [
+    "r360test",
+    "adsets",
+    "selfserve",
+    "podcast"
+  ],
+  "impactNote": "(time savings are conservative estimates; the 48% is from Meta Ads)",
+  "includeSystemsPage": false,
+  "jobBullets": {
+    "0": [
+      "Lead creative for two B2B SaaS brands through a full rebrand. The work spans launches, social (6 platforms), email, print and digital ads, web, sales collateral, tradeshows and an international customer conference (IC26).",
+      "Create all paid ad creative, pairing the visual and the headline as one idea. In one 360AI Meta test with our growth marketing manager, my cost-of-a-miss concept drove 27 leads to 0; after launch, cost per lead fell 48% with 2.3× the leads per day.",
+      "Built a machine-readable brand design system in Claude Code, version-controlled in GitHub, with artifacts tied to it. Slides, one-pagers, mockups and social graphics now start from the brand instead of a blank page.",
+      "Made creative self-serve: template builders and a four-part training program give product and marketing partners guardrails to move fast. Most work comes back 95–100% done on the first pass.",
+      "Cut Record360 ad set production from ~2 days to 1–2 hours, and social carousels from 45+ minutes each to 50–70 in a ~20-minute session.",
+      "Built an email production system (a Claude Project feeding ActiveCampaign) with tokenized HTML templates and a voice-and-messaging knowledge base. Copy has to be approved before any HTML is generated.",
+      "Run both brands' shared asset libraries: media.pointofrental.com on Google Drive plus Canva brand kits, with naming rules, guidelines, logos and photos.",
+      "Enforce AI guardrails: no invented statistics or quotes, approved copy is never regenerated, and a person reviews before anything ships."
+    ]
+  },
+  "coverLetter": {
+    "re": "Re: Creative Director, Cyera",
+    "greeting": "Dear Cyera Hiring Team,",
+    "paragraphs": [
+      "Cyera wants a Creative Director who pairs strong visuals with strong writing and makes a serious, technical brand feel human. That's the work I do every day: I lead creative for two B2B SaaS brands, and I write the headline as often as I design the layout.",
+      "I create all of our paid ad creative. In a recent head-to-head Meta test for an AI feature launch, my cost-of-a-miss concept, one idea carried through the image and the words, drove 27 leads to the alternative's 0. After launch our cost per lead fell 48%.",
+      "Your posting asks for AI fluency that raises quality and velocity together. Over the past year I defined where AI fits in our process: a machine-readable brand system in Claude Code, self-serve templates and firm guardrails, with no invented claims and a person reviewing every output. Ad sets went from about 2 days to 1–2 hours, and partners in product and sales hand in work that's 95–100% done. That's the brand stewardship you describe: guardrails that let people move fast without losing consistency.",
+      "I'm a player-coach. I still sketch, write, shoot and edit. I led a small creative team through a brand overhaul, built and trained a team of 12+ volunteer videographers, and produced a 12-episode video podcast. I'd bring the same approach to Cyera's Copy and Video team.",
+      "I built a concept page showing how I'd carry one idea across a launch, from the brief to ads, event and web. The QR code below opens it. I'd welcome a conversation."
+    ],
+    "signoff": "Thank you,"
+  },
+  "gaps": [
+    "Years: the posting asks 10–12 years of creative experience; you have ~7–8 (Aug 2018 onward). Don't overstate it; lead with the work. Reaching the Head of Corporate Marketing before or alongside applying matters more here than usual.",
+    "People leadership: a two-person team at Apptricity and a 12+ volunteer videographer crew. No formal hiring record. Real gap for 'hired, coached and grown creative talent'.",
+    "Enterprise security category: none on record. Apptricity sold to government buyers, which is the nearest thing to a serious, credibility-first audience.",
+    "Leading copywriters and video producers: you write and edit yourself; you haven't managed dedicated writers or editors.",
+    "Directing shoots: you're a photographer and shot the podcast, so 'direct a shoot yourself' is fair; large commercial productions are not on record.",
+    "Posting status: Built In shows a Sept 21 posting and some aggregators show it expired. Confirm on cyera.com/careers before applying."
+  ],
+  "portfolio": {
+    "url": "https://claude.ai/artifact/Tmn6E5tA3w9bGP1goa7Nq7",
+    "display": "https://ben-santiago.s.gy/cyera"
+  }
+}

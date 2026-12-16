@@ -1,0 +1,542 @@
+{
+  "pageTitle": "Wilson Language Training · Creative Director concept · Ben Santiago",
+  "signature": "Concept work for Wilson",
+  "brand": {
+    "name": "Wilson Language Training",
+    "logo": "brand/logo-dark.svg",
+    "logoWhite": "brand/logo-white.svg",
+    "colors": {
+      "ink": "#1D1C1D",
+      "primary": "#003DA5",
+      "accent": "#003DA5",
+      "accentInk": "#FFFFFF",
+      "highlight": "#0C66FF",
+      "bg": "#FFFFFF",
+      "soft": "#E8F5FE",
+      "pageSoft": "#F7FAFD",
+      "line": "#D3DCEC",
+      "muted": "#4A4F5C",
+      "dark": "#003DA5",
+      "onDark": "#FFFFFF",
+      "onDarkAccent": "#FEE367"
+    },
+    "fonts": {
+      "head": {
+        "family": "Atkinson Hyperlegible",
+        "fallback": "system-ui,sans-serif",
+        "weight": 700,
+        "files": [
+          {
+            "file": "atkinson-hyperlegible-latin-700-normal.woff2",
+            "weight": 700
+          }
+        ]
+      },
+      "body": {
+        "family": "Lexend",
+        "fallback": "system-ui,sans-serif",
+        "files": [
+          {
+            "file": "lexend-latin-300-normal.woff2",
+            "weight": 300
+          },
+          {
+            "file": "lexend-latin-400-normal.woff2",
+            "weight": 400
+          },
+          {
+            "file": "lexend-latin-600-normal.woff2",
+            "weight": 600
+          }
+        ]
+      }
+    },
+    "fontNote": "Wilson's own fonts, Atkinson Hyperlegible and Lexend, are both open, so this page uses the real ones.",
+    "highlight": "color",
+    "imageShape": "rounded",
+    "imageRatio": "4/5",
+    "radius": "16px",
+    "buttonRadius": "999px",
+    "css": "h1,h2,h4{color:#003DA5}.close h2,.close h4,.slide h4{color:inherit}.img.shape{border:6px solid #FEBC11}.cr-win{clip-path:none;aspect-ratio:1/1;border-radius:4cqw;border:1.5cqw solid #FEBC11;box-sizing:border-box}[data-id='wilson-ad-b'] .cr-win{border-color:#00B690}[data-id='wilson-ad-c'] .cr-win{border-color:#91F8CB}.cr-cta{background:#FFFFFF!important;color:#003DA5!important;border-radius:999px!important}.kicker{color:#0C66FF}"
+  },
+  "hero": {
+    "eyebrow": "For Wilson's marketing team · Creative Director",
+    "title": "Literacy for all deserves a brand that *shows up for all*.",
+    "intro": "Your posting asks for a hands-on player-coach who sets the creative vision, still works in the files, and runs brand governance so the brand stays consistent across print, digital, web, video and events. That's the job I do now for two brands. This page shows how I'd bring it to Wilson: the brand as a system teams can follow, one campaign idea for teachers and district leaders, and the templates and review steps that keep it consistent at scale.",
+    "meta": [
+      [
+        "Who",
+        "Ben Santiago, Creative Lead"
+      ],
+      [
+        "What this is",
+        "Concept work, made for this application"
+      ]
+    ]
+  },
+  "asks": {
+    "kicker": "The role",
+    "title": "What you asked for, and *what I've done*.",
+    "intro": "Six lines from the posting, matched to work I've already shipped. Where I fall short, it's further down the page.",
+    "rows": [
+      [
+        "Run brand governance: guidelines, templates, asset libraries, review",
+        "I run both brands' shared asset libraries: media.pointofrental.com on Google Drive plus Canva brand kits, with naming rules, guidelines, logos and photos. My brand system is built in Claude Code and versioned in GitHub, so every template starts from it."
+      ],
+      [
+        "A hands-on player-coach",
+        "I set the bar and still design, write, shoot and edit. I led a two-person creative and marketing team through a brand overhaul and built and trained a crew of 12+ volunteer videographers."
+      ],
+      [
+        "Own the full portfolio: print, catalogs, tradeshows, ads, email, social, web, video",
+        "Across two B2B SaaS brands: social on 6 platforms, email, print and digital ads, web, sales collateral, tradeshows and an international customer conference."
+      ],
+      [
+        "Build intake, review and workflows that balance quality and speed",
+        "Self-serve templates and a four-part training program let colleagues make their own one-pagers and slides. Most come back 95–100% done on the first pass, so my time goes to direction and review."
+      ],
+      [
+        "Bring AI into the creative workflow, with guardrails",
+        "Ad sets went from ~2 days to 1–2 hours and email output tripled in a quarter of the time. The rules stay firm: no invented stats or quotes, and a person reviews before anything ships."
+      ],
+      [
+        "Direct video and motion",
+        "I created, shot, edited and produced a 12-episode video podcast and recorded 12 live product webinars with our product manager."
+      ]
+    ]
+  },
+  "samplesIntro": {
+    "kicker": "Samples",
+    "title": "One brand, *every touchpoint*.",
+    "intro": "Four pieces from one system: the brand as guidelines anyone can follow, one campaign idea cut for teachers, district leaders and professional learning, the emails that carry it, and the page they land on. Photos are AI-generated concepts; real campaigns would use Wilson's own classroom photography."
+  },
+  "samples": [
+    {
+      "kind": "brandsheet",
+      "title": "Brand guidelines, at a glance",
+      "why": "My read of Wilson's public brand from wilsonlanguage.com, written as rules a designer, a partner agency and a product-line team can all follow. The real version would live with the templates and the asset library, so the corporate brand and each program line (Fundations, Just Words, Wilson Reading System) flex from one source.",
+      "colors": [
+        {
+          "name": "Wilson Blue",
+          "hex": "#003DA5",
+          "use": "headlines, buttons, logo"
+        },
+        {
+          "name": "Bright Blue",
+          "hex": "#0C66FF",
+          "use": "bands, links, highlights"
+        },
+        {
+          "name": "Navy",
+          "hex": "#001A51",
+          "use": "dark sections, type"
+        },
+        {
+          "name": "Sky",
+          "hex": "#AFE0FC",
+          "use": "soft sections, tags"
+        },
+        {
+          "name": "Mint",
+          "hex": "#91F8CB",
+          "use": "accent, frames"
+        },
+        {
+          "name": "Sunshine",
+          "hex": "#FEBC11",
+          "use": "photo frames, the book in the W"
+        }
+      ],
+      "type": [
+        {
+          "role": "Headline (Atkinson Hyperlegible)",
+          "cls": "t-head",
+          "sample": "Delivering literacy *for all*.",
+          "note": "Bold, sentence case, Wilson Blue. Designed for legibility, which suits a literacy brand."
+        },
+        {
+          "role": "Text (Lexend)",
+          "cls": "t-body",
+          "sample": "Grounded in the science of reading since 1985.",
+          "note": "Light weight, generous size and spacing. Plain words educators use."
+        }
+      ],
+      "keep": [
+        "Real classrooms and real educators, photographed with consent",
+        "Photos in rounded frames with a thick colored border",
+        "One message per piece, backed by evidence Wilson has published",
+        "WCAG AA contrast on every color pair, checked in the template"
+      ],
+      "avoid": [
+        "Staged stock kids grinning at the camera",
+        "A student outcome figure without its source and district",
+        "Yellow or mint text on white (fails contrast)",
+        "A program logo restyled outside its product-line rules"
+      ]
+    },
+    {
+      "kind": "adset",
+      "title": "One idea, three audiences",
+      "why": "One campaign idea, “Literacy for all, built to last,” cut for the classroom teacher, the district leader and the professional-learning buyer. Same frames, same blue, same voice; a different job for each. Tap each to compare.",
+      "domain": "wilsonlanguage.com",
+      "platform": "Facebook and LinkedIn, 1:1. The same template resizes to 4:5, 9:16, display and the tradeshow screen.",
+      "variants": [
+        {
+          "label": "Cut A · Teachers",
+          "hook": "Structured Literacy that makes every lesson clear, for you and for your students.",
+          "headline": "Literacy for all starts at this table",
+          "cta": "Explore our programs",
+          "image": "wilson-ad-a",
+          "why": "Leads with the teacher's moment, not the product. No outcome figures. The photo frame and border color follow the brand's frame rules.",
+          "creative": {
+            "bg": "#003DA5",
+            "pos": "tl",
+            "width": 88,
+            "title": "Literacy for all starts\nat *this table*.",
+            "cta": "Explore our programs",
+            "logo": "bl",
+            "windows": [
+              {
+                "img": "self",
+                "x": 44,
+                "y": 42,
+                "w": 50
+              }
+            ]
+          }
+        },
+        {
+          "label": "Cut B · District leaders",
+          "hook": "Know which students need support, and see it working, across every school.",
+          "headline": "Know who needs support, sooner",
+          "cta": "See our approach",
+          "image": "wilson-ad-b",
+          "why": "Written for the administrator who buys. If it carries a result, it uses one Wilson has published, with the district and the source attached, and a person checks it before it runs.",
+          "creative": {
+            "bg": "#0C66FF",
+            "pos": "tl",
+            "width": 88,
+            "title": "Know who needs\nsupport, *sooner*.",
+            "cta": "See our approach",
+            "logo": "bl",
+            "windows": [
+              {
+                "img": "self",
+                "x": 44,
+                "y": 42,
+                "w": 50
+              }
+            ]
+          }
+        },
+        {
+          "label": "Cut C · Professional learning",
+          "hook": "The training and support educators need to teach Structured Literacy well.",
+          "headline": "Training that helps teachers teach it well",
+          "cta": "Explore training",
+          "image": "wilson-ad-c",
+          "why": "Built on Wilson's own pillar language: training and support so educators can teach it well. Tests whether the support story beats the program story for PD budgets.",
+          "creative": {
+            "bg": "#001A51",
+            "pos": "tl",
+            "width": 88,
+            "title": "Training that helps\nteachers *teach well*.",
+            "cta": "Explore training",
+            "logo": "bl",
+            "windows": [
+              {
+                "img": "self",
+                "x": 44,
+                "y": 42,
+                "w": 50
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "kind": "emails",
+      "title": "Email: the same idea, in the inbox",
+      "why": "Three emails from one template system, each with one job. Headlines stay live text under the image, the way real email should, so they read with images off and with screen readers.",
+      "items": [
+        {
+          "label": "1 · Webinar invite",
+          "subject": "Live session: bringing Structured Literacy to every tier",
+          "preheader": "45 minutes, practical, with time for your questions.",
+          "headline": "Bring it to *every tier*.",
+          "body": "Join our literacy specialists for a practical session on planning, teacher learning and classroom support, with examples you can use next week.",
+          "cta": "Save my seat",
+          "image": "wilson-ad-c",
+          "why": "The invite leads with what the educator gets, not the speaker list. One button."
+        },
+        {
+          "label": "2 · Program spotlight",
+          "subject": "What a Fundations lesson looks like",
+          "preheader": "A quick look inside the classroom.",
+          "headline": "Inside a *Fundations* lesson.",
+          "body": "See how a lesson moves from sounds to words to reading, and how teachers are supported at each step.",
+          "cta": "Watch the walkthrough",
+          "image": "wilson-ad-a",
+          "why": "A product email that shows the classroom. Program naming follows the product-line rules in the guidelines."
+        },
+        {
+          "label": "3 · Leader follow-up",
+          "subject": "Your district's next step in literacy",
+          "preheader": "A short guide for planning the year ahead.",
+          "headline": "Plan the year *with confidence*.",
+          "body": "A short planning guide for district leaders: where to start, what support looks like, and how to measure progress.",
+          "cta": "Get the guide",
+          "image": "",
+          "why": "Text-led, for busy administrators. Any outcome figure added later needs its source and district attached."
+        }
+      ]
+    },
+    {
+      "kind": "landing",
+      "title": "Landing page: the ad's promise, kept",
+      "why": "Whoever taps Cut B lands on the same words in the same frames. It's built as a WordPress template, accessible by default, so marketing ops can launch a version per audience without a new design.",
+      "url": "wilsonlanguage.com/district-leaders",
+      "nav": "Programs  ·  Contact us",
+      "images": [
+        "wilson-ad-a",
+        "wilson-ad-b",
+        "wilson-ad-c"
+      ],
+      "headline": "Know who needs support, *sooner*.",
+      "sub": "A multi-tiered system of Structured Literacy, with the training and support your educators need.",
+      "field": "Work email",
+      "cta": "Talk to a literacy specialist",
+      "proof": "Evidence and success stories as published by Wilson",
+      "match": "Matches Cut B word for word. Cuts A and C each get their own headline on the same template."
+    }
+  ],
+  "measure": {
+    "kicker": "The system",
+    "title": "How I'd keep it *consistent at scale*.",
+    "intro": "The posting asks for intake, prioritization and review workflows that balance quality and speed. Here's the loop I'd run with the VP of Marketing and the team.",
+    "loop": [
+      "Intake form + clear brief",
+      "Prioritize against the calendar",
+      "Build from templates",
+      "Brand and accessibility review",
+      "Ship + file in the asset library",
+      "Read results, update the guidelines"
+    ],
+    "metrics": [
+      [
+        "On-time delivery",
+        "Share of requests shipped by the agreed date"
+      ],
+      [
+        "First-pass approval",
+        "Work approved without a major revision"
+      ],
+      [
+        "Template use",
+        "Requests built from templates vs. from scratch"
+      ],
+      [
+        "Accessibility",
+        "Pieces passing WCAG AA checks before launch"
+      ],
+      [
+        "Campaign results",
+        "Clicks, registrations and demo requests, by audience"
+      ],
+      [
+        "Team growth",
+        "Skills each designer adds each quarter"
+      ]
+    ],
+    "note": "Targets get set with the VP of Marketing in the first 30 days, from Wilson's own baselines. These are what I'd track, not promised results."
+  },
+  "gaps": {
+    "kicker": "Honest gaps",
+    "title": "Where I *fall short*.",
+    "intro": "The posting is specific, so I'll be too. Here's where my experience is lighter than the list, and how I'd close each gap.",
+    "cols": [
+      "You asked for",
+      "Where I am today",
+      "How I'd close it"
+    ],
+    "rows": [
+      [
+        "3+ years managing designers or creative teams",
+        "I led a two-person creative and marketing team at Apptricity and trained 12+ volunteer videographers. I haven't managed a design team for three years.",
+        "Start with one-on-ones and a skills map, then a growth plan for each designer, with weekly critique."
+      ],
+      [
+        "K-12 education publishing or ed tech",
+        "None. My buyers have been B2B software buyers, including government.",
+        "Learn the educator and district buyer first: sit in on trainings, read the evidence base, build a claims list with Product Marketing."
+      ],
+      [
+        "Accessibility standards (WCAG)",
+        "I check contrast and legibility by eye; I haven't run a formal WCAG program.",
+        "Build WCAG AA checks into the templates and the review step, with web and marketing ops."
+      ],
+      [
+        "Motion graphics",
+        "I edit video in Premiere Pro and produced a 12-episode podcast. Motion graphics are new to me.",
+        "Template-based motion for social and product demos first, with a freelancer for complex animation."
+      ]
+    ]
+  },
+  "plan": {
+    "kicker": "30 · 60 · 90",
+    "title": "My first *90 days*.",
+    "intro": "Listen first, organize second, scale third. Tap a phase to see the steps.",
+    "phases": [
+      {
+        "days": "30",
+        "title": "Listen and audit",
+        "goal": "Learn the brand, the buyers and the team before changing anything.",
+        "items": [
+          "One-on-ones with every designer and creative on the team",
+          "Meet Product Marketing, Demand Gen, Sales, Customer Success and web",
+          "Audit the brand across corporate and every program line",
+          "Map how requests come in and where they stall"
+        ]
+      },
+      {
+        "days": "60",
+        "title": "Set the system",
+        "goal": "Guidelines, templates and intake that the whole company can use.",
+        "items": [
+          "Brand guidelines refresh, with product-line rules",
+          "Templates for the most-requested assets, accessible by default",
+          "One intake form and a weekly prioritization",
+          "Asset library cleanup with naming rules"
+        ]
+      },
+      {
+        "days": "90",
+        "title": "Scale and grow",
+        "goal": "Ship a campaign through the new system and grow the team.",
+        "items": [
+          "One integrated campaign across print, web, email, social and events",
+          "AI-assisted workflow for resizes and variants, with human review",
+          "Freelancer and agency roster with clear briefs",
+          "Growth plan for each person on the team"
+        ]
+      }
+    ]
+  },
+  "ai": {
+    "kicker": "AI with guardrails",
+    "title": "Where AI helps, and where *craft decides*.",
+    "intro": "The posting asks to bring AI into the workflow responsibly, with clear guardrails for brand and quality. Here's my split.",
+    "helpsTitle": "Where AI helps",
+    "helps": [
+      "Resizes and format variants from an approved design",
+      "First drafts of email and social copy from approved messaging",
+      "Alt text, captions and file naming",
+      "Checking work against the brand rules before review"
+    ],
+    "craftTitle": "Where craft decides",
+    "craft": [
+      "The idea, the headline and the story",
+      "Every claim about students and outcomes",
+      "Photography of real classrooms and educators",
+      "Final approval on anything that ships"
+    ]
+  },
+  "proof": {
+    "kicker": "Proof",
+    "title": "What this looks like *in practice*.",
+    "intro": "I create all of our ad creative. Here's one real head-to-head test from that work, then the before-and-after results from the systems behind it. Toggle to compare.",
+    "rows": [
+      5,
+      2,
+      3,
+      0,
+      7
+    ]
+  },
+  "test": {
+    "title": "One ad test, *start to finish*.",
+    "meta": "Record360 · Meta · EMEA lookalike audience · Nov 18 – Dec 11, 2026 · same ad set, so the creative was the only variable",
+    "role": "I made both ads with our product manager. Our growth marketing manager ran the media. Results pulled from Meta Ads.",
+    "ads": [
+      {
+        "img": "r360-test-winner",
+        "tag": "Winner",
+        "name": "“Missed damage costs you.”",
+        "angle": "Cost of a miss · “See it in action” CTA",
+        "stats": [
+          [
+            "Leads",
+            "27"
+          ],
+          [
+            "Click-through",
+            "1.86%"
+          ],
+          [
+            "Budget share",
+            "89%"
+          ]
+        ]
+      },
+      {
+        "img": "r360-test-under",
+        "tag": "Underperformed",
+        "name": "“The chip your inspector missed.”",
+        "angle": "Human oversight · “Get a demo” CTA",
+        "stats": [
+          [
+            "Leads",
+            "0"
+          ],
+          [
+            "Click-through",
+            "1.58%"
+          ],
+          [
+            "Budget share",
+            "11%"
+          ]
+        ]
+      }
+    ],
+    "spendNote": "The winner received about 8× the budget as the test ran, so read the other ad's zero as a clear signal, not a final verdict. Both got clicks; only the cost-of-a-miss message turned them into leads.",
+    "accountTitle": "Across the Record360 account, after this campaign launched",
+    "account": [
+      [
+        "Leads per day",
+        "",
+        "2.3×",
+        "vs. the 6 days before launch"
+      ],
+      [
+        "Average cost per lead",
+        "",
+        "−48%",
+        "vs. the 6 days before launch"
+      ],
+      [
+        "Blended click-through",
+        "3.78%",
+        "2.98%",
+        "dipped as spend moved to broader placements"
+      ]
+    ],
+    "next": "What I'd test next: the two ads changed both the message and the CTA, so the test can't say which one did the work. The next round keeps the oversight message and swaps in “See it in action” to isolate it. That's the habit I'd bring to Wilson's campaigns: read the result, name what it can't tell you, and feed it into the next brief."
+  },
+  "cta": {
+    "kicker": "Next step",
+    "title": "Let's *talk it through*.",
+    "text": "This is a sketch from the outside. I'd love to hear how the team works today and where the brand needs the most help.",
+    "email": "bensantiagophotography@gmail.com",
+    "subject": "Wilson Creative Director: let's talk",
+    "linkedin": "linkedin.com/in/ben-santiago",
+    "who": "Creative Lead · Brand Systems · Fort Worth, TX"
+  },
+  "disclaimer": "Concept work by Ben Santiago to show how I'd approach the Creative Director role. Not affiliated with or endorsed by Wilson Language Training. Brand elements are my read of wilsonlanguage.com; program names belong to Wilson. Photos are AI-generated concepts, not real classrooms; no outcome figures are used.",
+  "imagePrompts": {
+    "wilson-ad-a": "Warm, natural documentary photograph in a real US public elementary school classroom, soft window daylight, candid and unposed, not stock. A teacher in her thirties sits at a small-group kidney table guiding a lesson with letter tiles and a reading workbook; two young students are seen only from behind and out of focus in the foreground. Focus on the teacher's attentive face and hands. Bright, hopeful, everyday. No legible text, no logos, no brand names.",
+    "wilson-ad-b": "Warm, natural documentary photograph in a US public school district office, soft window daylight, candid and unposed, not stock. A district literacy coordinator in his fifties and an elementary school principal in her forties sit at a table reviewing printed student reading progress charts and a laptop, talking with real engagement. Real skin texture, everyday business-casual clothes. No legible text or numbers, no logos, no brand names.",
+    "wilson-ad-c": "Warm, natural documentary photograph of a teacher professional learning workshop in a school library after hours, soft daylight, candid and unposed, not stock. A facilitator in her forties leans in to help a small group of diverse adult teachers working through a training binder together, one teacher smiling as something clicks. Adults only. Real skin texture, everyday clothes. No legible text, no logos, no brand names."
+  }
+}

@@ -1,0 +1,211 @@
+{
+  "title": "Homepage - Wilson Language Training",
+  "backgroundsByArea": [
+    {
+      "value": "#0C66FF",
+      "weight": 2539823
+    },
+    {
+      "value": "#003DA5",
+      "weight": 2374024
+    },
+    {
+      "value": "#FFFFFF",
+      "weight": 1512548
+    },
+    {
+      "value": "#AFE0FC",
+      "weight": 1195371
+    },
+    {
+      "value": "#91F8CB",
+      "weight": 153822
+    },
+    {
+      "value": "#E4FDF2",
+      "weight": 153822
+    },
+    {
+      "value": "#E8F5FE",
+      "weight": 153813
+    },
+    {
+      "value": "#FEE367",
+      "weight": 153813
+    },
+    {
+      "value": "#FFF7D6",
+      "weight": 153813
+    },
+    {
+      "value": "#F1BE48",
+      "weight": 3722
+    }
+  ],
+  "textColors": [
+    {
+      "value": "#FFFFFF",
+      "weight": 87
+    },
+    {
+      "value": "#001A51",
+      "weight": 11
+    },
+    {
+      "value": "#1D1C1D",
+      "weight": 6
+    },
+    {
+      "value": "#002B79",
+      "weight": 6
+    },
+    {
+      "value": "#003DA5",
+      "weight": 4
+    },
+    {
+      "value": "#5EA3FE",
+      "weight": 1
+    },
+    {
+      "value": "#48D7AE",
+      "weight": 1
+    },
+    {
+      "value": "#F4BE47",
+      "weight": 1
+    }
+  ],
+  "fontsByUse": [
+    {
+      "value": "Lexend",
+      "weight": 97
+    },
+    {
+      "value": "Atkinson Hyperlegible",
+      "weight": 20
+    }
+  ],
+  "typeRoles": {
+    "button": {
+      "font": "Lexend",
+      "weight": "600",
+      "size": "13px",
+      "color": "#001A51",
+      "bg": null
+    },
+    "a": {
+      "font": "Lexend",
+      "weight": "500",
+      "size": "16px",
+      "color": "#FFFFFF",
+      "bg": null
+    },
+    "h1": {
+      "font": "Atkinson Hyperlegible",
+      "weight": "700",
+      "size": "39.8768px",
+      "color": "#003DA5",
+      "bg": null
+    },
+    "p": {
+      "font": "Lexend",
+      "weight": "300",
+      "size": "18px",
+      "color": "#1D1C1D",
+      "bg": null
+    },
+    "other": {
+      "font": "Lexend",
+      "weight": "500",
+      "size": "13px",
+      "color": "#1D1C1D",
+      "bg": null
+    },
+    "h2": {
+      "font": "Atkinson Hyperlegible",
+      "weight": "700",
+      "size": "26.7904px",
+      "color": "#003DA5",
+      "bg": null
+    }
+  },
+  "cssVariables": {
+    "--wlt-rt-success-stories-bg": "#003da5",
+    "--wlt-rt-success-stories-fg": "#1d1c1d",
+    "--wlt-rt-articles-bg": "#00b690",
+    "--wlt-rt-articles-fg": "#1d1c1d",
+    "--wlt-rt-research-evidence-bg": "#febc11",
+    "--wlt-rt-research-evidence-fg": "#1d1c1d",
+    "--wlt-rt-webinars-bg": "#0c66ff",
+    "--wlt-rt-webinars-fg": "#ffffff",
+    "--wlt-rt-white-papers-bg": "#001a51",
+    "--wlt-rt-white-papers-fg": "#ffffff",
+    "--wlt-rt-videos-bg": "#91f8cb",
+    "--wlt-rt-videos-fg": "#002b79",
+    "--wlt-rt-program-overviews-bg": "#fee367",
+    "--wlt-rt-program-overviews-fg": "#002b79",
+    "--wlt-rt-product-samples-bg": "#afe0fc",
+    "--wlt-rt-product-samples-fg": "#002b79",
+    "--wlt-rl-card-bg": "#ffffff",
+    "--wlt-rl-card-mark": "#eef2f7",
+    "--wlt-rl-card-edge": "#d3dcec",
+    "--wlt-rl-card-ink": "#003da5",
+    "--wlt-rt-success-stories-ground": "#bdcde8",
+    "--wlt-rt-success-stories-watermark": "#b5c7e5",
+    "--wlt-rt-success-stories-edge": "#003da5",
+    "--wlt-rt-success-stories-ink": "#002b79",
+    "--wlt-rt-webinars-ground": "#ebf7fe",
+    "--wlt-rt-webinars-watermark": "#ddf2fe",
+    "--wlt-rt-webinars-edge": "#afe0fc",
+    "--wlt-rt-webinars-ink": "#002b79",
+    "--wlt-rt-articles-ground": "#defdef",
+    "--wlt-rt-articles-watermark": "#c6fbe4",
+    "--wlt-rt-articles-edge": "#91f8cb",
+    "--wlt-rt-articles-ink": "#003929",
+    "--wlt-rt-research-evidence-ground": "#ccefe9",
+    "--wlt-rt-research-evidence-watermark": "#bdebe2",
+    "--wlt-rt-research-evidence-edge": "#00b690",
+    "--wlt-rt-research-evidence-ink": "#003929",
+    "--wlt-rt-program-overviews-ground": "#fff2cf",
+    "--wlt-rt-program-overviews-watermark": "#ffebb8",
+    "--wlt-rt-program-overviews-edge": "#febc11",
+    "--wlt-rt-program-overviews-ink": "#3d3001",
+    "--wlt-rt-product-samples-ground": "#fffadd",
+    "--wlt-rt-product-samples-watermark": "#fff4bc",
+    "--wlt-rt-product-samples-edge": "#fee367",
+    "--wlt-rt-product-samples-ink": "#3d3001",
+    "--wlt-rt-white-papers-ground": "#e7ecf7",
+    "--wlt-rt-white-papers-watermark": "#dee6f7",
+    "--wlt-rt-white-papers-edge": "#0c66ff",
+    "--wlt-rt-white-papers-ink": "#002b79",
+    "--white": "#fff",
+    "--grey-50": "#f9fafb",
+    "--grey-100": "#f3f4f6",
+    "--grey-200": "#e5e7eb",
+    "--grey-300": "#d1d5db",
+    "--grey-400": "#9ca3af",
+    "--grey-450": "#787e8b",
+    "--grey-500": "#6b7280",
+    "--grey-600": "#4b5563",
+    "--grey-700": "#374151",
+    "--grey-800": "#1f2937",
+    "--grey-900": "#111827"
+  },
+  "loadedFontFaces": [
+    "Atkinson Hyperlegible 400 unloaded",
+    "Atkinson Hyperlegible 700 unloaded",
+    "Atkinson Hyperlegible 400 loaded",
+    "Atkinson Hyperlegible 700 loaded",
+    "Kalam 300 unloaded",
+    "Kalam 400 unloaded",
+    "Kalam 700 unloaded",
+    "Lexend 100 900 unloaded",
+    "Lexend 100 900 loaded"
+  ],
+  "logo": [
+    "https://www.wilsonlanguage.com/wp-content/uploads/2025/09/wlt-logo.svg"
+  ],
+  "url": "https://www.wilsonlanguage.com/",
+  "capturedAt": "2026-12-16T20:15:22.272Z"
+}

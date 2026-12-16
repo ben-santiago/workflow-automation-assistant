@@ -44,7 +44,7 @@ const fs = require('fs'), path = require('path');
       const el = document.querySelector(`.img.cr[data-id="${id}"]`).cloneNode(true);
       const r = document.querySelector(`.img.cr[data-id="${id}"]`).getBoundingClientRect();
       const h = r.width ? Math.round(size * r.height / r.width) : size;
-      el.style.cssText = `width:${size}px;height:${h}px;margin:0;border-radius:0;aspect-ratio:auto`;
+      el.style.cssText += `;width:${size}px;height:${h}px;margin:0;border-radius:0;aspect-ratio:auto`;
       document.body.innerHTML = '';
       document.body.style.cssText = 'margin:0;background:#fff';
       document.body.appendChild(el);

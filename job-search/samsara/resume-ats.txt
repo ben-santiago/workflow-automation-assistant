@@ -1,0 +1,65 @@
+BEN SANTIAGO
+Creative Lead | AI-Native Creative Workflows | Brand Systems
+Fort Worth, TX | bensantiagophotography@gmail.com | 860-830-4013 | linkedin.com/in/ben-santiago
+Portfolio for this role: https://claude.ai/artifact/ADjVjPC6guQFfo2gCw6uhE
+
+SUMMARY
+I'm a creative lead who builds agentic creative workflows, not just prompts. Over the past year I turned two B2B SaaS brands into a machine-readable brand system in Claude Code, then built the AI pipelines, templates and guardrails that produce on-brand work from it. Ad sets went from about 2 days to 1–2 hours, email output tripled in a quarter of the time, and colleagues hand in work that's 95–100% done. I'm hands-on in design, copy, photo and video, and a person reviews everything before it ships.
+
+SELECTED IMPACT (conservative estimates)
+- 85%+ less time per Record360 ad set: from ~2 days to 1–2 hours
+- 3× the email output in ¼ of the time: from about 10 emails a month (~40 hrs) to 30 a month (~10 hrs)
+- 48% lower Record360 cost per lead, with 2.3× the leads per day, after my 360AI ad campaign launched
+- 15 min per mascot post with a consistent AI character system, down from 2–3 hours
+
+EXPERIENCE
+
+Creative Lead
+Point of Rental Software (Point of Rental and Record360) | Jun 2025 – Present
+- Built a machine-readable brand design system in Claude Code, version-controlled in GitHub, with artifacts tied to it, so people and AI tools both start from the brand's rules instead of a blank page.
+- Built an email production system (a Claude Project feeding ActiveCampaign) with tokenized HTML templates and a voice-and-messaging knowledge base. Copy has to be approved before any HTML is generated. Output went from about 10 emails a month to 30, in a quarter of the time.
+- Cut Record360 ad set production from ~2 days to 1–2 hours, and social carousels from 45+ minutes each to 50–70 in a ~20-minute session.
+- Created a consistent AI mascot character system in Magnific for Rental Intelligence Suite social, cutting each post from 2–3 hours to about 15 minutes.
+- Create all paid ad creative. In one 360AI Meta test with our growth marketing manager, my winning concept drove 27 leads to 0; after launch, cost per lead fell 48% with 2.3× the leads per day.
+- Used a Salesforce MCP connection to handle IC26 conference data and badges, cutting the work from several weeks to 1–2 days.
+- Made creative self-serve: template builders and a four-part training program let colleagues produce near-final one-pagers and conference slides. Most come back 95–100% done on the first pass.
+- Enforce AI guardrails: no invented stats or quotes, approved copy is never regenerated, and a person reviews before anything ships.
+
+Marketing & Sales Operations Manager
+Apptricity (enterprise supply chain SaaS, Irving, TX) | Aug 2018 – Apr 2019 · May 2022 – May 2024
+- Led a two-person creative and marketing team through a brand overhaul. We redesigned the commercial and government websites, the email program, the sales deck and the sales demo, and the trade show presence. That repositioned Apptricity as a trusted SaaS vendor for commercial and government buyers.
+- Created the visual mockups that guided the UI team's redesign of the core software, for six months until a dedicated designer was hired.
+- Rebuilt lead generation on a minimal budget. I took over Salesforce, HubSpot and ZoomInfo and added Software Advice and Quartz Network partnerships. That produced 100+ legitimate B2B leads in 2023, replacing lead reports full of spam and personal email addresses.
+- Built industry-specific HubSpot drip campaigns and automated workflows, then took on leading the sales team as well.
+- Launched the brand's video presence. I created, shot, edited and produced the Supply Change video podcast (12 episodes in 6 months) and recorded 12 live product webinars with the product manager.
+
+Graphic Designer
+Point of Rental Software | Jul 2019 – May 2022
+- Global content creator for tradeshows, advertising and sales collateral. Planned design strategy with the marketing team in Asana.
+
+COO (1-year contract)
+Torch Runner Books | May 2024 – May 2025
+- Launched the imprint's website, newsletter and blog. A lead-magnet summit I ran (interviews, ads and funnel) doubled the email list.
+
+Live Broadcast Coordinator
+The Creek Church | Jan 2021 – May 2022
+- Built and trained a team of 12+ volunteer videographers, most with little or no prior experience.
+
+SKILLS & TOOLS
+AI creative systems: Claude (Code, Projects, artifacts, skills, MCP connectors), Magnific / Nano Banana, prompt and character libraries, HTML/CSS templates, GitHub
+Design and production: Adobe Illustrator, Photoshop, InDesign, Premiere Pro, Figma, Canva, photography, video production and editing, print
+Marketing ops: HubSpot, Salesforce, ActiveCampaign, ZoomInfo, WordPress / Elementor, Stripo, Asana
+
+EDUCATION
+M.A., Practical Theology | Oral Roberts University
+B.A., Evangelism & Outreach | Oral Roberts University
+
+AI CREATIVE SYSTEMS: SELECTED RESULTS (conservative estimates)
+- Slide decks: ~1 day of design, 2–3 day turnaround to ~4 min from outline (90%+ less time)
+- One-pagers: 1–3 hrs each to ~10 min with review (80%+ less time)
+- Marketing emails: ~½ day each; 10/month to Minutes each; up to 30/month (3× output, ~90% less time)
+- Social carousels: 45+ min each to 50–70 in ~20 min (95%+ less time)
+- Social posts: ~40 min each to 50–70 in ~40 min (95%+ less time)
+- Record360 ad sets: ~2 days per set to 1–2 hrs (85%+ less time)
+- Print ad resizing: 1–3 hrs to ~5 min (automated) (90%+ less time)
+- Conference data and badges (IC26): Several weeks to 1–2 days (Salesforce MCP) (~80% less time)

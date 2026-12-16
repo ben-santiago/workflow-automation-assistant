@@ -23,7 +23,8 @@ const hi = s => esc(s).replace(/\*(.+?)\*/g, '<span class="hl">$1</span>');
 
 // Fonts: copy only the files this brand uses.
 const faces = [];
-for (const role of ['head', 'body']) {
+for (const role of ['head', 'body', 'mono']) {
+  if (!B.fonts[role]) continue;
   for (const f of B.fonts[role].files) {
     fs.copyFileSync(path.join(__dirname, 'sample/fonts', f.file), path.join(out, 'fonts', f.file));
     faces.push(`@font-face{font-family:"${B.fonts[role].family}";src:url(fonts/${f.file}) format("woff2");font-weight:${f.weight};font-style:${f.style || 'normal'};font-display:swap}`);
@@ -455,6 +456,7 @@ footer p{opacity:.6;max-width:820px;border-top:1px solid color-mix(in srgb,var(-
   .proof-row{grid-template-columns:1fr}.sig nav a:not(.talk){display:none}
   .lp-imgs .img{width:90px}
 }
+${B.css || ''}
 </style></head><body>
 <header class="sig"><div class="wrap"><span><b>Ben Santiago</b><span class="sigtxt"> · ${esc(d.signature)}</span></span>
 <nav><a href="#samples">Samples</a><a href="#measure">Measurement</a><a href="#plan">90 days</a><a class="talk" href="#talk">Let's talk</a></nav></div></header>

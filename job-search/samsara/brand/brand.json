@@ -1,0 +1,214 @@
+{
+  "title": "Samsara | The Connected Operations Platform",
+  "backgroundsByArea": [
+    {
+      "value": "#1C1917",
+      "weight": 5497875
+    },
+    {
+      "value": "#403D37",
+      "weight": 1854090
+    },
+    {
+      "value": "#F5F4F1",
+      "weight": 1668567
+    },
+    {
+      "value": "#221F1B",
+      "weight": 1095030
+    },
+    {
+      "value": "#E0DDD5",
+      "weight": 450000
+    },
+    {
+      "value": "#FFFFFF",
+      "weight": 440308
+    },
+    {
+      "value": "#FEAE0F",
+      "weight": 134580
+    }
+  ],
+  "textColors": [
+    {
+      "value": "#FFFFFF",
+      "weight": 121
+    },
+    {
+      "value": "#1C1917",
+      "weight": 67
+    },
+    {
+      "value": "#403D37",
+      "weight": 1
+    },
+    {
+      "value": "#9C9890",
+      "weight": 1
+    }
+  ],
+  "fontsByUse": [
+    {
+      "value": "FK Grotesk",
+      "weight": 168
+    },
+    {
+      "value": "FK Grotesk Mono",
+      "weight": 19
+    },
+    {
+      "value": "Samsara Sans",
+      "weight": 2
+    },
+    {
+      "value": "Samsara Script",
+      "weight": 1
+    }
+  ],
+  "typeRoles": {
+    "a": {
+      "font": "FK Grotesk",
+      "weight": "600",
+      "size": "16px",
+      "color": "#403D37",
+      "bg": "#FFFFFF"
+    },
+    "button": {
+      "font": "FK Grotesk",
+      "weight": "700",
+      "size": "14px",
+      "color": "#1C1917",
+      "bg": null
+    },
+    "h1": {
+      "font": "Samsara Sans",
+      "weight": "700",
+      "size": "72px",
+      "color": "#FFFFFF",
+      "bg": null
+    },
+    "p": {
+      "font": "FK Grotesk",
+      "weight": "500",
+      "size": "24px",
+      "color": "#FFFFFF",
+      "bg": null
+    },
+    "other": {
+      "font": "FK Grotesk",
+      "weight": "700",
+      "size": "32px",
+      "color": "#FFFFFF",
+      "bg": null
+    },
+    "h2": {
+      "font": "FK Grotesk",
+      "weight": "700",
+      "size": "52px",
+      "color": "#1C1917",
+      "bg": null
+    }
+  },
+  "cssVariables": {
+    "--sm-background-base": "#fff",
+    "--sm-background-base-rgb": "255 255 255",
+    "--sm-background-default": "#e0ddd5",
+    "--sm-background-default-rgb": "224 221 213",
+    "--sm-background-faint": "#f5f4f1",
+    "--sm-background-faint-rgb": "245 244 241",
+    "--sm-background-inverse": "#1c1917",
+    "--sm-background-inverse-rgb": "28 25 23",
+    "--sm-background-loud": "#feae0f",
+    "--sm-background-loud-rgb": "254 174 15",
+    "--sm-background-muted": "#eae8e3",
+    "--sm-background-muted-rgb": "234 232 227",
+    "--sm-border-default": "#1c1917",
+    "--sm-border-default-rgb": "28 25 23",
+    "--sm-border-faint": "#eae8e3",
+    "--sm-border-faint-rgb": "234 232 227",
+    "--sm-border-inverse": "#fff",
+    "--sm-border-inverse-rgb": "255 255 255",
+    "--sm-border-loud": "#feae0f",
+    "--sm-border-loud-rgb": "254 174 15",
+    "--sm-border-muted": "#9c9890",
+    "--sm-border-muted-rgb": "156 152 144",
+    "--sm-color-blue-200": "#95baea",
+    "--sm-color-blue-200-rgb": "149 186 234",
+    "--sm-color-blue-50": "#d4e3f6",
+    "--sm-color-blue-50-rgb": "212 227 246",
+    "--sm-color-blue-500": "#2a75d4",
+    "--sm-color-blue-500-rgb": "42 117 212",
+    "--sm-color-blue-700": "#194c8f",
+    "--sm-color-blue-700-rgb": "25 76 143",
+    "--sm-color-blue-900": "#0c2648",
+    "--sm-color-blue-900-rgb": "12 38 72",
+    "--sm-color-brand-500": "#feae0f",
+    "--sm-color-brand-500-rgb": "254 174 15",
+    "--sm-color-emerald-200": "#80dbb2",
+    "--sm-color-emerald-200-rgb": "128 219 178",
+    "--sm-color-emerald-50": "#ccf0e0",
+    "--sm-color-emerald-50-rgb": "204 240 224",
+    "--sm-color-emerald-500": "#01b665",
+    "--sm-color-emerald-500-rgb": "1 182 101",
+    "--sm-color-emerald-700": "#01703e",
+    "--sm-color-emerald-700-rgb": "1 112 62",
+    "--sm-color-emerald-900": "#013d21",
+    "--sm-color-emerald-900-rgb": "1 61 33",
+    "--sm-color-gold-200": "#fcea70",
+    "--sm-color-gold-200-rgb": "252 234 112",
+    "--sm-color-gold-50": "#fffad8",
+    "--sm-color-gold-50-rgb": "255 250 216",
+    "--sm-color-gold-500": "#f0bc00",
+    "--sm-color-gold-500-rgb": "240 188 0",
+    "--sm-color-gold-700": "#8c6400",
+    "--sm-color-gold-700-rgb": "140 100 0",
+    "--sm-color-gold-900": "#3c2a00",
+    "--sm-color-gold-900-rgb": "60 42 0",
+    "--sm-color-gray-100": "#eae8e3",
+    "--sm-color-gray-100-rgb": "234 232 227",
+    "--sm-color-gray-200": "#e0ddd5",
+    "--sm-color-gray-200-rgb": "224 221 213",
+    "--sm-color-gray-25": "#fbfbf8",
+    "--sm-color-gray-25-rgb": "251 251 248"
+  },
+  "loadedFontFaces": [
+    "Samsara Sans Fallback 700 unloaded",
+    "FK Grotesk Fallback 100 unloaded",
+    "FK Grotesk Fallback 300 unloaded",
+    "FK Grotesk Fallback 400 unloaded",
+    "FK Grotesk Fallback 500 unloaded",
+    "FK Grotesk Fallback 700 unloaded",
+    "FK Grotesk Fallback 900 unloaded",
+    "Samsara Sans Fallback Android 700 unloaded",
+    "FK Grotesk Fallback Android 100 unloaded",
+    "FK Grotesk Fallback Android 300 unloaded",
+    "FK Grotesk Fallback Android 400 unloaded",
+    "FK Grotesk Fallback Android 500 unloaded",
+    "FK Grotesk Fallback Android 700 unloaded",
+    "FK Grotesk Fallback Android 900 unloaded",
+    "FK Grotesk 100 unloaded",
+    "FK Grotesk 300 unloaded",
+    "FK Grotesk 400 loaded",
+    "FK Grotesk 400 unloaded",
+    "FK Grotesk 500 loaded",
+    "FK Grotesk 500 unloaded",
+    "FK Grotesk 700 loaded",
+    "FK Grotesk 700 unloaded",
+    "FK Grotesk 900 loaded",
+    "FK Grotesk 900 unloaded",
+    "FK Grotesk Mono 100 unloaded",
+    "FK Grotesk Mono 300 unloaded",
+    "FK Grotesk Mono 400 unloaded",
+    "FK Grotesk Mono 500 loaded",
+    "FK Grotesk Mono 500 unloaded",
+    "FK Grotesk Mono 700 loaded"
+  ],
+  "logo": [
+    "inline svg",
+    "inline svg",
+    "inline svg"
+  ],
+  "url": "https://www.samsara.com/",
+  "capturedAt": "2026-12-16T19:58:56.186Z"
+}

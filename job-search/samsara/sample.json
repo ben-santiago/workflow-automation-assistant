@@ -1,0 +1,525 @@
+{
+  "pageTitle": "Samsara · Creative Director concept · Ben Santiago",
+  "signature": "Concept work for Samsara",
+  "brand": {
+    "name": "Samsara",
+    "logo": "brand/logo-dark.svg",
+    "logoWhite": "brand/logo-white.svg",
+    "colors": {
+      "ink": "#1C1917",
+      "primary": "#1C1917",
+      "accent": "#FEAE0F",
+      "accentInk": "#1C1917",
+      "highlight": "#FEAE0F",
+      "bg": "#FFFFFF",
+      "soft": "#F5F4F1",
+      "pageSoft": "#FBFBF8",
+      "line": "#E0DDD5",
+      "muted": "#403D37",
+      "dark": "#1C1917",
+      "onDark": "#FFFFFF",
+      "onDarkAccent": "#FEAE0F"
+    },
+    "fonts": {
+      "head": {
+        "family": "Archivo",
+        "fallback": "system-ui,sans-serif",
+        "weight": 700,
+        "files": [
+          {
+            "file": "archivo-latin-standard-normal.woff2",
+            "weight": "100 900"
+          }
+        ]
+      },
+      "body": {
+        "family": "Inter",
+        "fallback": "system-ui,sans-serif",
+        "files": [
+          {
+            "file": "inter-latin-400-normal.woff2",
+            "weight": 400
+          },
+          {
+            "file": "inter-latin-500-normal.woff2",
+            "weight": 500
+          },
+          {
+            "file": "inter-latin-600-normal.woff2",
+            "weight": 600
+          }
+        ]
+      },
+      "mono": {
+        "family": "IBM Plex Mono",
+        "fallback": "monospace",
+        "files": [
+          {
+            "file": "ibm-plex-mono-latin-500-normal.woff2",
+            "weight": 500
+          }
+        ]
+      }
+    },
+    "fontNote": "Samsara uses Samsara Sans, FK Grotesk and FK Grotesk Mono. All are licensed, so this page stands in Archivo (expanded for the display line), Inter and IBM Plex Mono.",
+    "highlight": "swoosh",
+    "imageShape": "rounded",
+    "imageRatio": "4/5",
+    "radius": "6px",
+    "buttonRadius": "4px",
+    "css": ".hero h1{font-size:clamp(22px,6.2vw,64px);max-width:1000px;text-transform:uppercase;font-variation-settings:'wdth' 125;font-weight:850;letter-spacing:0;line-height:1.02}.hero h1 .hl{background:none;color:#FEAE0F;display:block}.kicker,.cr-copy small,.cr-card small,.slide small,.gap-h,.rules h5,.t-tag{font-family:'IBM Plex Mono',monospace;letter-spacing:.08em}.cr-card small{color:#FEAE0F}.cr-acts .go{background:#FEAE0F;border-color:#FEAE0F;color:#1C1917}.btn{font-family:var(--body)}h2,h4,.cr-copy h5{letter-spacing:-.02em}.cr-card:not(.cr-card-light){background:rgba(28,25,23,.58);border-color:rgba(255,255,255,.22)}"
+  },
+  "hero": {
+    "eyebrow": "[ For Samsara's brand team · Creative Director ]",
+    "title": "Operator‑grade creative. *Proven in the field.*",
+    "intro": "Your posting asks for a creative leader who has built agentic workflows, not just prompted a model, and a brand system that works for humans and machines. That's the work I've done for the past year. This page shows how I'd bring it to Samsara: a brand that agents can read, one campaign idea drafted across audiences, the pipeline with a person at every gate, and the standards that keep AI work on-brand, accurate and safe.",
+    "meta": [
+      [
+        "Who",
+        "Ben Santiago, Creative Lead"
+      ],
+      [
+        "What this is",
+        "Concept work, made for this application"
+      ]
+    ]
+  },
+  "asks": {
+    "kicker": "[ The role ]",
+    "title": "What you asked for, and *what I've built*.",
+    "intro": "Six lines from the posting, matched to work I've already shipped. Where I fall short, it's further down the page.",
+    "rows": [
+      [
+        "Built (not just used) agentic creative workflows",
+        "A Claude Project feeding ActiveCampaign drafts emails from tokenized templates, but only after the copy is approved. A Salesforce MCP connection cut our conference data and badge work from several weeks to 1–2 days. I build these in Claude Code."
+      ],
+      [
+        "A brand system that works for humans and machines",
+        "I turned two B2B SaaS brands into a machine-readable design system, built in Claude Code and versioned in GitHub, with artifacts tied to it. Slides, one-pagers, mockups and social start from the tokens, not a blank page."
+      ],
+      [
+        "Prompt libraries, style references, templates and guardrails",
+        "A consistent AI mascot system in Magnific cut each post from 2–3 hours to about 15 minutes. Ad sets went from ~2 days to 1–2 hours. The rules stay firm: no invented stats or quotes, approved copy is never regenerated, a person reviews before anything ships."
+      ],
+      [
+        "Upskill the team: demos, docs, office hours",
+        "I wrote a four-part training program for my self-serve templates. Product and marketing colleagues now hand in one-pagers and slides that are 95–100% done on the first pass."
+      ],
+      [
+        "Measure what works and use the data",
+        "I create all of our ad creative and test it with our growth marketing manager. One example: in a head-to-head Meta test, my concept drove 27 leads to 0. Full results are in the proof section."
+      ],
+      [
+        "Lead video, blending traditional and AI-assisted",
+        "I created, shot, edited and produced a 12-episode video podcast and built and trained a crew of 12+ volunteer videographers. I edit in Premiere Pro."
+      ]
+    ]
+  },
+  "samplesIntro": {
+    "kicker": "[ Samples ]",
+    "title": "One system, *every output*.",
+    "intro": "Three pieces from one system: the brand as rules people and agents share, one campaign idea drafted for three operations audiences, and the keynote slides that open the story. Product cards use demo data only."
+  },
+  "samples": [
+    {
+      "kind": "brandsheet",
+      "title": "The brand, written for humans and machines",
+      "why": "My read of Samsara's public brand from samsara.com, written as rules a designer, a video editor and an agent can all apply. The real version would live in one versioned source with the prompt library and style references next to it, so every tool pulls from the same rules.",
+      "colors": [
+        {
+          "name": "Field Black",
+          "hex": "#1C1917",
+          "use": "text, dark sections"
+        },
+        {
+          "name": "Samsara Amber",
+          "hex": "#FEAE0F",
+          "use": "buttons, underline, one highlight"
+        },
+        {
+          "name": "Concrete",
+          "hex": "#E0DDD5",
+          "use": "borders, quiet sections"
+        },
+        {
+          "name": "Faint",
+          "hex": "#F5F4F1",
+          "use": "cards, backgrounds"
+        },
+        {
+          "name": "Asphalt",
+          "hex": "#403D37",
+          "use": "secondary text"
+        },
+        {
+          "name": "White",
+          "hex": "#FFFFFF",
+          "use": "page, type on dark"
+        }
+      ],
+      "type": [
+        {
+          "role": "Display, expanded caps (Samsara uses Samsara Sans)",
+          "cls": "t-head",
+          "sample": "Proven *where it counts.*",
+          "note": "Short, declarative, confident. One amber underline per headline, never on a whole line."
+        },
+        {
+          "role": "Text (Samsara uses FK Grotesk)",
+          "cls": "t-body",
+          "sample": "Improve safety, lower costs and transform your operations.",
+          "note": "Plain words operators use. Mono labels in [ brackets ] for section tags."
+        }
+      ],
+      "keep": [
+        "Real operators in real places: cabs, yards, job sites, at honest light",
+        "Outcome first, then the product that got there",
+        "Product UI with approved demo data, never a real customer's",
+        "Every AI image reviewed for accuracy: vehicles, PPE, equipment"
+      ],
+      "avoid": [
+        "Glossy stock models posing in hard hats",
+        "AI-made people or equipment that wouldn't pass an operator's eye",
+        "A safety or savings figure without a source and an owner",
+        "Amber body text on white (fails contrast)"
+      ]
+    },
+    {
+      "kind": "adset",
+      "title": "One idea, three operations audiences",
+      "why": "One platform idea, “Proven in the field,” cut for safety, fuel and equipment leaders. An agent drafts the cuts and resizes from the brand rules and the prompt library; a person writes the idea, picks the photography and approves every claim. Tap each to compare.",
+      "domain": "samsara.com",
+      "platform": "LinkedIn feed, 1:1. The same system resizes each cut to 4:5, 9:16, display and the event screen.",
+      "variants": [
+        {
+          "label": "Cut A · Safety",
+          "hook": "Safety teams get the clip, the context and the coaching moment, before the next shift starts.",
+          "headline": "Every shift ends back home",
+          "cta": "See video-based safety",
+          "image": "samsara-ad-a",
+          "why": "Leads with the person, not the dashcam. No figures in the ad. The card is demo data. Before it runs, a safety-claims owner confirms the wording is accurate and not a promise.",
+          "creative": {
+            "pos": "tl",
+            "width": 82,
+            "title": "Every shift ends\n*back home*.",
+            "logo": "bl",
+            "card": {
+              "x": 50,
+              "y": 54,
+              "w": 44,
+              "eyebrow": "SAFETY EVENT · DEMO",
+              "title": "Harsh braking, Truck 14",
+              "text": "Coaching clip ready for review.",
+              "actions": [
+                "Review clip",
+                "Coach"
+              ]
+            }
+          }
+        },
+        {
+          "label": "Cut B · Fuel",
+          "hook": "Pay less at the pump, cut idling and stop fuel fraud with one platform.",
+          "headline": "Cut fuel costs from every angle",
+          "cta": "Check our prices",
+          "image": "samsara-ad-b",
+          "why": "Uses Samsara's own published line, so the claim is already approved. Tests whether cost beats safety as the opening for fleet buyers.",
+          "creative": {
+            "pos": "tl",
+            "width": 82,
+            "title": "Cut fuel costs\nfrom *every angle*.",
+            "logo": "br",
+            "card": {
+              "x": 6,
+              "y": 52,
+              "w": 46,
+              "eyebrow": "FUEL · DEMO",
+              "title": "Idling flagged at 3 sites",
+              "text": "Crews notified before end of shift.",
+              "actions": [
+                "See sites",
+                "Dismiss"
+              ]
+            }
+          }
+        },
+        {
+          "label": "Cut C · Equipment",
+          "hook": "Know which machines are working, which are idle, and where to send them next.",
+          "headline": "Know where every machine is working",
+          "cta": "See equipment monitoring",
+          "image": "samsara-ad-c",
+          "why": "Speaks to construction and field services. The image gets an accuracy review from someone who knows the equipment, because AI-made machinery is where generated imagery fails first.",
+          "creative": {
+            "pos": "tl",
+            "width": 82,
+            "title": "Know where every\n*machine* is working.",
+            "logo": "br",
+            "card": {
+              "x": 6,
+              "y": 52,
+              "w": 46,
+              "eyebrow": "EQUIPMENT · DEMO",
+              "title": "Excavator 22 idle at Site B",
+              "text": "Reassign it to the north pad?",
+              "actions": [
+                "Reassign",
+                "Details"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "kind": "deck",
+      "title": "Keynote slides: the same idea, on stage",
+      "why": "Three opening slides for an event keynote, from a deck system built on the same rules. Dark field black, amber only on the words that matter, one idea per slide. Templates, so speakers can adapt them without breaking the brand.",
+      "slides": [
+        {
+          "kicker": "[ The shift ]",
+          "title": "The world runs on *physical operations*.",
+          "text": "Open on the people in the room, not the product."
+        },
+        {
+          "kicker": "[ The proof ]",
+          "title": "Proven *in the field*.",
+          "text": "One customer story on video, with approved figures only."
+        },
+        {
+          "kicker": "[ What's next ]",
+          "title": "Work together. *Run better.*",
+          "text": "Samsara's own line, as the close and the call to act."
+        }
+      ]
+    }
+  ],
+  "measure": {
+    "kicker": "[ The pipeline ]",
+    "title": "How the agentic workflow *runs*.",
+    "intro": "The posting asks for workflows that connect insight, concept, copy, imagery, motion and production. Here's the loop I'd build, with a named person owning every gate.",
+    "loop": [
+      "Insight + approved claims",
+      "People write the idea",
+      "Agents draft copy, images, cuts",
+      "Human review: brand, accuracy, rights",
+      "Ship + tag assets",
+      "Read results, fix the system"
+    ],
+    "metrics": [
+      [
+        "Cycle time",
+        "Days from brief to launch, per asset type"
+      ],
+      [
+        "First-pass approval",
+        "Share of agent drafts approved with light edits"
+      ],
+      [
+        "Accuracy",
+        "AI images rejected for wrong vehicles, PPE or equipment"
+      ],
+      [
+        "Adoption",
+        "Who on the team uses each workflow weekly"
+      ],
+      [
+        "Reuse",
+        "Approved assets reused instead of rebuilt"
+      ],
+      [
+        "Performance",
+        "Engagement and pipeline, read with marketing"
+      ]
+    ],
+    "note": "Targets get set with the Senior Director of Brand, Creative & Content in the first 30 days, from Samsara's own baselines. These are what I'd track, not promised results."
+  },
+  "gaps": {
+    "kicker": "[ Honest gaps ]",
+    "title": "Where I *fall short*.",
+    "intro": "The posting is specific, so I'll be too. Here's where my experience is lighter than the list, and how I'd close each gap.",
+    "cols": [
+      "You asked for",
+      "Where I am today",
+      "How I'd close it"
+    ],
+    "rows": [
+      [
+        "10+ years, with 2+ as Creative Director",
+        "About 8 years across design, marketing and creative lead roles, in B2B SaaS since 2018. My title is Creative Lead.",
+        "Let the systems and results on this page make the case, and be clear about the title in every conversation."
+      ],
+      [
+        "Managing designers, video producers, editors and photographers",
+        "I led a two-person creative and marketing team through a brand overhaul and trained 12+ volunteer videographers. I haven't managed a team this size.",
+        "Start with one-on-ones and a skills map, then AI office hours so the team builds the workflows with me, not around me."
+      ],
+      [
+        "Integrated campaigns at scale, film and agencies",
+        "Campaigns across social, email, paid, web, tradeshows and a customer conference. No film production or agency roster on record.",
+        "Map current agency and production partners in month one; decide build, partner or automate per workflow by month three."
+      ],
+      [
+        "A public point of view on AI and creativity",
+        "My workflows are real but mostly internal.",
+        "Publish one open workflow a month: what changed, what I adopted, what I retired."
+      ]
+    ]
+  },
+  "plan": {
+    "kicker": "[ 30 · 60 · 90 ]",
+    "title": "My first *90 days*.",
+    "intro": "Listen first, build second, scale third. Tap a phase to see the steps.",
+    "phases": [
+      {
+        "days": "30",
+        "title": "Listen and map",
+        "goal": "Learn the brand, the team and the work before automating any of it.",
+        "items": [
+          "One-on-ones with every designer, producer, editor and photographer",
+          "Map every recurring asset: who asks, who makes it, who approves",
+          "Audit the brand system, prompt use and AI tools already in play",
+          "Agree on quality bars and human review with Legal and Comms"
+        ]
+      },
+      {
+        "days": "60",
+        "title": "Build the core",
+        "goal": "One system that people and agents both use.",
+        "items": [
+          "Brand rules, prompt library and style references in one versioned source",
+          "Agent drafts for the two highest-volume asset types",
+          "Responsible-AI standard: review, rights, disclosure, brand safety",
+          "Weekly AI office hours and open docs"
+        ]
+      },
+      {
+        "days": "90",
+        "title": "Scale and prove",
+        "goal": "Prove it with cycle time, quality and adoption.",
+        "items": [
+          "One integrated campaign shipped through the full pipeline",
+          "Video workflow blending shoot footage and AI-assisted edits",
+          "Build, partner or automate decision for each agency workflow",
+          "Results read-out feeding the next briefs"
+        ]
+      }
+    ]
+  },
+  "ai": {
+    "kicker": "[ Responsible AI ]",
+    "title": "Where agents draft, and where people *decide*.",
+    "intro": "The posting asks for judgment on when AI output is good enough and when it isn't. Here's my split.",
+    "helpsTitle": "Where agents draft",
+    "helps": [
+      "Copy variants, cuts and resizes from an approved idea",
+      "Image exploration from the style references",
+      "Captions, alt text, tagging and metadata",
+      "Checks against the brand rules before review"
+    ],
+    "craftTitle": "Where people decide",
+    "craft": [
+      "The idea, the story and the headline",
+      "Whether a person, truck or machine looks real and right",
+      "Every safety, savings or customer claim",
+      "Final approval on anything that ships"
+    ]
+  },
+  "proof": {
+    "kicker": "[ Proof ]",
+    "title": "What this looks like *in practice*.",
+    "intro": "I create all of our ad creative. Here's one real head-to-head test from that work, then the before-and-after results from the systems behind it. Toggle to compare.",
+    "rows": [
+      5,
+      2,
+      3,
+      0,
+      7
+    ]
+  },
+  "test": {
+    "title": "One ad test, *start to finish*.",
+    "meta": "Record360 · Meta · EMEA lookalike audience · Nov 18 – Dec 11, 2026 · same ad set, so the creative was the only variable",
+    "role": "I made both ads with our product manager. Our growth marketing manager ran the media. Results pulled from Meta Ads.",
+    "ads": [
+      {
+        "img": "r360-test-winner",
+        "tag": "Winner",
+        "name": "“Missed damage costs you.”",
+        "angle": "Cost of a miss · “See it in action” CTA",
+        "stats": [
+          [
+            "Leads",
+            "27"
+          ],
+          [
+            "Click-through",
+            "1.86%"
+          ],
+          [
+            "Budget share",
+            "89%"
+          ]
+        ]
+      },
+      {
+        "img": "r360-test-under",
+        "tag": "Underperformed",
+        "name": "“The chip your inspector missed.”",
+        "angle": "Human oversight · “Get a demo” CTA",
+        "stats": [
+          [
+            "Leads",
+            "0"
+          ],
+          [
+            "Click-through",
+            "1.58%"
+          ],
+          [
+            "Budget share",
+            "11%"
+          ]
+        ]
+      }
+    ],
+    "spendNote": "The winner received about 8× the budget as the test ran, so read the other ad's zero as a clear signal, not a final verdict. Both got clicks; only the cost-of-a-miss message turned them into leads.",
+    "accountTitle": "Across the Record360 account, after this campaign launched",
+    "account": [
+      [
+        "Leads per day",
+        "",
+        "2.3×",
+        "vs. the 6 days before launch"
+      ],
+      [
+        "Average cost per lead",
+        "",
+        "−48%",
+        "vs. the 6 days before launch"
+      ],
+      [
+        "Blended click-through",
+        "3.78%",
+        "2.98%",
+        "dipped as spend moved to broader placements"
+      ]
+    ],
+    "next": "What I'd test next: the two ads changed both the message and the CTA, so the test can't say which one did the work. The next round keeps the oversight message and swaps in “See it in action” to isolate it. That's the habit I'd build into Samsara's pipeline: read the result, name what it can't tell you, and feed it into the next brief."
+  },
+  "cta": {
+    "kicker": "[ Next step ]",
+    "title": "Let's *talk it through*.",
+    "text": "This is a sketch from the outside. I'd love to hear how the creative team works today and where AI should go first.",
+    "email": "bensantiagophotography@gmail.com",
+    "subject": "Samsara Creative Director: let's talk",
+    "linkedin": "linkedin.com/in/ben-santiago",
+    "who": "Creative Lead · AI Creative Systems · Fort Worth, TX"
+  },
+  "disclaimer": "Concept work by Ben Santiago to show how I'd approach the Creative Director role. Not affiliated with or endorsed by Samsara. Brand elements are my read of samsara.com; “Cut fuel costs from every angle,” “Proven in the field” and “Work together. Run better.” are Samsara's published lines. Photos are AI-generated concepts; product cards use demo data.",
+  "imagePrompts": {
+    "samsara-ad-a": "Documentary photograph, shot on a full-frame camera with a 35mm lens, natural light. A long-haul truck driver in his forties sits in the cab of a semi truck at dawn, seen from the passenger side, hands relaxed on the wheel, looking out at an empty highway. Warm low sun through the windshield, real skin texture, worn work jacket, unposed and candid, honest and grounded, not stock. The upper half of the frame is a clean, softly lit windshield and sky with room for type. No text, no logos, no brand names, no screens with readable UI.",
+    "samsara-ad-b": "Documentary photograph, shot on a full-frame camera with a 35mm lens, natural light. A row of white semi trucks parked at a quiet truck stop fuel island at blue hour, one driver in a hi-vis vest walking between them, seen from a low wide angle. Large open dusk sky across the top half with soft amber glow on the horizon, real textures, unposed and candid, honest and grounded, not stock. No text, no logos, no brand names, no readable signs.",
+    "samsara-ad-c": "Documentary photograph, shot on a full-frame camera with a 35mm lens, natural light. A construction site at golden hour. A yellow excavator and a site supervisor in a hard hat and hi-vis jacket holding a rugged tablet stand together in the right third of the frame. The left half is open graded dirt in the foreground and a big clear evening sky above, dust in the warm light. Real textures, unposed and candid, honest and grounded, not stock. No text, no logos, no brand names, no readable screen content."
+  }
+}

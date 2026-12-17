@@ -170,6 +170,14 @@ const render = {
   },
   // Interactive 3D product (Three.js, bundled locally). s.script is the company's module, e.g. model3d/chaise.js;
   // it mounts on .m3d[data-auto] and reads the controls below (data-k = state key, data-v = value).
+  widget(s) {
+    useWidget(s.script);
+    const cfg = Object.assign({}, s.config || {});
+    if (cfg.photos) cfg.photos = cfg.photos.map(p => Object.assign({}, p, { src: copyImg('images/' + p.id + '.jpg') }));
+    if (cfg.logo === 'white') cfg.logo = logoWhite; else if (cfg.logo === 'dark') cfg.logo = logo;
+    s = Object.assign({}, s, { config: cfg });
+    return `<div class="wdg" data-auto data-config="${JSON.stringify(s.config || {}).replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/</g, '&lt;')}"></div>${s.note ? `<p class="fine">${esc(s.note)}</p>` : ''}`;
+  },
   model3d(s) {
     useModel3d(s.script);
     const btns = (k, opts) => opts.map(([v, label, hex]) => `<button type="button" class="${hex ? 'sw' : 'chip'}" data-k="${k}" data-v="${esc(v)}"${hex ? ` style="--c:${hex}" title="${esc(label)}" aria-label="${esc(label)}"` : ''}>${hex ? '' : esc(label)}</button>`).join('');
@@ -181,6 +189,14 @@ const render = {
   }
 };
 let model3dScript = null;
+// Interactive widget: a plain (non-module) company script draws its own UI into .wdg[data-auto].
+// s.script is e.g. widget/builder.js; s.config is passed to it as JSON.
+let widgetScripts = [];
+function useWidget(rel) {
+  const jsDir = path.join(out, 'js'); fs.mkdirSync(jsDir, { recursive: true });
+  fs.copyFileSync(path.join(dir, rel), path.join(jsDir, path.basename(rel)));
+  if (!widgetScripts.includes(path.basename(rel))) widgetScripts.push(path.basename(rel));
+}
 function useModel3d(rel) {
   const jsDir = path.join(out, 'js'); fs.mkdirSync(jsDir, { recursive: true });
   const nm = path.join(__dirname, 'node_modules/three');
@@ -573,6 +589,7 @@ document.querySelectorAll('.toggle button').forEach(b=>b.onclick=()=>{
   document.querySelector('#proof').classList.toggle('show-now',b.dataset.v==='now');
 });
 </script>
+${widgetScripts.map(w => `<script src="js/${w}"></script>`).join('')}
 ${model3dScript ? `<script type="importmap">{"imports":{"three":"./js/three.module.min.js"}}</script><script type="module" src="js/${model3dScript}"></script>` : ''}
 </body></html>`;
 fs.writeFileSync(path.join(out, 'index.html'), html);
@@ -601,6 +618,7 @@ if (model3dScript) {
   solo = solo.replace(/<script type="importmap">[^<]*<\/script><script type="module" src="js\/[^"]+"><\/script>/,
     () => `<script type="importmap">${JSON.stringify({ imports: mapped })}</script><script type="module">${rewrite(js(model3dScript))}</script>`);
 }
+for (const w of widgetScripts) solo = solo.replace(`<script src="js/${w}"></script>`, () => `<script>${fs.readFileSync(path.join(out, 'js', w), 'utf8')}</script>`);
 fs.writeFileSync(path.join(dir, `Ben_Santiago_${path.basename(dir)}_preview.html`), solo);
 
 // Orphan check at desktop, tablet and phone widths (warns, never blocks).

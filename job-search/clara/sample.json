@@ -1,0 +1,558 @@
+{
+  "pageTitle": "Clara · Creative Director, AI Brand Production concept · Ben Santiago",
+  "signature": "Concept work for Clara",
+  "brand": {
+    "name": "Clara",
+    "logo": "brand/logo-dark.svg",
+    "logoWhite": "brand/logo-white.svg",
+    "colors": {
+      "ink": "#032253",
+      "primary": "#2661A8",
+      "accent": "#86E966",
+      "accentInk": "#001E00",
+      "highlight": "#2661A8",
+      "bg": "#FFFFFF",
+      "soft": "#F1F5FB",
+      "pageSoft": "#F7F9FD",
+      "line": "#DCE3EF",
+      "muted": "#505C66",
+      "dark": "#04112F",
+      "onDark": "#FFFFFF",
+      "onDarkAccent": "#AFC1F9"
+    },
+    "fonts": {
+      "head": {
+        "family": "Source Serif 4",
+        "fallback": "Georgia,serif",
+        "weight": 600,
+        "files": [
+          {
+            "file": "source-serif-4-latin-600-normal.woff2",
+            "weight": 600
+          },
+          {
+            "file": "source-serif-4-latin-600-italic.woff2",
+            "weight": 600,
+            "style": "italic"
+          }
+        ]
+      },
+      "body": {
+        "family": "Geist",
+        "fallback": "system-ui,sans-serif",
+        "files": [
+          {
+            "file": "geist-latin-400-normal.woff2",
+            "weight": 400
+          },
+          {
+            "file": "geist-latin-500-normal.woff2",
+            "weight": 500
+          },
+          {
+            "file": "geist-latin-600-normal.woff2",
+            "weight": 600
+          }
+        ]
+      }
+    },
+    "fontNote": "Clara sets headlines in Source Serif Pro SemiBold and text in Geist. Both are open fonts, so this page uses them too (Source Serif as Source Serif 4, its current release).",
+    "highlight": "italic",
+    "imageShape": "rounded",
+    "imageRatio": "4/5",
+    "radius": "14px",
+    "buttonRadius": "999px",
+    "css": "h1,h2,h3,h4{font-weight:600;letter-spacing:-.01em}.kicker{color:#2661A8;font-weight:600;letter-spacing:.08em}.btn{font-weight:600}.wdg-ad{--ad-bg:#04112F;--ad-hl:#AFC1F9;--ad-cta:#86E966;--ad-cta-ink:#001E00}.cr-win{clip-path:none;aspect-ratio:90/58;border-radius:2.4cqw}.cr-cta{background:#86E966!important;color:#001E00!important;border-radius:99px!important}.cr-card-light .cr-acts .go{background:#032253;border-color:#032253;color:#fff}.cr-card-light b{font-family:var(--body);font-weight:600}.cr-copy h5 .hl{color:#AFC1F9}.cr-card-light small{color:#2661A8}"
+  },
+  "hero": {
+    "eyebrow": "For Clara's design team · Creative Director, AI Brand Production",
+    "title": "On brand in every market. *By next week.*",
+    "intro": "Your posting asks for a creative director who sets the standard, makes the defining work, and builds the AI production that lets everyone else ship on-brand work without waiting on one person. That's the work I've done for the past year. This page shows how I'd bring it to Clara: a working brand studio a non-designer can use, one idea cut for three markets, and the guardrails that keep AI-made work from looking AI-made.",
+    "meta": [
+      [
+        "Who",
+        "Ben Santiago, Creative Lead"
+      ],
+      [
+        "What this is",
+        "Concept work, made for this application"
+      ]
+    ]
+  },
+  "asks": {
+    "kicker": "The role",
+    "title": "What you asked for, and *what I've built*.",
+    "intro": "Six lines from the posting, matched to work I've already shipped. Where I fall short, it's further down the page.",
+    "rows": [
+      [
+        "Own the brand end to end: visual system, voice, motion and narrative",
+        "I led two B2B SaaS brands through a full rebrand, then turned them into a machine-readable design system in Claude Code, versioned in GitHub. Slides, one-pagers, mockups and social start from the brand's rules, not a blank page."
+      ],
+      [
+        "Lead by making",
+        "I design, write, shoot and edit, and I create all of our ad creative. In one head-to-head Meta test, my concept drove 27 leads to 0. Full results are in the proof section."
+      ],
+      [
+        "Build AI-powered brand production that others use",
+        "Template builders let colleagues ship one-pagers and conference slides that are 95–100% done on the first pass. Ad sets went from ~2 days to 1–2 hours, and an AI character system cut each social post from 2–3 hours to about 15 minutes."
+      ],
+      [
+        "Set the quality bar for AI output, and the review loop",
+        "No invented stats or quotes, approved copy is never regenerated, and a person reviews everything before it ships. My email system won't generate HTML until the copy is approved."
+      ],
+      [
+        "Prototype fast, validate faster",
+        "I build my own tools in Claude Code: a brand-pattern generator, a branded QR code generator, spreadsheet-to-print business cards. The studio on this page was built for this application."
+      ],
+      [
+        "Level up the brand designers on AI-native work",
+        "I wrote a four-part training program for my templates, and built and trained a crew of 12+ volunteer videographers, most with no prior experience."
+      ]
+    ]
+  },
+  "samplesIntro": {
+    "kicker": "Samples",
+    "title": "Built, *not just imagined*.",
+    "intro": "Three pieces from one system: the brand as rules people and tools share, a working studio where anyone can make an on-brand ad, and one idea cut for Mexico, Brazil and Colombia. Card amounts are demo data."
+  },
+  "samples": [
+    {
+      "kind": "brandsheet",
+      "title": "The brand, as rules people and tools share",
+      "why": "My read of Clara's public brand from clara.com, written so a designer in São Paulo, a seller in Bogotá, an agency and an AI tool all apply the same rules. The real version lives in one versioned source with the templates and prompt library next to it.",
+      "colors": [
+        {
+          "name": "Night",
+          "hex": "#04112F",
+          "use": "dark sections, ads, the brand's ground"
+        },
+        {
+          "name": "Deep Navy",
+          "hex": "#032253",
+          "use": "headlines on light"
+        },
+        {
+          "name": "Periwinkle",
+          "hex": "#AFC1F9",
+          "use": "links and accents on dark"
+        },
+        {
+          "name": "Clara Green",
+          "hex": "#86E966",
+          "use": "the one main action"
+        },
+        {
+          "name": "Link Blue",
+          "hex": "#2661A8",
+          "use": "links and highlights on light"
+        },
+        {
+          "name": "Mist",
+          "hex": "#F1F5FB",
+          "use": "quiet sections, cards"
+        }
+      ],
+      "type": [
+        {
+          "role": "Headlines, Source Serif SemiBold",
+          "cls": "t-head",
+          "sample": "Latin America's spend platform. Now for *the world*.",
+          "note": "Serif headlines carry the trust. One italic phrase per headline, never a whole line."
+        },
+        {
+          "role": "Text, Geist",
+          "cls": "t-body",
+          "sample": "Cards, bill pay and spend controls for companies in any country and currency.",
+          "note": "Plain and direct. Same rules in English, Spanish and Portuguese; each market approves its own words."
+        }
+      ],
+      "keep": [
+        "Real people running real companies across the region, in honest light",
+        "One green action per layout",
+        "Product UI and amounts with demo data, labeled",
+        "Every claim and figure from an approved, sourced list"
+      ],
+      "avoid": [
+        "AI-made people, cards or offices that don't pass a local's eye",
+        "Literal translations: each market writes its own line",
+        "Green text on white (fails contrast)",
+        "Logos of customers or partners without written approval"
+      ]
+    },
+    {
+      "kind": "widget",
+      "title": "A working brand studio, for people who aren't designers",
+      "why": "Try it. Pick a market, a format, an approved message and a photo, then edit the headline. The template locks the logo, colors, type and contrast; the checks catch length, figures without a source, words we can't stand behind, and the wrong language. Anything new goes to a person before it ships.",
+      "script": "widget/studio.js",
+      "config": {
+        "logo": "white",
+        "photos": [
+          {
+            "id": "clara-ad-a",
+            "alt": "Finance lead, Mexico City"
+          },
+          {
+            "id": "clara-ad-b",
+            "alt": "Founder, São Paulo"
+          },
+          {
+            "id": "clara-ad-c",
+            "alt": "Operations lead, Bogotá"
+          }
+        ]
+      },
+      "note": "Spanish and Portuguese lines are AI drafts for this concept. In the real system a native speaker on each market team approves them. “Suggest 3 alternatives” shows pre-written options; in production a model drafts them from the approved message library."
+    },
+    {
+      "kind": "adset",
+      "title": "One idea, three markets",
+      "why": "One idea, “control without the chase,” written for each market rather than translated. AI drafts the cuts and resizes from the brand rules; a person writes the idea, picks the photography, and a native speaker approves each line. Tap each to compare.",
+      "domain": "clara.com",
+      "platform": "LinkedIn feed, 1:1. The studio above resizes each cut to 9:16 and the event screen.",
+      "variants": [
+        {
+          "label": "Cut A · Mexico",
+          "hook": "Tarjetas corporativas con los controles que define tu equipo de finanzas.",
+          "headline": "Cada tarjeta, en un solo lugar",
+          "cta": "Conoce Clara",
+          "image": "clara-ad-a",
+          "why": "For finance leads in Mexico. In English: “Every card and limit, in one place.” No figures in the ad; the card is demo data.",
+          "creative": {
+            "bg": "#04112F",
+            "pos": "tl",
+            "width": 88,
+            "title": "Cada tarjeta y límite,\n*en un solo lugar*.",
+            "cta": "Conoce Clara",
+            "logo": "bl",
+            "windows": [
+              {
+                "img": "self",
+                "x": 38,
+                "y": 41,
+                "w": 58,
+                "pos": "center 35%"
+              }
+            ],
+            "card": {
+              "x": 33,
+              "y": 66,
+              "w": 35,
+              "eyebrow": "TARJETA · DEMO",
+              "title": "MXN 4,800",
+              "text": "Viáticos · aprobado por finanzas.",
+              "actions": [
+                "Ver",
+                "Límites"
+              ],
+              "theme": "light"
+            }
+          }
+        },
+        {
+          "label": "Cut B · Brazil",
+          "hook": "Aprove, agende e pague boletos em um só lugar.",
+          "headline": "Fornecedores pagos em dia",
+          "cta": "Ver pagamentos",
+          "image": "clara-ad-b",
+          "why": "For founders in Brazil. In English: “Pay suppliers on time, without the rush.” Boleto is the local word, not a translation of “invoice.”",
+          "creative": {
+            "bg": "#04112F",
+            "pos": "tl",
+            "width": 88,
+            "title": "Pague fornecedores\nem dia, *sem correria*.",
+            "cta": "Ver pagamentos",
+            "logo": "bl",
+            "windows": [
+              {
+                "img": "self",
+                "x": 38,
+                "y": 41,
+                "w": 58,
+                "pos": "center 35%"
+              }
+            ],
+            "card": {
+              "x": 33,
+              "y": 66,
+              "w": 35,
+              "eyebrow": "BOLETO · DEMO",
+              "title": "BRL 1.450",
+              "text": "Fornecedor · agendado para sexta.",
+              "actions": [
+                "Ver",
+                "Aprovar"
+              ],
+              "theme": "light"
+            }
+          }
+        },
+        {
+          "label": "Cut C · Colombia",
+          "hook": "Aprueba, programa y paga facturas desde un solo lugar.",
+          "headline": "Cierra el mes sin carreras",
+          "cta": "Ver pagos",
+          "image": "clara-ad-c",
+          "why": "For operations leads in Colombia. In English: “Close the month without the scramble.” Tests whether month-end relief beats control as the opening.",
+          "creative": {
+            "bg": "#04112F",
+            "pos": "tl",
+            "width": 88,
+            "title": "Cierra el mes\n*sin carreras*.",
+            "cta": "Ver pagos",
+            "logo": "bl",
+            "windows": [
+              {
+                "img": "self",
+                "x": 38,
+                "y": 41,
+                "w": 58,
+                "pos": "center 35%"
+              }
+            ],
+            "card": {
+              "x": 33,
+              "y": 66,
+              "w": 35,
+              "eyebrow": "FACTURA · DEMO",
+              "title": "COP 1.200.000",
+              "text": "Proveedor · pagada a tiempo.",
+              "actions": [
+                "Ver",
+                "Detalle"
+              ],
+              "theme": "light"
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "measure": {
+    "kicker": "The pipeline",
+    "title": "How brand production *runs*.",
+    "intro": "The posting asks for workflows built and iterated, not imagined. Here's the loop, with a named person owning every gate.",
+    "loop": [
+      "Approved messages + claims, per market",
+      "People write the idea",
+      "AI drafts cuts, sizes, languages",
+      "Checks, then a person: brand, accuracy, language",
+      "Ship + tag assets",
+      "Read results, fix the system"
+    ],
+    "metrics": [
+      [
+        "Brief to asset",
+        "Days from request to shipped, per asset type"
+      ],
+      [
+        "Self-serve share",
+        "Assets made by non-designers from templates"
+      ],
+      [
+        "First-pass approval",
+        "Share approved with light edits"
+      ],
+      [
+        "Consistency",
+        "Assets that pass brand review across MX, BR, CO and AR"
+      ],
+      [
+        "Perception",
+        "Recognition and brand-attribute tracking"
+      ],
+      [
+        "Performance",
+        "Engagement and pipeline, read with Growth"
+      ]
+    ],
+    "note": "Targets get set with the Head of Design in the first 30 days, from Clara's own baselines. These are what I'd track, not promised results."
+  },
+  "gaps": {
+    "kicker": "Honest gaps",
+    "title": "Where I *fall short*.",
+    "intro": "The posting is specific, so I'll be too. Here's where my experience is lighter than the list, and how I'd close each gap.",
+    "cols": [
+      "You asked for",
+      "Where I am today",
+      "How I'd close it"
+    ],
+    "rows": [
+      [
+        "A brand across markets: MX, BR, CO, AR",
+        "My work has reached global tradeshows and an international customer conference, but I haven't run a brand across four markets.",
+        "Spend the first month with each market team, then write the rules so each market writes its own lines inside one system."
+      ],
+      [
+        "Spanish and/or Portuguese",
+        "I work in English. The studio's Spanish and Portuguese are AI drafts, which is exactly why each market approves its own copy.",
+        "Build native-speaker review into every gate, and learn the working vocabulary of each market."
+      ],
+      [
+        "Leading brand designers",
+        "I led a two-person creative and marketing team and trained 12+ volunteer videographers. I haven't led a brand design team.",
+        "Start as a player-coach, as the posting describes, with AI office hours and shared templates before growing into the lead role."
+      ],
+      [
+        "Brand moments with founders",
+        "Most of my work has been with marketing and product leads.",
+        "Bring rough work early and often, the way the posting asks: a version this week, not a perfect brief next month."
+      ]
+    ]
+  },
+  "plan": {
+    "kicker": "30 · 60 · 90",
+    "title": "My first *90 days*.",
+    "intro": "Listen first, build second, scale third. Tap a phase to see the steps.",
+    "phases": [
+      {
+        "days": "30",
+        "title": "Listen and map",
+        "goal": "Learn the brand, the markets and the work before changing any of it.",
+        "items": [
+          "Time with design, marketing, sales and each market team",
+          "Map every recurring asset: who asks, who makes it, who approves",
+          "Audit brand use across the site, the sales deck, the app and partners",
+          "Agree on claims, translation and review rules with Legal and each market"
+        ]
+      },
+      {
+        "days": "60",
+        "title": "Build the core",
+        "goal": "One brand source that people and tools both use.",
+        "items": [
+          "Brand rules, templates and prompt library in one versioned source",
+          "A self-serve studio for the two highest-volume asset types",
+          "AI review checks plus native-speaker approval in every market",
+          "Weekly office hours for designers and non-designers"
+        ]
+      },
+      {
+        "days": "90",
+        "title": "Scale and prove",
+        "goal": "Prove it with speed, consistency and perception.",
+        "items": [
+          "One launch shipped through the full pipeline in all four markets",
+          "Partners and agencies working from the same templates",
+          "A brand-perception baseline to measure against",
+          "Results read-out feeding the next briefs"
+        ]
+      }
+    ]
+  },
+  "ai": {
+    "kicker": "Responsible AI",
+    "title": "AI-made should never *look AI-made*.",
+    "intro": "That line is from your posting, and it's the standard I'd hold. Here's the split.",
+    "helpsTitle": "Where AI drafts",
+    "helps": [
+      "Cuts, resizes and formats from an approved idea",
+      "First drafts of local-language lines, for native review",
+      "Alt text, tagging and metadata",
+      "Checks against the brand rules before a person looks"
+    ],
+    "craftTitle": "Where people decide",
+    "craft": [
+      "The idea, the story and the headline",
+      "Each market's final wording",
+      "Whether a person, office or card looks real and right",
+      "Every claim, and final approval on anything that ships"
+    ]
+  },
+  "proof": {
+    "kicker": "Proof",
+    "title": "What this looks like *in practice*.",
+    "intro": "I create all of our ad creative. Here's one real head-to-head test from that work, then the before-and-after results from the systems behind it. Toggle to compare.",
+    "rows": [
+      5,
+      2,
+      3,
+      0,
+      7
+    ]
+  },
+  "test": {
+    "title": "One ad test, *start to finish*.",
+    "meta": "Record360 · Meta · EMEA lookalike audience · Nov 18 – Dec 11, 2026 · same ad set, so the creative was the only variable",
+    "role": "I made both ads with our product manager. Our growth marketing manager ran the media. Results pulled from Meta Ads.",
+    "ads": [
+      {
+        "img": "r360-test-winner",
+        "tag": "Winner",
+        "name": "“Missed damage costs you.”",
+        "angle": "Cost of a miss · “See it in action” CTA",
+        "stats": [
+          [
+            "Leads",
+            "27"
+          ],
+          [
+            "Click-through",
+            "1.86%"
+          ],
+          [
+            "Budget share",
+            "89%"
+          ]
+        ]
+      },
+      {
+        "img": "r360-test-under",
+        "tag": "Underperformed",
+        "name": "“The chip your inspector missed.”",
+        "angle": "Human oversight · “Get a demo” CTA",
+        "stats": [
+          [
+            "Leads",
+            "0"
+          ],
+          [
+            "Click-through",
+            "1.58%"
+          ],
+          [
+            "Budget share",
+            "11%"
+          ]
+        ]
+      }
+    ],
+    "spendNote": "The winner received about 8× the budget as the test ran, so read the other ad's zero as a clear signal, not a final verdict. Both got clicks; only the cost-of-a-miss message turned them into leads.",
+    "accountTitle": "Across the Record360 account, after this campaign launched",
+    "account": [
+      [
+        "Leads per day",
+        "",
+        "2.3×",
+        "vs. the 6 days before launch"
+      ],
+      [
+        "Average cost per lead",
+        "",
+        "−48%",
+        "vs. the 6 days before launch"
+      ],
+      [
+        "Blended click-through",
+        "3.78%",
+        "2.98%",
+        "dipped as spend moved to broader placements"
+      ]
+    ],
+    "next": "What I'd test next: the two ads changed both the message and the CTA, so the test can't say which one did the work. The next round keeps the oversight message and swaps in “See it in action” to isolate it. That's the habit I'd build into Clara's brand production: read the result, name what it can't tell you, and feed it into the next brief."
+  },
+  "cta": {
+    "kicker": "Next step",
+    "title": "Let's *talk it through*.",
+    "text": "This is a sketch from the outside. I'd love to hear how brand production works across Clara's markets today and where a studio like this would help first.",
+    "email": "bensantiagophotography@gmail.com",
+    "subject": "Clara Creative Director, AI Brand Production: let's talk",
+    "linkedin": "linkedin.com/in/ben-santiago",
+    "who": "Creative Lead · AI Creative Systems · Fort Worth, TX"
+  },
+  "disclaimer": "Concept work by Ben Santiago to show how I'd approach the Creative Director, AI Brand Production role. Not affiliated with or endorsed by Clara. Brand elements are my read of clara.com; “Now for the world” echoes Clara's published line. Photos are AI-generated concepts; card amounts are demo data; Spanish and Portuguese lines are AI drafts that would need native-speaker approval.",
+  "imagePrompts": {
+    "clara-ad-a": "Warm, natural documentary photograph in a bright modern office in Mexico City, candid and unposed, not stock. A finance director in her forties sits at a wooden desk by a large window, holding a dark corporate card in one hand and checking her phone with a relaxed, confident expression. Soft daylight, plants, concrete and wood, real skin texture, smart casual clothes. She is in the right half of the frame; the left half is a clean, softly lit wall with empty space. No legible text, no logos, no brand names, no readable screens.",
+    "clara-ad-b": "Warm, natural documentary photograph in a small, busy company office in São Paulo in the late afternoon, candid and unposed, not stock. A founder in his thirties stands at a high table with a laptop, approving something on his phone while a colleague works in the soft-focus background. Golden window light, real skin texture, casual clothes, brick and plants. He is in the right half of the frame; the left half is soft, out-of-focus office with clean space. No legible text, no logos, no brand names, no readable screens.",
+    "clara-ad-c": "Warm, natural documentary photograph at a mid-size distribution business in Bogotá, morning light through a large roll-up door, candid and unposed, not stock. An operations manager in her thirties in a simple work jacket stands beside shelves of boxed goods, paying a supplier on her phone with a calm, focused expression. Real skin texture, everyday work clothes. She is in the right half of the frame; the left half is soft, out-of-focus warehouse with clean space. No legible text, no logos, no brand names, no readable screens."
+  }
+}

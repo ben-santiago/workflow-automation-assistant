@@ -1,0 +1,59 @@
+{
+  "role": "Creative Director, AI Brand Production",
+  "company": "Clara",
+  "source": "Built In posting 12749850 (posted Dec 2, 2026; remote allowed from the US; reports to the Head of Design; salary not posted, with stock options)",
+  "contact": [
+    "Fort Worth, TX",
+    "bensantiagophotography@gmail.com",
+    "860-830-4013",
+    "linkedin.com/in/ben-santiago"
+  ],
+  "footer": "Ben Santiago · bensantiagophotography@gmail.com · linkedin.com/in/ben-santiago",
+  "headline": "Creative Lead · Brand Systems · AI Brand Production · Hands-On Design",
+  "summary": "I'm a creative lead who makes the brand work myself and builds the AI production that lets everyone else ship it. Over the past year I led two B2B SaaS brands through a full rebrand, turned them into a machine-readable design system in Claude Code, and built the templates, workflows and guardrails that colleagues and AI tools produce from. Ad sets went from about 2 days to 1–2 hours, and colleagues hand in one-pagers and slides that are 95–100% done. I prototype and ship in days, and a person reviews everything before it goes out.",
+  "impactPick": [
+    "adsets",
+    "selfserve",
+    "mascot",
+    "r360test"
+  ],
+  "impactNote": "(time savings are conservative estimates; the 48% is from Meta Ads)",
+  "includeSystemsPage": false,
+  "jobBullets": {
+    "0": [
+      "Lead creative for two B2B SaaS brands through a full rebrand, across social (6 platforms), email, print and digital ads, web, tradeshows and an international customer conference (IC26).",
+      "Built a machine-readable brand design system in Claude Code, version-controlled in GitHub, with artifacts tied to it, so slides, one-pagers, mockups and social start from the brand's rules instead of a blank page.",
+      "Made brand production self-serve: template builders and a four-part training program let product and marketing colleagues produce near-final one-pagers and conference slides. Most come back 95–100% done on the first pass.",
+      "Built an email production system (a Claude Project feeding ActiveCampaign) with tokenized HTML templates and a voice-and-messaging knowledge base. Copy has to be approved before any HTML is generated. Output went from about 10 emails a month to 30, in a quarter of the time.",
+      "Created a consistent AI mascot character system in Magnific for Rental Intelligence Suite social, cutting each post from 2–3 hours to about 15 minutes.",
+      "Cut Record360 ad set production from ~2 days to 1–2 hours, and social carousels from 45+ minutes each to 50–70 in a ~20-minute session.",
+      "Built code-based tools where output has to be exact: an HTML brand-pattern generator, a branded QR code generator built with Claude Code, and spreadsheet-to-print CMYK business cards.",
+      "Enforce AI guardrails: no invented stats or quotes, approved copy is never regenerated, and a person reviews before anything ships."
+    ]
+  },
+  "coverLetter": {
+    "re": "Re: Creative Director, AI Brand Production, Clara",
+    "greeting": "Dear Clara Design Team,",
+    "paragraphs": [
+      "Your posting describes someone who has moved past the deck: who sets the standard, makes the defining work, and builds the AI production that lets everyone else ship on-brand work without bottlenecking through them. That's a fair description of my last year.",
+      "At Point of Rental Software I led two B2B SaaS brands through a full rebrand, then turned them into a machine-readable design system in Claude Code, versioned in GitHub. On top of it I built the production: template builders and a four-part training program, so colleagues now hand in one-pagers and conference slides that are 95–100% done on the first pass; an email system that only generates HTML from approved copy; and an AI character system that cut each social post from hours to about 15 minutes. Ad sets went from about 2 days to 1–2 hours.",
+      "The guardrails are the part I care most about. No invented stats or quotes, approved copy is never regenerated, and a person reviews everything before it ships. AI-made shouldn't look AI-made, and it shouldn't say anything we can't stand behind.",
+      "I'm hands-on: I design, write, shoot and edit, and I create all of our ad creative. In one recent head-to-head test, my concept drove 27 leads to the other's 0. I haven't yet run a brand across four markets and languages, and I'd want to learn from your team in Mexico, Brazil, Colombia and Argentina before changing anything.",
+      "I built a working concept for Clara, including a template a non-designer can use. The QR code below opens it. I'd welcome a conversation."
+    ],
+    "signoff": "Thank you,"
+  },
+  "gaps": [
+    "Pay isn't posted. Ask early what the US range is.",
+    "Languages: Spanish/Portuguese is a nice-to-have. Don't claim either unless it's true.",
+    "Multi-market brand (MX, BR, CO, AR): none on record. Closest is global tradeshows and the IC26 international conference.",
+    "Leading brand designers is a growth path, not day one. You've led a two-person team; that fits a player-coach start.",
+    "Hours: the team works in Latin American time zones (CST to BRT), mostly 0–3 hours ahead of Texas, so it's workable.",
+    "Founder/C-level work on brand moments: limited on record; don't overstate it.",
+    "Culture check passed Dec 17 (Glassdoor ~4.0, small sample; some management and pace complaints)."
+  ],
+  "portfolio": {
+    "url": "https://claude.ai/artifact/AwTjrZBBJiyD5hH7pNpzhH",
+    "display": "https://ben-santiago.s.gy/clara"
+  }
+}

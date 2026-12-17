@@ -1,4 +1,4 @@
-# Workflow: Job search (Creative Director / AI Creative Director, $150K+)
+# Workflow: Job search (Creative Director / AI Creative Director, $130K+)
 
 ## 1. Trigger
 - **Weekly, Monday:** search for new roles and pick the week's 3.
@@ -13,7 +13,7 @@ update it unless Ben asks for an export.
 ## 2. Steps
 1. **Find (Claude).** Search for Creative Director, AI Creative Director, Head of Creative,
    Director of Brand/Creative, and Principal roles. Keep a role if the top of its posted base
-   range is $150K+ (no posted salary = "unknown", kept). Remote US, or hybrid/on-site DFW.
+   range is $130K+ (Ben lowered it from $150K on Dec 17 to find better cultures) (no posted salary = "unknown", kept). Remote US, or hybrid/on-site DFW.
    Score fit 0-100 and give an A/B/C priority, same as earlier rows.
    **Fit floor: 70.** Anything scored under 70 is set to Closed on the board (Ben's rule, Dec 10). Roles below the pay floor are marked
    "Below pay floor". Add each role to the board
@@ -131,6 +131,16 @@ Close with a reason: Listing removed, Culture red flag, Rejected by them, Pay or
 low, Not a strong fit, I withdrew, Other). Closed roles keep their reason and date and can
 be reopened. Every role gets a culture check (recent Glassdoor/Blind reviews) before any
 building; a red flag closes it.
+
+**Culture bar (Ben, Dec 17): extremely picky.** Culture now outranks pay. Check Glassdoor,
+Indeed, Blind, Comparably and news before a role goes on the board, not just before building.
+Weigh the last 4-6 months most. Any of these is a red flag and the role is closed (or never added):
+- A pattern of recent reviews (2+ in the last 6 months) naming toxic leadership, burnout,
+  micromanagement, fear, favoritism, or "the culture changed".
+- Layoffs or a reorg in the last 6-12 months, or reviews describing a churning team.
+- Overall rating under 4.0, or under 75% would recommend, or a falling trend.
+Too few recent reviews to judge is "unknown": say so and don't build until Ben decides.
+A yellow flag is no longer built by default; Ben decides.
 
 ## 5. Judgment calls (Ben)
 - Which 3 roles each week.

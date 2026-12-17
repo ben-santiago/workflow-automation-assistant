@@ -25,6 +25,12 @@ update it unless Ben asks for an export.
    reject: pitch enhancement and scale (systems, AI production) instead of repair.
    - Limits: LinkedIn and most company sites are blocked from this environment, so the search
      runs through web search and job aggregators. Ben's LinkedIn alerts cover the gaps.
+   - Boards that read well (Dec 17): builtin.com search pages (`builtin.com/jobs/remote?search=...`;
+     the job's JSON-LD gives the date and allowed countries), the Builtin city sites, remotive.com
+     (each job page lists more creative director jobs) and hirify.me (often archived; check the
+     banner). Fetch them with curl from Bash. The web-fetch helper may not see newly allowed hosts.
+     These block automated readers with their own 403 or challenge page, whatever the network
+     allows: theladders.com, dailyremote.com, weworkremotely.com, himalayas.app, glassdoor.com.
 2. **Pick 3 (Ben).** Choose the week's strongest A roles. Claude moves them to "building" on the board.
 3. **Build (Claude)**, in `job-search/<company-slug>/`:
    - `content.json`: tailoring for this role (see rules below), plus the cover letter text

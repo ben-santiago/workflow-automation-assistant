@@ -16,12 +16,13 @@ EXPERIENCE
 Creative Lead
 Point of Rental Software (Point of Rental and Record360) | Jun 2025 – Present
 - Lead creative for two B2B SaaS brands through a full rebrand. The work spans social (6 platforms), email, print and digital ads, web, tradeshows and an international customer conference (IC26).
-- Built a machine-readable brand design system in Claude Design, version-controlled in GitHub. Slides, one-pagers, mockups and social graphics now start from the brand instead of a blank page.
+- Built a machine-readable brand design system in Claude Code, version-controlled in GitHub, with artifacts tied to it. Slides, one-pagers, mockups and social graphics now start from the brand instead of a blank page.
 - Built an email production system (a Claude Project feeding ActiveCampaign) with tokenized HTML templates and a voice-and-messaging knowledge base. Copy has to be approved before any HTML is generated.
 - Made creative self-serve: template builders and a four-part training program let product and marketing colleagues produce near-final one-pagers and conference slides. Most come back 95–100% done on the first pass.
 - Built code-based tools where output has to be exact: an HTML brand-pattern generator, a branded QR code generator built with Claude Code, and spreadsheet-to-print CMYK business cards.
 - Created a consistent AI mascot character system in Magnific for Rental Intelligence Suite social, cutting each post from 2–3 hours to about 15 minutes.
 - Enforce AI guardrails: no invented statistics or quotes, and human review before anything is published.
+- Run both brands' shared asset libraries: media.pointofrental.com on Google Drive plus Canva brand kits, with naming rules, guidelines, logos and photos.
 
 Marketing & Sales Operations Manager
 Apptricity (enterprise supply chain SaaS, Irving, TX) | Aug 2018 – Apr 2019 · May 2022 – May 2024
@@ -37,14 +38,14 @@ Point of Rental Software | Jul 2019 – May 2022
 
 COO (1-year contract)
 Torch Runner Books | May 2024 – May 2025
-- Launched the imprint's website, newsletter and blog. A lead-magnet summit I ran (interviews, ads and funnel) doubled the email list.
+- Launched the imprint's website, newsletter and blog. Built a writer summit lead magnet: 8 recorded interviews with authors and organization leaders, a gated landing page, thank-you emails and automations. A small Meta campaign took signups from about 100 to 200; it still brings in leads.
 
 Live Broadcast Coordinator
 The Creek Church | Jan 2021 – May 2022
 - Built and trained a team of 12+ volunteer videographers, most with little or no prior experience.
 
 SKILLS & TOOLS
-AI creative systems: Claude (Projects, Design, skills, MCP connectors), Magnific / Nano Banana, prompt and character libraries, HTML/CSS templates, GitHub
+AI creative systems: Claude (Code, Projects, artifacts, skills, MCP connectors), Magnific / Nano Banana, prompt and character libraries, HTML/CSS templates, GitHub
 Design and production: Adobe Illustrator, Photoshop, InDesign, Premiere Pro, Figma, Canva, photography, video production and editing, print
 Marketing ops: HubSpot, Salesforce, ActiveCampaign, ZoomInfo, WordPress / Elementor, Stripo, Asana
 

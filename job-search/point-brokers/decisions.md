@@ -12,3 +12,9 @@
   side of my work: I draft with AI systems, have our content lead review every piece, design the
   webinar graphics, and turn each session into follow-up content. I've filmed, produced and shipped
   webinars myself."
+
+## Approved images (Ben, Dec 18)
+Ben approved the second-round images for reference and reuse. Realistic, diverse, Point's warm yellows and soft blues, all 16:9.
+Repo: point-brokers/images/pb-sb-1..6.jpg, pb-em-2.jpg, pb-em-3.jpg (prompts in image-prompts.md).
+Drive: Job Applications/Point Brokers/Approved images (descriptive file names).
+Rejected: the first-round frames (cropped, mostly white, blurry laptop).

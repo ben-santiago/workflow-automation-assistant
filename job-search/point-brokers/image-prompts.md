@@ -2,50 +2,42 @@
 
 Generate in Magnific or Nano Banana, then save each one as `job-search/point-brokers/images/<id>.jpg` and rebuild.
 
-## Image 1: `point-ad-relief`
-
-Warm natural-light lifestyle photo, square. A homeowner in their late 50s at a kitchen table with paperwork and a mug, looking relieved and calm, soft smile. Cozy, lived-in American home, warm yellow and soft blue tones. Real, unposed, documentary feel. No text, no logos, no visible money.
-
-## Image 2: `point-ad-curious`
-
-Warm lifestyle photo, square. A woman in her 60s on her front porch with a tablet, smiling at the screen, a dog at her feet, a well-kept modest suburban home behind her. Golden hour. Candid and real. No text or logos, screen not legible.
-
-## Image 3: `point-lp-1`
-
-Portrait 4:5 lifestyle photo. Retired man gardening in his backyard, sun hat, content expression. Warm, natural, candid.
-
-## Image 4: `point-lp-2`
-
-Portrait 4:5 lifestyle photo. Young family at a kitchen island, parent helping a child with homework, warm evening light. Candid.
-
-## Image 5: `r360-test-winner`
+## Image 1: `r360-test-winner`
 
 (copied from the Point CD build)
 
-## Image 6: `r360-test-under`
+## Image 2: `r360-test-under`
 
 (copied from the Point CD build)
 
-## Image 7: `pb-sb-1`
+## Image 3: `pb-sb-1`
 
-Cinematic 16:9 video still, warm yellow and soft blue tones, candid, no text or logos. Loan officer on a video call at a home-office desk.
+Realistic documentary photo, 16:9, subject centered with headroom. Black woman loan officer in her 40s at a home-office desk on a headset call, laptop seen from behind. Warm yellows and soft blues, natural light and skin texture, lived-in and not glossy. No text, no logos.
 
-## Image 8: `pb-sb-2`
+## Image 4: `pb-sb-2`
 
-Cinematic 16:9 video still, warm yellow and soft blue tones, candid, no text or logos. Webinar host in a bright studio, soft blue backdrop.
+Realistic documentary photo, 16:9, subject centered with headroom. South Asian man in his 30s hosting a webinar in a bright studio, soft blue wall, warm yellow accent light. Warm yellows and soft blues, natural light and skin texture, lived-in and not glossy. No text, no logos.
 
-## Image 9: `pb-sb-3`
+## Image 5: `pb-sb-3`
 
-Cinematic 16:9 video still, warm yellow and soft blue tones, candid, no text or logos. Retired couple with a loan officer at their kitchen table.
+Realistic documentary photo, 16:9, subject centered with headroom. Latino couple in their late 60s at their kitchen table with an East Asian woman loan officer, looking over a printed page. Warm yellows and soft blues, natural light and skin texture, lived-in and not glossy. No text, no logos.
 
-## Image 10: `pb-sb-4`
+## Image 6: `pb-sb-4`
 
-Cinematic 16:9 video still, warm yellow and soft blue tones, candid, no text or logos. Self-employed woman in her home workshop.
+Realistic documentary photo, 16:9, subject centered with headroom. Self-employed Black man in his 50s in his garage woodworking shop, open door to his front yard. Warm yellows and soft blues, natural light and skin texture, lived-in and not glossy. No text, no logos.
 
-## Image 11: `pb-sb-5`
+## Image 7: `pb-sb-5`
 
-Cinematic 16:9 video still, warm yellow and soft blue tones, candid, no text or logos. Over-the-shoulder shot of an LO at a laptop dashboard.
+Realistic documentary photo, 16:9, subject centered with headroom. Latina woman loan officer in her 30s on a desk phone, writing on a printed checklist, no screens. Warm yellows and soft blues, natural light and skin texture, lived-in and not glossy. No text, no logos.
 
-## Image 12: `pb-sb-6`
+## Image 8: `pb-sb-6`
 
-Cinematic 16:9 video still, warm yellow and soft blue tones, candid, no text or logos. Two presenters in a live Q&A.
+Realistic documentary photo, 16:9, subject centered with headroom. Black woman and East Asian man co-hosting a live Q&A in a bright studio, no screens. Warm yellows and soft blues, natural light and skin texture, lived-in and not glossy. No text, no logos.
+
+## Image 9: `pb-em-2`
+
+Realistic documentary photo, 16:9, subject centered with headroom. Retired Black man in his late 60s in his backyard vegetable garden holding a basket of tomatoes, his house behind him. Warm yellows and soft blues, natural light and skin texture, lived-in and not glossy. No text, no logos.
+
+## Image 10: `pb-em-3`
+
+Realistic documentary photo, 16:9, subject centered with headroom. Latina homeowner in her late 50s at her kitchen table with coffee and a printed page, calm smile. Warm yellows and soft blues, natural light and skin texture, lived-in and not glossy. No text, no logos.

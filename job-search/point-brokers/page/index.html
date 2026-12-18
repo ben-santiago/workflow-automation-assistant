@@ -1,0 +1,409 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Point · Product Marketing Manager (Brokers) concept · Ben Santiago</title><meta name="robots" content="noindex">
+<style>
+@font-face{font-family:"Newsreader";src:url(fonts/newsreader-latin-300-normal.woff2) format("woff2");font-weight:300;font-style:normal;font-display:swap}
+@font-face{font-family:"Newsreader";src:url(fonts/newsreader-latin-400-normal.woff2) format("woff2");font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:"DM Sans";src:url(fonts/dm-sans-latin-400-normal.woff2) format("woff2");font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:"DM Sans";src:url(fonts/dm-sans-latin-500-normal.woff2) format("woff2");font-weight:500;font-style:normal;font-display:swap}
+@font-face{font-family:"DM Sans";src:url(fonts/dm-sans-latin-700-normal.woff2) format("woff2");font-weight:700;font-style:normal;font-display:swap}
+p,li,small,b,span,a,h1,h2,h3,h4,h5,.headline,.re{text-wrap:pretty}
+h1,h2,h3,h4{text-wrap:balance}
+p,li{orphans:2;widows:2}
+:root{--ink:#3B3B3B;--primary:#01679A;--accent:#F4C65D;--accent-ink:#3B3B3B;--bg:#FFFFFF;--soft:#F6F7F9;--line:#E0E4EB;--muted:#707475;--dark:#36465A;--on-dark:#FFFFFF;--ben:#F7941D;
+--head:"Newsreader",Georgia,serif;--body:"DM Sans",system-ui,sans-serif;--hw:300;--r:14px}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;text-size-adjust:100%}
+body{font-family:var(--body);color:var(--ink);background:var(--bg);font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased}
+.wrap{max-width:1080px;margin:0 auto;padding:0 28px}
+h1,h2,h4{font-family:var(--head);font-weight:var(--hw);line-height:1.1;letter-spacing:-.01em}
+h2{font-size:clamp(30px,4.2vw,46px);margin-bottom:18px}
+section{padding:88px 0;border-top:1px solid var(--line)}
+.kicker{font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--primary);font-weight:700;margin-bottom:10px}
+.lede{font-size:19px;max-width:720px;color:var(--ink)}
+.muted{color:var(--muted)}
+.fine{font-size:12.5px;color:var(--muted);line-height:1.45;margin-top:10px}
+.hl{background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 12' preserveAspectRatio='none'%3E%3Cpath d='M2 9 C 50 3, 120 2, 198 6' stroke='%23F4C65D' stroke-width='4' fill='none' stroke-linecap='round'/%3E%3C/svg%3E") no-repeat bottom/100% .28em;padding-bottom:.08em}
+.btn{display:inline-block;background:var(--accent);color:var(--accent-ink);font-weight:700;border-radius:6px;padding:10px 18px;font-size:15px;white-space:nowrap}
+.btn.wide{display:block;text-align:center}
+.logo{height:22px;width:auto;display:block}
+/* image slots */
+.img{position:relative;overflow:hidden;background:var(--soft);aspect-ratio:4/5}
+.img>img{width:100%;height:100%;object-fit:cover;display:block}
+.img.ph{display:flex;align-items:center;justify-content:center;text-align:center;color:var(--muted);font-size:13px;font-weight:700;letter-spacing:.04em;background:linear-gradient(160deg,var(--soft),color-mix(in srgb,var(--accent) 22%,var(--soft)))}
+.img.ph small{font-weight:400;letter-spacing:0}
+.img.shape{clip-path:polygon(50% 0,100% 17%,100% 100%,0 100%,0 17%);border-radius:0 0 var(--r) var(--r)}
+/* top bar + hero */
+.sig{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.sig .wrap{display:flex;justify-content:space-between;align-items:center;height:56px;font-size:14px}
+.sig b{font-weight:700}.sig nav a{color:var(--ink);text-decoration:none;margin-left:20px;opacity:.75}.sig nav a:hover{opacity:1}
+.sig .talk{white-space:nowrap;background:var(--ben);color:#fff;padding:7px 14px;border-radius:6px;opacity:1;font-weight:700}
+.hero{padding:96px 0 72px;border:0}
+.hero h1{font-size:clamp(40px,6.4vw,76px);max-width:900px;margin:8px 0 24px}
+.hero .meta{display:flex;gap:28px;flex-wrap:wrap;margin-top:36px;font-size:14px;color:var(--muted)}
+.hero .meta b{display:block;color:var(--ink);font-size:15px}
+
+
+/* asks table */
+.asks{margin-top:28px;border-top:1px solid var(--line)}
+.ask{display:grid;grid-template-columns:1fr 1.25fr;gap:32px;padding:20px 0;border-bottom:1px solid var(--line)}
+.ask p:first-child{font-weight:700}
+.ask p:last-child{color:var(--ink)}
+.ask .arrow{color:var(--primary);font-weight:700;margin-right:6px}
+/* samples */
+.sample{margin-top:64px}
+.sample-head{display:grid;grid-template-columns:1fr 1.4fr;gap:32px;align-items:end;margin-bottom:24px}
+.sample-head h3{font-family:var(--head);font-weight:var(--hw);font-size:28px;line-height:1.15}
+.sample-head .num{font-size:13px;color:var(--primary);font-weight:700;letter-spacing:.1em}
+.stage{background:var(--soft);border-radius:var(--r);padding:40px}
+.m3d{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(260px,1fr);gap:28px;align-items:start}
+.m3d-view{position:sticky;top:72px;z-index:2;aspect-ratio:4/3;border-radius:calc(var(--r) - 4px);overflow:hidden;background:#DCEFF3;touch-action:none}
+.m3d-view canvas{display:block;width:100%!important;height:100%!important;cursor:grab}.m3d-view canvas:active{cursor:grabbing}
+.m3d-hint{position:absolute;left:12px;bottom:10px;margin:0;font-size:12px;background:rgba(255,255,255,.85);color:var(--ink);padding:4px 10px;border-radius:99px;pointer-events:none}
+.m3d-nogl{display:none;position:absolute;inset:0;margin:0;place-items:center;text-align:center;padding:20px}.m3d.no-webgl .m3d-nogl{display:grid}
+.m3d-spec{margin:0 0 14px;font-size:14px;line-height:1.45}
+.m3d-g{margin-bottom:16px}.m3d-g>p{margin:0 0 8px;font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}.m3d-g>p b{text-transform:none;letter-spacing:0;color:var(--ink);font-weight:600;margin-left:4px}
+.m3d-opts{display:flex;flex-wrap:wrap;gap:8px}
+.m3d .chip{font:inherit;font-size:13px;font-weight:600;border:1.5px solid var(--line);background:var(--bg);color:var(--ink);border-radius:var(--btn-r,99px);padding:7px 12px;cursor:pointer}
+.m3d .chip.on{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.m3d .sw{width:30px;height:30px;border-radius:50%;background:var(--c);border:2px solid rgba(0,0,0,.12);cursor:pointer;padding:0;box-shadow:inset 0 0 0 2px #fff}
+.m3d .sw[data-v="None"]{background:linear-gradient(135deg,#fff 45%,#C33 46%,#C33 54%,#fff 55%)}
+.m3d .sw.on{outline:2px solid var(--ink);outline-offset:2px}
+.m3d input[type=range]{width:100%;accent-color:var(--primary)}.m3d input[type=range]:disabled{opacity:.4}
+.m3d-g small{display:block;font-size:12px;color:var(--muted);margin-top:4px}
+.m3d-fit{font-size:14px;line-height:1.45;margin:0 0 10px;padding:10px 12px;border-radius:10px;background:var(--bg)}
+.m3d-fit.ok{border-left:4px solid #2E8B57}.m3d-fit.warn{border-left:4px solid #C2410C}
+.m3d-fit button{font:inherit;font-size:13px;font-weight:700;margin-top:6px;display:block;border:0;background:var(--primary);color:#fff;border-radius:var(--btn-r,99px);padding:6px 12px;cursor:pointer}
+@media (max-width:820px){.m3d{grid-template-columns:1fr}}
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:24px}
+.tab{font:inherit;font-size:14px;font-weight:700;border:1.5px solid var(--line);background:var(--bg);color:var(--ink);border-radius:99px;padding:8px 16px;cursor:pointer}
+.tab.on{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.ad-wrap{display:grid;grid-template-columns:360px 1fr;gap:40px;align-items:start}
+.phone{background:#fff;border-radius:22px;box-shadow:0 18px 50px rgba(0,0,0,.12);padding:16px 0 14px;overflow:hidden}
+.ad,.mail,.vnote{display:none}.ad.on,.mail.on,.vnote.on{display:block}
+.ad-top{display:flex;align-items:center;gap:10px;padding:0 16px 10px;font-size:13px;line-height:1.2}
+.ad-top .logo{height:16px}.ad-top small{display:block;color:#888;font-size:11.5px}
+.ad-hook{padding:0 16px 12px;font-size:15px;line-height:1.4}
+.ad .img{aspect-ratio:1/1;margin:0 16px}
+/* creative layer */
+.img.cr{container-type:inline-size}
+.cr-layer{position:absolute;inset:0;color:#fff;font-family:var(--body)}
+.cr-copy{position:absolute;max-width:62%}
+.cr-tl{left:7cqw;top:7cqw}.cr-tc{left:7cqw;right:7cqw;top:8cqw;max-width:none;text-align:center}.cr-bl{left:7cqw;bottom:8cqw}
+.cr-copy small{display:block;font-size:3cqw;font-weight:600;letter-spacing:.12em;text-transform:uppercase;opacity:.85;margin-bottom:2.6cqw}
+.cr-copy h5{font-family:var(--head);font-weight:var(--hw,400);font-size:8.6cqw;line-height:1.04;letter-spacing:-.01em;text-wrap:balance}
+.cr-copy h5 .hl{color:inherit}
+.img.adsq{border-radius:var(--r)}
+.ad-flat{display:none;width:calc(100% - 32px);margin:0 16px;height:auto;border-radius:var(--r)}
+@media(max-width:760px){.ad-media.has-flat .img.cr{display:none}.ad-media .ad-flat{display:block}}
+.img.framed>img{visibility:hidden}
+.cr-light{color:var(--ink)}.cr-light .cr-copy h5 .hl{color:var(--hl-color,#F4C65D)}.cr-light .cr-copy small{color:var(--primary);opacity:1}
+.cr-win{position:absolute;aspect-ratio:166/180;clip-path:polygon(50% 0,100% 17%,100% 100%,0 100%,0 17%);border-radius:0 0 1.6cqw 1.6cqw;overflow:hidden}
+.cr-win img{width:100%;height:100%;object-fit:cover;display:block}
+.cr-panel{position:absolute;left:0;right:0;bottom:0;background:var(--bg);clip-path:polygon(0 16%,50% 0,100% 16%,100% 100%,0 100%)}
+.cr-cta{display:inline-block;margin-top:4cqw;background:var(--accent);color:var(--accent-ink);font-weight:700;font-size:3.4cqw;padding:2.2cqw 3.8cqw;border-radius:1cqw;white-space:nowrap}
+.cr-field{display:flex;align-items:stretch;gap:1.6cqw;margin-top:4.4cqw;background:#fff;padding:2.2cqw;border-radius:1.6cqw;box-shadow:0 1.4cqw 4cqw rgba(30,40,60,.10)}
+.cr-field span{flex:1;border:1px solid var(--line);border-radius:.8cqw;padding:2.4cqw 2.6cqw;font-size:3.2cqw;color:var(--muted);white-space:nowrap}
+.cr-field b{background:var(--accent);color:var(--accent-ink);border-radius:.8cqw;padding:2.4cqw 3.4cqw;font-size:3.2cqw;white-space:nowrap;display:flex;align-items:center}
+.cr-copy p{font-size:3.6cqw;line-height:1.35;margin-top:2.6cqw;opacity:.92;text-wrap:balance}
+.cr-label{position:absolute;transform:translate(-50%,-50%);font-size:3.2cqw;font-weight:600;letter-spacing:.02em;white-space:nowrap;text-shadow:0 1px 8px rgba(0,0,0,.25)}
+.cr-quad{position:absolute;left:0;top:0;transform-origin:0 0;display:flex;align-items:center;justify-content:center;font-weight:600;letter-spacing:.02em;white-space:nowrap;color:rgba(255,255,255,.96);text-shadow:0 1px 6px rgba(0,30,40,.28)}
+.cr-quad>span{position:absolute;left:0;right:0;text-align:center;transform:translateY(-50%)}
+.cr-card{position:absolute;padding:3.2cqw 3.4cqw;border-radius:2.6cqw;background:rgba(255,250,246,.16);border:1px solid rgba(255,255,255,.38);backdrop-filter:blur(14px) saturate(1.2);-webkit-backdrop-filter:blur(14px) saturate(1.2);box-shadow:0 2cqw 6cqw rgba(10,20,30,.18)}
+.cr-card small{display:block;font-size:2.2cqw;font-weight:700;letter-spacing:.12em;color:#D5FF9F;margin-bottom:1.4cqw}
+.cr-card b{display:block;font-family:var(--head);font-weight:400;font-size:4.4cqw;line-height:1.12;margin-bottom:1.4cqw;text-wrap:balance}
+.cr-card p{font-size:2.8cqw;line-height:1.35;opacity:.95}
+.cr-acts{display:flex;gap:1.4cqw;margin-top:2.4cqw}
+.cr-acts span{flex:1 1 0;min-width:0;display:inline-flex;align-items:center;justify-content:center;box-sizing:border-box;height:6cqw;padding:0 1.2cqw;font-size:2.2cqw;line-height:1;font-weight:700;border-radius:1cqw;white-space:nowrap;border:1px solid transparent}
+.cr-acts .go{background:#D5FF9F;border-color:#D5FF9F;color:#160F29}.cr-acts .ghost{border-color:rgba(255,255,255,.6)}
+/* channel tiles: message mockups in code around a hub, joined by lines */
+.cr-links{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+.cr-links line{stroke:rgba(213,255,159,.55);stroke-width:.25;stroke-dasharray:.8 .9}
+.cr-tile{position:absolute;transform:translate(-50%,-50%);padding:2.2cqw 2.4cqw;border-radius:2.2cqw;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.34);backdrop-filter:blur(12px) saturate(1.2);-webkit-backdrop-filter:blur(12px) saturate(1.2);box-shadow:0 1.6cqw 5cqw rgba(8,12,30,.28);color:#fff}
+.cr-tile .th{display:flex;align-items:center;gap:1.2cqw;font-size:1.9cqw;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:#D5FF9F;margin-bottom:1.2cqw}
+.cr-tile .th i{display:inline-flex;align-items:center;justify-content:center;width:3.4cqw;height:3.4cqw;border-radius:.9cqw;background:rgba(213,255,159,.18);font-style:normal;font-size:2cqw}
+.cr-tile .th em{margin-left:auto;font-style:normal;font-weight:500;letter-spacing:0;text-transform:none;color:rgba(255,255,255,.7)}
+.cr-tile b{display:block;font-size:2.7cqw;font-weight:600;line-height:1.25}
+.cr-tile p{font-size:2.3cqw;line-height:1.35;opacity:.85;margin-top:.6cqw}
+.cr-tile .bub{display:block;background:#D5FF9F;color:#160F29;font-size:2.4cqw;line-height:1.3;padding:1.2cqw 1.8cqw;border-radius:2cqw 2cqw 2cqw .5cqw}
+.cr-tile .btn2{display:inline-flex;align-items:center;height:4.6cqw;margin-top:1.4cqw;padding:0 2cqw;border-radius:.9cqw;background:#fff;color:#160F29;font-size:2.1cqw;font-weight:700}
+.cr-card-light{background:rgba(255,255,255,.94);border-color:rgba(255,255,255,.9);color:#3B3B3B;box-shadow:0 2cqw 7cqw rgba(0,0,0,.22)}
+.cr-card-light small{color:#F4C65D}.cr-card-light b{font-size:3.9cqw}.cr-card-light p{opacity:.8}
+.cr-card-light .cr-acts span{border-radius:6px}
+.cr-card-light .cr-acts .go{background:#3B3B3B;border-color:#3B3B3B;color:#fff}.cr-card-light .cr-acts .ghost{border-color:#E0E4EB;color:#3B3B3B}
+.cr-logo{position:absolute;height:4.4cqw;width:auto}
+.cr-logo-bl{left:7cqw;bottom:7cqw}.cr-logo-br{right:7cqw;bottom:7cqw}.cr-logo-tl{left:7cqw;top:7cqw}
+.ad-foot{display:flex;justify-content:space-between;align-items:center;gap:10px;background:#f4f4f4;margin:12px 16px 0;padding:12px;border-radius:10px;font-size:14px;line-height:1.3}
+.ad-foot small{display:block;color:#888;font-size:11.5px;text-transform:uppercase}
+.ad-foot .btn{font-size:13px;padding:8px 12px}
+.ad .fine{padding:0 16px}
+.vnotes b{font-family:var(--head);font-weight:var(--hw);font-size:24px;display:block;margin-bottom:8px}
+.vnotes p{font-size:17px}
+/* postcard */
+.postcard-wrap{text-align:center}
+.postcard{perspective:1600px;max-width:760px;margin:0 auto}
+.pc-inner{position:relative;aspect-ratio:9/6;transition:transform .8s cubic-bezier(.2,.7,.2,1);transform-style:preserve-3d}
+.postcard.flipped .pc-inner{transform:rotateY(180deg)}
+.pc-face{position:absolute;inset:0;backface-visibility:hidden;background:#fff;border-radius:6px;box-shadow:0 18px 50px rgba(0,0,0,.14);display:grid;text-align:left;overflow:hidden}
+.pc-front{grid-template-columns:1.15fr 1fr;align-items:center;gap:20px;padding:34px}
+.pc-front .logo{margin-bottom:22px}
+.pc-front h4{font-size:clamp(22px,3.2vw,36px);margin-bottom:12px}
+.pc-front p{font-size:14.5px;margin-bottom:18px}
+.pc-front .img{aspect-ratio:4/5}
+.pc-back{transform:rotateY(180deg);grid-template-columns:1.2fr 1fr;gap:24px;padding:28px 30px;font-size:13.5px}
+.pc-left{display:flex;flex-direction:column;justify-content:space-between}
+.pc-back h4{font-size:26px;margin-bottom:12px}
+.pc-back ol{font-size:15px}
+.pc-back ol{padding-left:18px;margin-bottom:14px}.pc-back li{margin:3px 0}
+.qr{display:flex;align-items:center;gap:10px;margin-bottom:12px}
+.mock{margin:34px auto 0;max-width:900px;text-align:left}.mock .img{border-radius:var(--r)}
+.mock figcaption{font-size:14px;color:var(--muted);margin-top:10px;text-align:center}
+.mock-face{mix-blend-mode:multiply;display:block;overflow:hidden}.mock-face img{position:absolute;inset:0;width:100%;height:100%;display:block;max-width:none}
+.qr-real{width:64px;height:64px;color:var(--ink);flex:none}.qr-real svg{width:100%;height:100%;display:block}
+.qr-box{width:58px;height:58px;background:repeating-conic-gradient(var(--ink) 0 25%,#fff 0 50%) 0 0/14.5px 14.5px;border:4px solid #fff;outline:2px solid var(--ink)}
+.qr small{font-size:11.5px;line-height:1.35}
+.disclose{border:1.5px dashed var(--muted);color:var(--muted);font-size:10.5px;line-height:1.35;padding:7px 9px;border-radius:4px}
+.pc-right{border-left:1px solid var(--line);padding-left:22px;display:flex;flex-direction:column;justify-content:space-between}
+.stamp{align-self:flex-end;border:1.5px solid var(--ink);font-size:10px;padding:8px 10px;text-align:center;line-height:1.2}
+.addr i{display:block;height:9px;background:var(--line);border-radius:3px;margin:9px 0;width:85%}.addr i:first-child{width:60%}
+.code{font-size:11px;color:var(--muted)}
+.flip{font:inherit;font-weight:700;margin-top:22px;background:none;border:1.5px solid var(--ink);color:var(--ink);border-radius:99px;padding:9px 20px;cursor:pointer}
+/* landing */
+.browser{background:#fff;border-radius:12px;box-shadow:0 18px 50px rgba(0,0,0,.12);overflow:hidden}
+.bar{display:flex;align-items:center;gap:6px;background:#eceff2;padding:10px 14px}
+.bar i{width:10px;height:10px;border-radius:50%;background:#cfd3d8}
+.bar span{margin-left:14px;background:#fff;border-radius:6px;padding:3px 12px;font-size:12px;color:#777;flex:1;max-width:360px}
+.lp{background:#FAFAFA;padding:0 0 44px}
+.lp-nav{display:flex;justify-content:space-between;align-items:center;padding:18px 28px;font-size:14px}
+.lp-hero{text-align:center;max-width:620px;margin:0 auto;padding:12px 24px 0}
+.lp-imgs{display:flex;gap:10px;justify-content:center;margin-bottom:22px}
+.lp-imgs .img{width:130px}
+.lp-imgs .img:nth-child(2){transform:translateY(-12px)}
+.lp-hero h4{font-size:clamp(30px,4.4vw,48px);margin-bottom:14px}
+.lp-hero p{font-size:16px;margin-bottom:22px}
+.lp-form{background:#fff;border-radius:14px;padding:18px;box-shadow:0 10px 30px rgba(0,0,0,.08);text-align:center}
+.field{border:1px solid #dcdfe3;border-radius:6px;padding:12px;color:#999;margin-bottom:10px;font-size:15px}
+.lp-form small{display:block;margin-top:12px;font-size:12px;color:var(--muted)}
+.match{margin-top:14px;font-weight:700;color:var(--primary);font-size:15px}
+/* brand sheet */
+.sheet{display:grid;grid-template-columns:minmax(0,1fr);gap:34px}
+.sw-row{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(120px,100%),1fr));gap:16px}.sw{min-width:0}.sw small{overflow-wrap:anywhere}
+.sw i{display:block;height:88px;border-radius:var(--r);border:1px solid var(--line);margin-bottom:10px}
+.sw b{display:block;font-size:15px}.sw small{font-size:12.5px;color:var(--muted)}
+.type-row{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+.ty{background:#fff;border-radius:var(--r);padding:22px;min-width:0}
+.ty small{display:block;color:var(--muted);font-size:12.5px}
+.ty .t-head{font-family:var(--head);font-weight:var(--hw);font-size:40px;line-height:1.1;margin:8px 0}
+.ty .t-body{font-size:18px;margin:8px 0 10px}
+.rules{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+.rules h5{font-size:13px;letter-spacing:.12em;text-transform:uppercase;margin-bottom:8px}
+.rules ul{padding-left:18px;font-size:15.5px}.rules li{margin:5px 0}
+/* email + deck */
+.inbox{background:#fff;border-radius:14px;box-shadow:0 18px 50px rgba(0,0,0,.12);overflow:hidden}
+.mail-head{padding:14px 18px;border-bottom:1px solid #eee;font-size:14px;line-height:1.35}.mail-head small{display:block;color:#888}
+.mail-body{padding:24px}.mail-body .logo{margin-bottom:18px}.mail-body .img{aspect-ratio:16/9;border-radius:8px;margin-bottom:18px}
+.mail-body h4{font-size:26px;margin-bottom:10px}.mail-body p{font-size:15px;margin-bottom:18px}
+.dpane{display:none}.dpane.on{display:block}
+.dpaper{background:#fff;color:#222;border-radius:12px;box-shadow:0 18px 50px rgba(0,0,0,.10);padding:32px 36px;max-width:860px;margin:0 auto}
+.dtop{display:flex;justify-content:space-between;align-items:center;gap:12px;border-bottom:1px solid var(--line);padding-bottom:14px;margin-bottom:20px}.dtop .logo{height:22px;width:auto}.dtop small{font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);text-align:right}
+.dpaper h4{font-size:28px;margin-bottom:14px}.dpaper h5{font-family:var(--body);font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--primary);margin:22px 0 8px}
+.dpaper p,.dpaper li{font-size:15.5px;line-height:1.55}.dpaper p{margin-bottom:10px}.dpaper ul,.dpaper ol{padding-left:20px;margin-bottom:10px}.dpaper li{margin-bottom:6px}
+.dnote{background:var(--soft);border-left:3px solid var(--accent);padding:10px 14px;border-radius:6px;font-size:14px!important}
+.dpaper blockquote{border-left:3px solid var(--primary);padding:4px 0 4px 16px;margin:10px 0 14px;font-size:16px;font-style:italic}
+.dtable{overflow-x:auto;margin:8px 0 14px}.dtable table{border-collapse:collapse;width:100%;font-size:14px;line-height:1.45}
+.dtable th,.dtable td{text-align:left;vertical-align:top;padding:10px 12px;border-bottom:1px solid var(--line)}.dtable thead th{font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}.dtable tbody th{font-weight:700;min-width:120px}
+.board{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.frame{background:#fff;border-radius:12px;overflow:hidden;box-shadow:0 10px 30px rgba(0,0,0,.08);margin:0}
+.frame .img{aspect-ratio:16/9;border-radius:0}.frame figcaption{padding:14px 16px 16px;font-size:14px;line-height:1.45;color:#222}
+.frame small{display:block;font-size:11px;letter-spacing:.08em;color:var(--muted);margin-bottom:4px}.frame b{display:block;font-size:16px;margin-bottom:6px}
+.frame p{margin-bottom:6px}.frame i{font-style:normal;font-size:10.5px;font-weight:700;letter-spacing:.08em;color:var(--primary);margin-right:4px}
+.board-docs{margin-top:32px}
+@media (max-width:820px){.dtable thead{display:none}.dtable tr{display:block;border-bottom:1px solid var(--line);padding:10px 0}.dtable th,.dtable td{display:block;border:0;padding:3px 0}.dtable td[data-l]::before{content:attr(data-l);display:block;font-size:10.5px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);margin-top:6px}.board{grid-template-columns:1fr}.dpaper{padding:22px 18px}.dpaper h4{font-size:23px}}
+.deck{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}
+.slide{aspect-ratio:16/9;background:var(--dark);color:var(--on-dark);border-radius:10px;padding:22px;display:flex;flex-direction:column;justify-content:flex-end}
+.slide small{opacity:.7;font-size:11px;letter-spacing:.1em;text-transform:uppercase}.slide h4{font-size:22px;margin:6px 0}.slide p{font-size:13px;opacity:.85}
+/* measure */
+.loop{display:grid;grid-template-columns:repeat(6,1fr);gap:10px;margin:30px 0 40px;counter-reset:s}
+.loop div{background:var(--soft);border-radius:var(--r);padding:16px;font-size:14.5px;line-height:1.4;position:relative}
+.loop div::before{counter-increment:s;content:counter(s);display:block;font-family:var(--head);font-size:30px;color:var(--primary);margin-bottom:6px}
+.metrics{display:grid;grid-template-columns:repeat(auto-fit,minmax(420px,1fr));gap:0 48px}
+.metric{display:grid;grid-template-columns:190px 1fr;gap:16px;padding:14px 0;border-bottom:1px solid var(--line);font-size:15.5px}
+.metric b{font-weight:700}
+.gaps{margin-top:28px;border-top:1px solid var(--line)}
+.gap{display:grid;grid-template-columns:1fr 1.2fr 1.2fr;gap:28px;padding:20px 0;border-bottom:1px solid var(--line)}
+.gap-h{padding:12px 0;font-size:12.5px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+.gap p:last-child{color:var(--ink)}
+@media(max-width:760px){.gap{grid-template-columns:1fr;gap:8px}.gap-h{display:none}.gap p:nth-child(2)::before{content:"Today: ";font-weight:700}.gap p:nth-child(3)::before{content:"Plan: ";font-weight:700}}
+.note{margin-top:26px;background:var(--soft);border-left:4px solid var(--accent);padding:16px 20px;border-radius:0 var(--r) var(--r) 0;font-size:15.5px}
+/* plan */
+.plan{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:30px}
+.phase{background:var(--soft);border-radius:var(--r);padding:26px;cursor:pointer;transition:transform .2s}
+.phase:hover{transform:translateY(-3px)}
+.phase .days{font-family:var(--head);font-size:54px;line-height:1;color:var(--primary)}
+.phase h4{font-size:22px;margin:10px 0 6px}
+.phase ul{padding-left:18px;font-size:15px;margin-top:12px;display:none}.phase.open ul{display:block}.phase li{margin:6px 0}
+.phase .more{font-size:13px;font-weight:700;color:var(--primary);margin-top:10px}
+.phase.open .more{display:none}
+/* AI + proof */
+.two{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-top:26px}
+.card{background:var(--soft);border-radius:var(--r);padding:26px}
+.card h4{font-size:22px;margin-bottom:10px}.card ul{padding-left:18px;font-size:15.5px}.card li{margin:6px 0}
+.toggle{display:inline-flex;border:1.5px solid var(--ink);border-radius:99px;overflow:hidden;margin:20px 0}
+.toggle button{font:inherit;font-weight:700;font-size:14px;border:0;background:none;color:var(--ink);padding:8px 18px;cursor:pointer}
+.toggle button.on{background:var(--ink);color:var(--bg)}
+.proof-row{display:grid;grid-template-columns:1.1fr 1.4fr .8fr;gap:20px;padding:16px 0;border-bottom:1px solid var(--line);align-items:baseline}
+.proof-row .v{font-size:17px}.proof-row .v .now{display:none}.show-now .proof-row .v .now{display:inline}.show-now .proof-row .v .before{display:none}
+.proof-row .big{font-family:var(--head);font-size:30px;color:var(--primary);line-height:1}.proof-row .big small{display:block;font-family:var(--body);font-size:12.5px;color:var(--muted)}
+/* test case */
+.test{margin:34px 0 54px}
+.test h3{font-family:var(--head);font-weight:var(--hw);font-size:clamp(26px,3vw,34px);margin-bottom:6px}
+.t-meta{color:var(--muted);font-size:14.5px;margin-bottom:24px}
+.t-ads{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+.t-ad{position:relative;background:var(--soft);border-radius:var(--r);padding:18px;border:2px solid transparent}
+.t-ad.win{border-color:var(--accent);background:#fff;box-shadow:0 14px 40px rgba(0,0,0,.07)}
+.t-tag{display:inline-block;font-size:12px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;padding:5px 12px;border-radius:99px;background:var(--line);color:var(--ink);margin-bottom:12px}
+.t-ad.win .t-tag{background:var(--accent);color:var(--accentInk,var(--ink))}
+.t-frame{aspect-ratio:1/1;background:var(--dark);border-radius:10px;overflow:hidden;display:flex;justify-content:center}
+.t-frame img{height:100%;width:auto;max-width:100%;object-fit:contain;display:block}
+.t-ad h4{font-size:21px;margin:16px 0 2px}.t-angle{font-size:14px;color:var(--muted);margin-bottom:14px}
+.t-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.t-stats div{background:#fff;border-radius:8px;padding:10px 12px;border:1px solid var(--line)}
+.t-ad.win .t-stats div{background:var(--soft);border-color:transparent}
+.t-stats small{display:block;font-size:12px;color:var(--muted)}
+.t-stats b{font-family:var(--head);font-size:clamp(22px,2.4vw,30px);line-height:1.15;color:var(--ink)}
+.t-ad.win .t-stats b{color:var(--primary)}
+.test h5{font-size:13px;letter-spacing:.12em;text-transform:uppercase;margin:34px 0 12px}
+.t-acct{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.t-acct div{border-top:3px solid var(--primary);padding-top:12px}
+.t-acct small{display:block;font-size:13px;color:var(--muted)}
+.t-acct p{font-size:17px;margin:4px 0}.t-acct .was{color:var(--muted)}.t-acct b{font-family:var(--head);font-size:30px;color:var(--primary)}
+.t-acct em{font-style:normal;font-size:13px;color:var(--muted)}
+.t-sub{font-family:var(--head);font-weight:var(--hw);font-size:clamp(24px,2.6vw,30px);margin-top:10px}
+@media (max-width:760px){.t-ads,.t-acct{grid-template-columns:1fr}.t-stats{gap:6px}.t-stats div{padding:9px 8px}.t-stats small{font-size:11px;white-space:nowrap}}
+/* close */
+.close{background:var(--dark);color:var(--on-dark);border:0}
+.close .kicker{color:#F4C65D}
+.close .lede{color:var(--on-dark);opacity:.9}
+.close .ctas{display:flex;gap:14px;flex-wrap:wrap;margin-top:30px}
+.close a{font-weight:700;text-decoration:none;border-radius:6px;padding:14px 22px}
+.close .go{background:var(--ben);color:#fff}.close .alt{border:1.5px solid color-mix(in srgb,var(--on-dark) 50%,transparent);color:var(--on-dark)}
+.who{display:flex;gap:16px;align-items:center;margin-top:40px}
+.who img{width:64px;height:64px;border-radius:50%;object-fit:cover}
+.who small{display:block;opacity:.75}
+footer{background:var(--dark);color:var(--on-dark);opacity:.96;font-size:12.5px;padding:0 0 40px}
+footer p{opacity:.6;max-width:820px;border-top:1px solid color-mix(in srgb,var(--on-dark) 20%,transparent);padding-top:20px}
+@media (max-width:820px){
+  .sig .sigtxt{display:none}.hero{padding:56px 0 40px}
+  .metrics{grid-template-columns:1fr}
+  section{padding:64px 0}.stage{padding:20px}
+  .ask,.sample-head,.ad-wrap,.two,.rules,.type-row,.plan{grid-template-columns:1fr}
+  .ty .t-head{font-size:30px}
+  .loop{grid-template-columns:1fr 1fr}.metric{grid-template-columns:1fr;gap:2px}
+  .pc-front{grid-template-columns:1fr;padding:18px}.pc-front .img{display:none}
+  .pc-back{grid-template-columns:1fr;padding:16px;font-size:12px}.pc-right{display:none}
+  .postcard .pc-inner{aspect-ratio:4/5}
+  .proof-row{grid-template-columns:1fr}.sig nav a:not(.talk){display:none}
+  .lp-imgs .img{width:90px}
+}
+
+</style></head><body>
+<header class="sig"><div class="wrap"><span><b>Ben Santiago</b><span class="sigtxt"> · Concept work for Point's broker channel</span></span>
+<nav><a href="#samples">Samples</a><a href="#measure">Measurement</a><a href="#plan">90 days</a><a class="talk" href="#talk">Let's talk</a></nav></div></header>
+
+<section class="hero"><div class="wrap">
+  <p class="kicker">For Point · Product Marketing Manager, broker channel</p>
+  <h1>Helping brokers <span class="hl">say yes</span> to more clients.</h1>
+  <p class="lede">Your broker channel is new, and the posting asks for one person to write the story, arm the partners and turn every webinar into more content. This page is a working sketch of that job: a partner-onboarding webinar with a storyboard, an LO nurture track and newsletter, a message map and talk track, and a case study kit. Product facts come only from point.com and are marked for compliance review.</p>
+  <div class="meta"><div><b>Who</b>Ben Santiago, Creative Lead</div><div><b>What this is</b>Concept work, made for this application</div><div><b>Time to read</b>About 4 minutes</div></div>
+</div></section>
+
+<section id="asks" class=""><div class="wrap"><p class="kicker">The role</p><h2>What you asked for, and <span class="hl">what I'd bring</span>.</h2><p class="lede">Straight from the posting, matched to work I've done or the samples below.</p><div class="asks"><div class="ask"><p>Full-funnel messaging for brokerages, loan officers and homeowners</p><p><span class="arrow">→</span>A message map with one core idea and a version for each audience, so a brokerage owner, an LO and a homeowner each hear what matters to them. See Sample 03.</p></div><div class="ask"><p>Demand gen copy: ads, landing pages, InMail, LO nurture, product emails, monthly newsletter</p><p><span class="arrow">→</span>I create all of our ad creative and built an email system that took us from about 10 emails a month to 30. Sample 02 is a four-email LO nurture track plus a broker newsletter.</p></div><div class="ask"><p>Turn case studies and testimonials into video scripts, blogs and white papers</p><p><span class="arrow">→</span>A case study kit: interview guide, template and a 60-second script, with placeholders until real partners sign off. See Sample 04. I've shot, edited and produced a 12-episode video podcast.</p></div><div class="ask"><p>Sales enablement: talk tracks, objection handling, FAQs, competitive intel</p><p><span class="arrow">→</span>A talk track with objection handling against HELOCs and cash-out refis, written only from what point.com says. See Sample 03.</p></div><div class="ask"><p>Webinar scripts and decks for partner onboarding, and helping host</p><p><span class="arrow">→</span>A 45-minute onboarding webinar: script, run of show, slide outline and storyboard. I recorded 12 live product webinars with a product manager at Apptricity.</p></div><div class="ask"><p>Content governance: compliance and brand review, tagging, audits</p><p><span class="arrow">→</span>Approved copy is pasted in, never regenerated, and a person reviews everything before it ships. I run both of our brands' shared asset libraries today.</p></div></div></div></section>
+
+<section id="samples" class=""><div class="wrap"><p class="kicker">Samples</p><h2>What it could <span class="hl">look like</span>.</h2><p class="lede">Four pieces for one launch moment: onboarding a new brokerage partner. Every product fact comes from point.com. Partner names, quotes and results are placeholders, never invented, and all copy would go through Point's compliance review.</p>
+  <div class="sample" data-kind="storyboard">
+    <div class="sample-head"><div><p class="num">SAMPLE 01</p><h3>Partner onboarding webinar: script, run of show and storyboard</h3></div><p class="muted">The posting asks for webinar scripts and decks for partner onboarding. Here's a 45-minute session for new LOs, with AI storyboard frames for the promo cut and the clips that come after it.</p></div>
+    <div class="stage"><div class="board"><figure class="frame"><div class="img wide" data-id="pb-sb-1"><img src="img/pb-sb-1.jpg" alt=""></div><figcaption><small>0:00 · 01</small><b>Cold open: the client you couldn't help</b><p><i>VO</i> You've had this client. Plenty of equity, a real reason to need cash, and a no from the usual options.</p><p><i>ON SCREEN</i> Plenty of equity. Still told no.</p></figcaption></figure><figure class="frame"><div class="img wide" data-id="pb-sb-2"><img src="img/pb-sb-2.jpg" alt=""></div><figcaption><small>1:00 · 02</small><b>Welcome and what you'll leave with</b><p><i>VO</i> In 45 minutes you'll know who the HEI fits, how to talk about it, and how to submit your first deal.</p><p><i>ON SCREEN</i> Point for brokers · Partner onboarding</p></figcaption></figure><figure class="frame"><div class="img wide" data-id="pb-sb-3"><img src="img/pb-sb-3.jpg" alt=""></div><figcaption><small>5:00 · 03</small><b>Who it's for</b><p><i>VO</i> Point's HEI is built for equity-rich homeowners entering a new phase of life, like retirement.</p><p><i>ON SCREEN</i> No monthly payments · No income requirements</p></figcaption></figure><figure class="frame"><div class="img wide" data-id="pb-sb-4"><img src="img/pb-sb-4.jpg" alt=""></div><figcaption><small>12:00 · 04</small><b>When income docs are the problem</b><p><i>VO</i> Retired, self-employed and fixed-income homeowners who are turned away elsewhere can qualify on home equity alone.</p><p><i>ON SCREEN</i> Qualify on home equity</p></figcaption></figure><figure class="frame"><div class="img wide" data-id="pb-sb-5"><img src="img/pb-sb-5.jpg" alt=""></div><figcaption><small>20:00 · 05</small><b>Live: the partner portal</b><p><i>VO</i> Model the scenario, track every update, and find the underwriting guides and sales FAQs in one place.</p><p><i>ON SCREEN</i> Demo · partner portal</p></figcaption></figure><figure class="frame"><div class="img wide" data-id="pb-sb-6"><img src="img/pb-sb-6.jpg" alt=""></div><figcaption><small>35:00 · 06</small><b>Live Q&amp;A and your first deal</b><p><i>VO</i> Bring us the client you couldn't help last quarter. We'll walk through it together.</p><p><i>ON SCREEN</i> Questions · Next step: submit your first scenario</p></figcaption></figure></div><div class="board-docs"><div class="adset docset"><div class="tabs"><button class="tab on" data-i="0">Script excerpt</button><button class="tab" data-i="1">Run of show</button><button class="tab" data-i="2">Slide outline</button><button class="tab" data-i="3">After the session</button></div><div class="dpane on" data-i="0"><div class="dpaper"><div class="dtop"><img class="logo" src="img/logo-blue.svg" alt="Point logo"><small>Draft · product facts from point.com · for compliance review</small></div><h4>Point for brokers: <span class="hl">say yes</span> to more clients</h4><p class="dnote">Format: 45-minute live webinar for newly signed LOs and brokerage partners. Host from Point marketing, co-host from partnerships. Product lines below are from point.com and go to compliance before rehearsal.</p><h5>Cold open (host, 60 sec)</h5><p>&quot;You've had this client. They've owned their home for years. They have plenty of equity and a real reason to need cash: a renovation, a small business, a gap after a job change. And the usual options said no, or said yes with a monthly payment they didn't want. Today is about that client.&quot;</p><h5>Who it's for (co-host, 6 min)</h5><p>&quot;Point's Home Equity Investment is a cash solution for established homeowners who want equity access without a monthly payment. Point's site describes it as designed for equity-rich homeowners entering a new phase of life. The use cases we see on point.com: home improvement, retirement savings, small business, debt consolidation, education expenses and loss of income.&quot;</p><h5>How it works (co-host, 8 min)</h5><ul><li>Homeowners get a lump sum with no monthly payments, up to $600k based on their equity.</li><li>There's no income requirement, and credit starts at 500.</li><li>They repay in one lump sum any time in the 30-year term, often through a sale or a refinance. No prepayment penalty.</li><li>Because Point invests in the home, the cost depends on the home's change in value. Point's share is capped by the Homeowner Protection Cap, and Point shares in a decline below the appreciation starting value.</li></ul><h5>Your toolkit (host, live demo, 12 min)</h5><p>&quot;Point can sit in first, second or third lien position. Underwriting and eligibility guides, sales support materials and sales FAQs are in the partner portal. Let's open it together and model a scenario.&quot;</p><h5>Close (host, 2 min)</h5><p>&quot;One ask before you go: think of the client you couldn't help last quarter, and bring that scenario to us this week.&quot;</p></div></div><div class="dpane" data-i="1"><div class="dpaper"><div class="dtop"><img class="logo" src="img/logo-blue.svg" alt="Point logo"><small>Draft · product facts from point.com · for compliance review</small></div><h4>Run of <span class="hl">show</span></h4><div class="dtable"><table><thead><tr><th>Time</th><th>Segment</th><th>Owner</th><th>On screen</th></tr></thead><tbody><tr><th>0:00</th><td data-l="Segment">Cold open</td><td data-l="Owner">Host</td><td data-l="On screen">Title card, then camera</td></tr><tr><th>1:00</th><td data-l="Segment">Welcome, agenda, housekeeping</td><td data-l="Owner">Host</td><td data-l="On screen">Agenda slide, Q&amp;A box pinned</td></tr><tr><th>5:00</th><td data-l="Segment">Who the HEI fits</td><td data-l="Owner">Co-host</td><td data-l="On screen">Use-case slide, one scenario</td></tr><tr><th>12:00</th><td data-l="Segment">How it works and what it costs</td><td data-l="Owner">Co-host</td><td data-l="On screen">Repayment and cap explainer</td></tr><tr><th>20:00</th><td data-l="Segment">Partner portal demo</td><td data-l="Owner">Host + partnerships</td><td data-l="On screen">Live screen share</td></tr><tr><th>32:00</th><td data-l="Segment">HEI vs HELOC vs cash-out refi</td><td data-l="Owner">Co-host</td><td data-l="On screen">Comparison slide from point.com FAQ</td></tr><tr><th>35:00</th><td data-l="Segment">Live Q&amp;A</td><td data-l="Owner">Both</td><td data-l="On screen">Questions from chat</td></tr><tr><th>43:00</th><td data-l="Segment">First-deal ask and resources</td><td data-l="Owner">Host</td><td data-l="On screen">Resource Center QR, survey</td></tr></tbody></table></div><p class="dnote">Rehearsal 48 hours before with compliance on the call. Questions we can't answer live go to a follow-up FAQ, not an improvised answer.</p></div></div><div class="dpane" data-i="2"><div class="dpaper"><div class="dtop"><img class="logo" src="img/logo-blue.svg" alt="Point logo"><small>Draft · product facts from point.com · for compliance review</small></div><h4>Slide <span class="hl">outline</span></h4><ol><li>Title: Point for brokers. Say yes to more clients.</li><li>What you'll leave with today (3 points)</li><li>The client you couldn't help (scenario)</li><li>Who the HEI fits: six use cases from point.com</li><li>How it works: lump sum, no monthly payments, 30-year term</li><li>What it costs: shared appreciation, Homeowner Protection Cap, shared decline</li><li>Who qualifies: no income requirement, credit from 500</li><li>Lien position: first, second or third</li><li>Partner portal tour (live)</li><li>HEI vs HELOC vs cash-out refi (point.com comparison)</li><li>When the HEI is not the right fit</li><li>Your first deal: next steps and Resource Center</li><li>Q&amp;A</li></ol><p class="dnote">Built from a slide template so partnerships can reuse it for one-on-one onboarding without a designer.</p></div></div><div class="dpane" data-i="3"><div class="dpaper"><div class="dtop"><img class="logo" src="img/logo-blue.svg" alt="Point logo"><small>Draft · product facts from point.com · for compliance review</small></div><h4>One webinar, <span class="hl">ten pieces</span></h4><p>Every session becomes follow-up content within a week. This is the part I've done most: I design the webinar graphics and turn each session into content.</p><div class="dtable"><table><thead><tr><th>Piece</th><th>For</th><th>From</th></tr></thead><tbody><tr><th>Recap email with replay</th><td data-l="For">Registrants</td><td data-l="From">Recording + slide 3</td></tr><tr><th>3 short clips (30–60 sec)</th><td data-l="For">LinkedIn, InMail follow-ups</td><td data-l="From">Cold open, cost explainer, Q&amp;A highlight</td></tr><tr><th>Blog post: 6 questions LOs asked us</th><td data-l="For">Broker Resource Center</td><td data-l="From">Q&amp;A transcript</td></tr><tr><th>FAQ updates</th><td data-l="For">Resource Center, sales team</td><td data-l="From">Questions we deferred</td></tr><tr><th>Newsletter feature</th><td data-l="For">Monthly broker newsletter</td><td data-l="From">Best Q&amp;A answer</td></tr><tr><th>Objection log</th><td data-l="For">Product marketing, partnerships</td><td data-l="From">Chat questions, tagged</td></tr></tbody></table></div></div></div></div></div></div>
+  </div>
+  <div class="sample" data-kind="emails">
+    <div class="sample-head"><div><p class="num">SAMPLE 02</p><h3>LO nurture track and the monthly broker newsletter</h3></div><p class="muted">Four emails that take a newly registered LO from sign-up to first submitted deal, plus the monthly newsletter. Each one has one job and one call to action.</p></div>
+    <div class="stage"><div class="adset"><div class="tabs"><button class="tab on" data-i="0">1 · Welcome</button><button class="tab" data-i="1">2 · Who it fits</button><button class="tab" data-i="2">3 · The comparison</button><button class="tab" data-i="3">4 · First deal</button><button class="tab" data-i="4">Newsletter</button></div><div class="ad-wrap"><div class="inbox"><div class="mail on" data-i="0">
+        <div class="mail-head"><b>Welcome to Point for brokers</b><small>Your portal login, your partner contact, and one thing to do this week.</small></div>
+        <div class="mail-body"><img class="logo" src="img/logo-blue.svg" alt="Point logo"><div class="img " data-id="pb-sb-2"><img src="img/pb-sb-2.jpg" alt=""></div><h4>You can say yes to <span class="hl">more clients</span> now.</h4><p>Point's Home Equity Investment gives equity-rich homeowners cash with no monthly payments. Your partner portal has the underwriting and eligibility guides, sales materials and FAQs. Start with the 45-minute onboarding webinar.</p><span class="btn">Save your webinar seat</span></div></div><div class="mail" data-i="1">
+        <div class="mail-head"><b>The client the usual options turned away</b><small>Retired, self-employed, fixed income: who qualifies on home equity alone.</small></div>
+        <div class="mail-body"><img class="logo" src="img/logo-blue.svg" alt="Point logo"><div class="img " data-id="point-lp-1"><img src="img/point-lp-1.jpg" alt=""></div><h4>Think of the client you <span class="hl">couldn't help</span>.</h4><p>Retired, self-employed and fixed-income homeowners who are turned away elsewhere can qualify on home equity alone. There's no income requirement, and credit starts at 500. Here are six situations where the HEI fits.</p><span class="btn">See who it fits</span></div></div><div class="mail" data-i="2">
+        <div class="mail-head"><b>HEI, HELOC or cash-out refi?</b><small>A one-page comparison you can send to clients.</small></div>
+        <div class="mail-body"><img class="logo" src="img/logo-blue.svg" alt="Point logo"><div class="img " data-id="point-ad-relief"><img src="img/point-ad-relief.jpg" alt=""></div><h4>Know <span class="hl">when it fits</span>, and when it doesn't.</h4><p>No monthly payments. Repay in one lump sum any time in the 30-year term. Point shares in the home's appreciation, up to a cap, and shares in a decline. Use the one-pager to walk a client through the trade-offs honestly.</p><span class="btn">Get the comparison one-pager</span></div></div><div class="mail" data-i="3">
+        <div class="mail-head"><b>Your first scenario, together</b><small>Bring us one client and we'll model it with you.</small></div>
+        <div class="mail-body"><img class="logo" src="img/logo-blue.svg" alt="Point logo"><div class="img " data-id="pb-sb-5"><img src="img/pb-sb-5.jpg" alt=""></div><h4>Let's model your <span class="hl">first scenario</span>.</h4><p>Point can take first, second or third lien position, and you'll see every update in one place as the deal moves. Bring one client scenario to your partner contact and we'll walk through it with you.</p><span class="btn">Book 15 minutes</span></div></div><div class="mail" data-i="4">
+        <div class="mail-head"><b>Point for brokers · January</b><small>New in the portal, a webinar replay, and the question LOs asked most.</small></div>
+        <div class="mail-body"><img class="logo" src="img/logo-blue.svg" alt="Point logo"><div class="img " data-id="pb-sb-6"><img src="img/pb-sb-6.jpg" alt=""></div><h4>This month in the <span class="hl">broker channel</span>.</h4><p>New in the portal: [feature from product]. Replay: last month's onboarding session, with the 3 best questions. Partner spotlight: [approved partner story]. The question we heard most, answered in 90 seconds.</p><span class="btn">Read the full issue</span></div></div></div><div class="vnotes"><div class="vnote on" data-i="0"><b>1 · Welcome</b><p>Day 0. One job: get them to the onboarding webinar, where activation starts.</p></div><div class="vnote" data-i="1"><b>2 · Who it fits</b><p>Day 3. Turns the product into a face the LO already knows from their pipeline.</p></div><div class="vnote" data-i="2"><b>3 · The comparison</b><p>Day 7. Arms the LO for the objection they'll hear first, with a co-brandable piece.</p></div><div class="vnote" data-i="3"><b>4 · First deal</b><p>Day 14. Only sent if no deal is submitted yet. The goal metric is first submission.</p></div><div class="vnote" data-i="4"><b>Newsletter</b><p>Monthly. A fixed format so it ships on time: one product update, one replay, one partner story, one answer. Brackets stay until a real item is approved.</p></div></div></div></div></div>
+  </div>
+  <div class="sample" data-kind="docs">
+    <div class="sample-head"><div><p class="num">SAMPLE 03</p><h3>Message map and talk track</h3></div><p class="muted">One core message, a version for each audience, and a talk track that handles the HELOC and cash-out refi objections using only what point.com says.</p></div>
+    <div class="stage"><div class="adset docset"><div class="tabs"><button class="tab on" data-i="0">Message map</button><button class="tab" data-i="1">Talk track</button><button class="tab" data-i="2">Objections</button></div><div class="dpane on" data-i="0"><div class="dpaper"><div class="dtop"><img class="logo" src="img/logo-blue.svg" alt="Point logo"><small>Draft · product facts from point.com · for compliance review</small></div><h4>One idea: <span class="hl">say yes</span> to more clients</h4><blockquote>Core message: Point gives you one more answer for equity-rich clients, so you keep the relationship when the usual options say no.</blockquote><div class="dtable"><table><thead><tr><th>Audience</th><th>What they want</th><th>What we say</th><th>Proof from point.com</th><th>Ask</th></tr></thead><tbody><tr><th>Brokerage owner</th><td data-l="What they want">More funded deals, no lost clients, low risk to the brand</td><td data-l="What we say">Add an equity option that keeps clients in your shop when a HELOC or refi doesn't fit.</td><td data-l="Proof from point.com">30,000+ homeowners funded, $2.5B+ in fundings, 4.7 out of 5 rating</td><td data-l="Ask">Become a partner</td></tr><tr><th>Loan officer</th><td data-l="What they want">A yes for clients they'd otherwise turn away, and a deal that moves</td><td data-l="What we say">When income or monthly payments are the problem, the HEI can still work. Track every update in one place.</td><td data-l="Proof from point.com">No income requirement; credit from 500; first, second or third lien position</td><td data-l="Ask">Model a scenario</td></tr><tr><th>Homeowner</th><td data-l="What they want">Cash without a new monthly payment, and no surprises</td><td data-l="What we say">Get cash from your home equity with no monthly payments, and repay on your schedule.</td><td data-l="Proof from point.com">Up to $600k; 30-year term; Homeowner Protection Cap</td><td data-l="Ask">See what you can get</td></tr></tbody></table></div><h5>Proof points (approved list, pasted, never rewritten)</h5><ul><li>No monthly payments</li><li>No income requirements</li><li>No need for perfect credit (500+)</li><li>Flexible 30-year term, no prepayment penalty</li><li>Point participates in both appreciation and depreciation</li><li>Point covers upfront application costs; some fees are reimbursed from the funded amount</li></ul><p class="dnote">Each line traces to a point.com page. Compliance approves the list once; ads, emails and scripts pull from it.</p></div></div><div class="dpane" data-i="1"><div class="dpaper"><div class="dtop"><img class="logo" src="img/logo-blue.svg" alt="Point logo"><small>Draft · product facts from point.com · for compliance review</small></div><h4>LO talk <span class="hl">track</span></h4><h5>Open with the client, not the product</h5><p>&quot;Do you have clients with a lot of equity who needed cash but didn't want, or couldn't get, a monthly payment?&quot;</p><h5>Discovery</h5><ul><li>What does the client need the cash for, and when?</li><li>How long do they plan to stay in the home?</li><li>Is a monthly payment the problem, or qualifying for one?</li><li>How do they expect to repay: a sale, a refinance, other funds?</li></ul><h5>Position</h5><p>&quot;Point's Home Equity Investment gives them a lump sum with no monthly payments. Instead of interest, Point shares in the home's change in value, with a cap on what they'll owe. They repay any time in 30 years, usually when they sell or refinance.&quot;</p><h5>When it's not the right fit</h5><p>Say it out loud. If the client can comfortably carry a payment and expects strong appreciation over a long hold, compare the costs carefully: the payback typically grows over time as the home appreciates. Being honest here is what makes the LO trust the next scenario.</p></div></div><div class="dpane" data-i="2"><div class="dpaper"><div class="dtop"><img class="logo" src="img/logo-blue.svg" alt="Point logo"><small>Draft · product facts from point.com · for compliance review</small></div><h4>Objection <span class="hl">handling</span></h4><div class="dtable"><table><thead><tr><th>They say</th><th>Answer (draft, built on point.com facts)</th></tr></thead><tbody><tr><th>&quot;My client can just get a HELOC.&quot;</th><td data-l="Answer (draft, built on point.com facts)">Maybe, and Point offers HELOCs too. A HELOC comes with a monthly payment. The HEI has no monthly payments and no income requirement, so it fits when either of those is the problem.</td></tr><tr><th>&quot;Isn't a cash-out refi simpler?&quot;</th><td data-l="Answer (draft, built on point.com facts)">A cash-out refi replaces the client's current mortgage. The HEI can sit in first, second or third lien position, so a client with a mortgage they like can access equity without replacing it. [Compliance to confirm wording.]</td></tr><tr><th>&quot;What will it cost my client?&quot;</th><td data-l="Answer (draft, built on point.com facts)">It depends on the home's value when they repay. They pay back the original amount plus a share of appreciation, capped by the Homeowner Protection Cap. Use the cost estimator on point.com to show scenarios.</td></tr><tr><th>&quot;What if home prices drop?&quot;</th><td data-l="Answer (draft, built on point.com facts)">Point shares in the decline below the appreciation starting value, so a client could repay less than they received. Point notes this is not typical.</td></tr><tr><th>&quot;Is this a loan?&quot;</th><td data-l="Answer (draft, built on point.com facts)">Point describes it as an investment in the home: no interest and no monthly payments. The client keeps ownership and repays in one lump sum.</td></tr><tr><th>&quot;How fast does it close?&quot;</th><td data-l="Answer (draft, built on point.com facts)">Prequalifying takes about 60 seconds, and motivated homeowners can close in as little as 3 weeks.</td></tr></tbody></table></div><p class="dnote">Competitive intel lines are drafts. In the role I'd check each against Point's legal guidance and the sales team's real call notes before it ships.</p></div></div></div></div>
+  </div>
+  <div class="sample" data-kind="docs">
+    <div class="sample-head"><div><p class="num">SAMPLE 04</p><h3>Case study kit: from partner call to video, blog and white paper</h3></div><p class="muted">The posting asks to turn case studies and testimonials into scripts, blogs and white papers. This kit makes one interview feed all three, with placeholders until a real partner approves every word.</p></div>
+    <div class="stage"><div class="adset docset"><div class="tabs"><button class="tab on" data-i="0">Interview guide</button><button class="tab" data-i="1">Case study template</button><button class="tab" data-i="2">60-second video</button><button class="tab" data-i="3">Blog + white paper</button></div><div class="dpane on" data-i="0"><div class="dpaper"><div class="dtop"><img class="logo" src="img/logo-blue.svg" alt="Point logo"><small>Template · placeholders only · no invented partners or results</small></div><h4>30-minute partner <span class="hl">interview</span></h4><p class="dnote">Record with permission. Ask for specifics, never lead the answer. Results only go in if the partner confirms them in writing.</p><h5>Before Point</h5><ol><li>Tell me about a client you couldn't help before you offered the HEI.</li><li>What did you say to clients when a HELOC or refi didn't fit?</li></ol><h5>First deal</h5><ol><li>What made you try it with that client?</li><li>What was the hardest part of explaining it? What helped?</li><li>What surprised you in the process?</li></ol><h5>Now</h5><ol><li>How has it changed the conversations you have with clients?</li><li>What would you tell an LO who's on the fence?</li><li>What should Point make easier?</li></ol><p>The last question feeds the insights loop the posting describes, with the power-user group and Advisory Board.</p></div></div><div class="dpane" data-i="1"><div class="dpaper"><div class="dtop"><img class="logo" src="img/logo-blue.svg" alt="Point logo"><small>Template · placeholders only · no invented partners or results</small></div><h4>[Brokerage name]: <span class="hl">[one-line result in their words]</span></h4><div class="dtable"><table><tbody><tr><th>Partner</th><td>[Brokerage, city, state] · [LO name, title]</td></tr><tr><th>The client</th><td>[Situation in one sentence, no personal details]</td></tr><tr><th>The problem</th><td>[Why the usual options didn't fit]</td></tr><tr><th>What they did</th><td>[How the LO used the HEI, steps and timing]</td></tr><tr><th>Result</th><td>[Only results the partner confirms in writing]</td></tr><tr><th>Quote</th><td>[Approved quote, verbatim]</td></tr></tbody></table></div><p class="dnote">Compliance and the partner both sign off before publishing. Homeowner details are changed or removed unless the homeowner gives written consent.</p></div></div><div class="dpane" data-i="2"><div class="dpaper"><div class="dtop"><img class="logo" src="img/logo-blue.svg" alt="Point logo"><small>Template · placeholders only · no invented partners or results</small></div><h4>60-second <span class="hl">partner story</span></h4><div class="dtable"><table><thead><tr><th>Time</th><th>Picture</th><th>Sound</th></tr></thead><tbody><tr><th>0–5s</th><td data-l="Picture">LO at their desk, natural light</td><td data-l="Sound">&quot;[Approved line: the client they couldn't help]&quot;</td></tr><tr><th>5–20s</th><td data-l="Picture">B-roll: the neighborhood, the office</td><td data-l="Sound">LO describes the problem in their words</td></tr><tr><th>20–40s</th><td data-l="Picture">LO on camera, lower third with name and brokerage</td><td data-l="Sound">How the HEI fit, in one or two sentences</td></tr><tr><th>40–52s</th><td data-l="Picture">LO with team or client (with release)</td><td data-l="Sound">&quot;[Approved line: what changed]&quot;</td></tr><tr><th>52–60s</th><td data-l="Picture">End card: Point for brokers</td><td data-l="Sound">&quot;Say yes to more clients.&quot; Partner page URL, disclosures</td></tr></tbody></table></div><p>Cut down from the same interview: a 15-second version for paid social and a 90-second version for the Resource Center.</p></div></div><div class="dpane" data-i="3"><div class="dpaper"><div class="dtop"><img class="logo" src="img/logo-blue.svg" alt="Point logo"><small>Template · placeholders only · no invented partners or results</small></div><h4>One interview, <span class="hl">three formats</span></h4><div class="dtable"><table><thead><tr><th>Format</th><th>Angle</th><th>Length</th></tr></thead><tbody><tr><th>Blog</th><td data-l="Angle">&quot;How [brokerage] keeps clients when the usual options say no&quot;</td><td data-l="Length">700–900 words</td></tr><tr><th>White paper</th><td data-l="Angle">&quot;Equity-rich and turned away: a guide for brokers&quot; (3–4 partner stories, point.com product facts, a comparison table)</td><td data-l="Length">6–8 pages</td></tr><tr><th>Sales one-pager</th><td data-l="Angle">Co-branded version for the brokerage to share</td><td data-l="Length">1 page</td></tr></tbody></table></div><p class="dnote">Tagged by audience, use case and approval date in the Resource Center so old claims get audited and retired on schedule.</p></div></div></div></div>
+  </div></div></section>
+
+<section id="measure" class=""><div class="wrap"><p class="kicker">Measurement</p><h2>How I'd know it's <span class="hl">working</span>.</h2><p class="lede">In a new channel, the content's job is to move a partner from signed up to first deal, and to keep them sending deals. Here's the loop and what I'd watch.</p>
+  <div class="loop"><div>Hear it on broker calls and in the power-user group</div><div>Write the message and run it past compliance once</div><div>Ship it as webinar, email and enablement</div><div>Track partner activation</div><div>Read what moved deals, and what didn't</div><div>Update the message map and the FAQ</div></div>
+  <div class="metrics"><div class="metric"><b>Webinar to first deal</b><span>Share of attendees who submit a scenario within 30 days</span></div><div class="metric"><b>Time to first deal</b><span>Days from partner sign-up to first submitted scenario</span></div><div class="metric"><b>Nurture engagement</b><span>Opens and clicks per email, and which email precedes a submission</span></div><div class="metric"><b>Resource Center use</b><span>Which assets partners download and reuse</span></div><div class="metric"><b>Sales feedback</b><span>Objections heard on calls, tagged weekly</span></div><div class="metric"><b>First-pass compliance approval</b><span>Share of drafts approved without rewrites</span></div><div class="metric"><b>Time to ship</b><span>Brief to live for each piece</span></div></div>
+  <p class="note">Targets come from Point's real baselines in the first 30 days. I won't guess them from the outside.</p></div></section>
+
+<section id="gaps" class=""><div class="wrap"><p class="kicker">Honest gaps</p><h2>Where I'm <span class="hl">lighter</span>, and how I'd close it.</h2><p class="lede">You asked for B2B mortgage experience. I don't have it, so here it is plainly.</p>
+  <div class="gaps"><div class="gap gap-h"><span>You ask for</span><span>Where I am today</span><span>How I close it</span></div><div class="gap"><p><b>B2B mortgage, lending or financial services</b></p><p>None. My B2B work is SaaS: rental software and supply chain.</p><p>Learn the product from your guides and partner calls first. Shadow partnerships for two weeks before writing anything new.</p></div><div class="gap"><p><b>5+ years in product marketing or GTM</b></p><p>Marketing and GTM work under creative and ops titles: sales decks and demos, HubSpot drip campaigns, webinars, lead generation, and leading a sales team.</p><p>Pair with your PMM lead on positioning, and own the content and enablement I've done before.</p></div><div class="gap"><p><b>Writing for a regulated category</b></p><p>I write under strict guardrails (approved copy, no invented claims), but not under lending rules.</p><p>Compliance on the first draft, not the last. A pre-approved proof-point list that every piece pulls from.</p></div></div></div></section>
+
+<section id="plan" class=""><div class="wrap"><p class="kicker">30 · 60 · 90</p><h2>My first <span class="hl">90 days</span>.</h2><p class="lede">Learn the channel, ship the core kit, then build the rhythm. Tap a phase to see the steps.</p>
+  <div class="plan"><div class="phase"><div class="days">30</div><h4>Learn the channel</h4><p>Know the product, the partners and the rules before writing.</p><ul><li>Sit in on broker calls and the power-user group</li><li>Read the underwriting guides and sales FAQs</li><li>Meet compliance and agree on a review lane</li><li>Audit what's in the Broker Resource Center today</li></ul><p class="more">See the steps +</p></div><div class="phase"><div class="days">60</div><h4>Ship the core kit</h4><p>Give every new partner the same strong start.</p><ul><li>Message map and proof-point list, approved</li><li>Onboarding webinar script and deck, first session live</li><li>LO nurture track live and measured</li><li>Talk track and objection FAQ for partnerships</li></ul><p class="more">See the steps +</p></div><div class="phase"><div class="days">90</div><h4>Build the rhythm</h4><p>Turn each session and story into more content.</p><ul><li>Monthly newsletter on a fixed format</li><li>First partner case study, from interview to video</li><li>Webinar-to-content routine (clips, recap, blog)</li><li>Readout: what moved first deals, and what's next</li></ul><p class="more">See the steps +</p></div></div></div></section>
+
+<section id="ai" class=""><div class="wrap"><p class="kicker">AI, with judgment</p><h2>Where AI helps, and where it <span class="hl">doesn't</span>.</h2><p class="lede">The posting asks for daily, responsible AI use. I draft with AI systems, our content lead reviews every piece, and in a regulated category the rules matter as much as the speed.</p>
+  <div class="two"><div class="card"><h4>Where AI helps</h4><ul><li>First drafts of emails, scripts and FAQs from an approved brief</li><li>Turning one webinar into clips, a recap and a blog outline</li><li>Resizing and versioning co-branded collateral</li><li>Tagging and auditing content in the Resource Center</li></ul></div>
+  <div class="card"><h4>Where craft and review win</h4><ul><li>The message and the story</li><li>Every product claim, rate and disclosure: approved copy is pasted in, never regenerated</li><li>Partner quotes and results: only what the partner approves</li><li>Anything a regulator, a broker or a homeowner will read closely</li></ul></div></div></div></section>
+
+<section id="proof" class=""><div class="wrap"><p class="kicker">Proof</p><h2>What this looks like <span class="hl">in practice</span>.</h2><p class="lede">I create all of our ad creative and build the systems behind our content. Here's one real head-to-head test, then the production speed that makes a steady content rhythm possible.</p>
+  <div class="test"><h3>One ad test, <span class="hl">start to finish</span>.</h3><p class="t-meta">Record360 · Meta · EMEA lookalike audience · Nov 18 – Dec 11, 2026 · same ad set, so the creative was the only variable</p><div class="t-ads"><div class="t-ad win"><span class="t-tag">Winner</span><div class="t-frame"><img src="img/r360-test-winner.jpg" alt="“Missed damage costs you.” ad" loading="lazy"></div><h4>“Missed damage costs you.”</h4><p class="t-angle">Cost of a miss · “See it in action” CTA</p><div class="t-stats"><div><small>Leads</small><b>27</b></div><div><small>Click-through</small><b>1.86%</b></div><div><small>Budget share</small><b>89%</b></div></div></div><div class="t-ad"><span class="t-tag">Underperformed</span><div class="t-frame"><img src="img/r360-test-under.jpg" alt="“The chip your inspector missed.” ad" loading="lazy"></div><h4>“The chip your inspector missed.”</h4><p class="t-angle">Human oversight · “Get a demo” CTA</p><div class="t-stats"><div><small>Leads</small><b>0</b></div><div><small>Click-through</small><b>1.58%</b></div><div><small>Budget share</small><b>11%</b></div></div></div></div><p class="fine">The winner received about 8× the budget as the test ran, so read the other ad's zero as a clear signal, not a final verdict. Both got clicks; only the cost-of-a-miss message turned them into leads.</p><h5>Across the Record360 account, after this campaign launched</h5><div class="t-acct"><div><small>Leads per day</small><p><b>2.3×</b></p><em>vs. the 6 days before launch</em></div><div><small>Average cost per lead</small><p><b>−48%</b></p><em>vs. the 6 days before launch</em></div><div><small>Blended click-through</small><p><span class="was">3.78%</span> → <b>2.98%</b></p><em>dipped as spend moved to broader placements</em></div></div><p class="note">What I'd test next: the two ads changed both the message and the CTA, so the test can't say which one did the work. The next round keeps the oversight message and swaps in “See it in action” to isolate it. That's the loop I'd bring to the broker channel: read the result, name what it can't tell you, and design the next test to answer it.</p><p class="fine">I made both ads with our product manager. Our growth marketing manager ran the media. Results pulled from Meta Ads.</p></div>
+  <h3 class="t-sub">Production speed</h3><div class="toggle"><button class="on" data-v="before">Before</button><button data-v="now">Now</button></div>
+  <div class="proof"><div class="proof-row"><b>Marketing emails</b><span class="v"><span class="before">~½ day each; 10/month</span><span class="now">Minutes each; up to 30/month</span></span><span class="big">3×<small>output, ~90% less time</small></span></div><div class="proof-row"><b>Slide decks</b><span class="v"><span class="before">~1 day of design, 2–3 day turnaround</span><span class="now">~4 min from outline</span></span><span class="big">90%+<small>less time</small></span></div><div class="proof-row"><b>One-pagers</b><span class="v"><span class="before">1–3 hrs each</span><span class="now">~10 min with review</span></span><span class="big">80%+<small>less time</small></span></div><div class="proof-row"><b>Social carousels</b><span class="v"><span class="before">45+ min each</span><span class="now">50–70 in ~20 min</span></span><span class="big">95%+<small>less time</small></span></div><div class="proof-row"><b>Record360 ad sets</b><span class="v"><span class="before">~2 days per set</span><span class="now">1–2 hrs</span></span><span class="big">85%+<small>less time</small></span></div></div>
+  <p class="fine">(conservative estimates, refined over 6–9 months of iteration). Real numbers from my current role at Point of Rental Software.</p></div></section>
+
+<section id="talk" class="close"><div class="wrap">
+  <p class="kicker">Next step</p>
+  <h2>Let's <span class="hl">talk it through</span>.</h2>
+  <p class="lede">This is a sketch from the outside, and I know the broker channel has rules I'd learn first. I'd love to hear what partners are asking for and pressure-test this with you.</p>
+  <div class="ctas"><a class="go" href="mailto:bensantiagophotography@gmail.com?subject=Point%20Product%20Marketing%20Manager%20(brokers)%3A%20let's%20talk">Email me</a><a class="alt" href="https://linkedin.com/in/ben-santiago" target="_blank" rel="noopener">Connect on LinkedIn</a></div>
+  <div class="who"><img src="img/headshot.jpg" alt="Ben Santiago"><div><b>Ben Santiago</b><small>Creative Lead · B2B Content &amp; Video · Fort Worth, TX</small></div></div>
+</div></section>
+<footer><div class="wrap"><p>Concept work by Ben Santiago to show how I'd approach the Product Marketing Manager role for Point's broker channel. Not affiliated with or approved by Point. Point's name, logo and brand elements belong to Point and appear only inside sample mockups. Product facts are taken from point.com as of December 2026 and would go through Point's compliance review. Partner names, quotes and results are placeholders. Storyboard frames are AI concept images. No numbers on this page are Point's results except those quoted from point.com. Fonts are close free matches to Point's licensed typefaces.</p></div></footer>
+
+<script>
+// Map each quad label onto its tile face (corner points in % of the image: TL,TR,BR,BL).
+window.fitQuads=function(){document.querySelectorAll('.cr-quad').forEach(el=>{
+  const R=el.closest('.img').getBoundingClientRect(), W=R.width, H=R.height; if(!W) return;
+  const q=el.dataset.quad.split(',').map((n,i)=>n/100*(i%2?H:W)), [x0,y0,x1,y1,x2,y2,x3,y3]=q;
+  const w=(Math.hypot(x1-x0,y1-y0)+Math.hypot(x2-x3,y2-y3))/2, h=(Math.hypot(x3-x0,y3-y0)+Math.hypot(x2-x1,y2-y1))/2;
+  const dx1=x1-x2,dx2=x3-x2,dx3=x0-x1+x2-x3,dy1=y1-y2,dy2=y3-y2,dy3=y0-y1+y2-y3,det=dx1*dy2-dx2*dy1;
+  const g=(dx3*dy2-dx2*dy3)/det, k=(dx1*dy3-dx3*dy1)/det;
+  const a=x1-x0+g*x1,b=x3-x0+k*x3,d=y1-y0+g*y1,e=y3-y0+k*y3;
+  el.style.width=w+'px';el.style.height=h+'px';el.style.fontSize=(0.032*W)+'px';
+  el.style.transform='matrix3d('+[a/w,d/w,0,g/w,b/h,e/h,0,k/h,0,0,1,0,x0,y0,0,1].join(',')+')';
+});};
+document.querySelectorAll('.adset').forEach(set=>{
+  set.querySelectorAll('.tab').forEach(t=>t.onclick=()=>{
+    const i=t.dataset.i;
+    set.querySelectorAll('[data-i]').forEach(el=>el.classList.toggle('on',el.dataset.i===i));
+    fitQuads();
+  });
+});
+fitQuads();addEventListener('resize',fitQuads);document.fonts&&document.fonts.ready.then(fitQuads);
+document.querySelectorAll('.flip').forEach(b=>b.onclick=()=>b.previousElementSibling.classList.toggle('flipped'));
+document.querySelectorAll('.phase').forEach(p=>p.onclick=()=>p.classList.toggle('open'));
+document.querySelectorAll('.toggle button').forEach(b=>b.onclick=()=>{
+  b.parentNode.querySelectorAll('button').forEach(x=>x.classList.toggle('on',x===b));
+  document.querySelector('#proof').classList.toggle('show-now',b.dataset.v==='now');
+});
+</script>
+
+
+</body></html>

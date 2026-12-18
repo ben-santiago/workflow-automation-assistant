@@ -1,0 +1,57 @@
+{
+ "role": "Product Marketing Manager (broker channel)",
+ "company": "Point",
+ "source": "Greenhouse job 8934029002 (first published Nov 9, 2026, updated Dec 2; remote, TX eligible; Tier 3 $106,300–$131,250, Tier 2 $113,100–$139,650, Tier 1 $127,500–$157,500, plus equity)",
+ "contact": [
+  "Fort Worth, TX",
+  "bensantiagophotography@gmail.com",
+  "860-830-4013",
+  "linkedin.com/in/ben-santiago"
+ ],
+ "footer": "Ben Santiago · bensantiagophotography@gmail.com · linkedin.com/in/ben-santiago",
+ "headline": "Creative Lead · B2B Content, Email & Video · AI Systems",
+ "summary": "I'm a creative lead who writes, designs and ships B2B content, and builds the systems that keep it consistent. I create all of our ad creative and built an email system that tripled our output in a quarter of the time. I've recorded 12 live product webinars with a product manager and produced a 12-episode video podcast. I draft with AI systems, our content lead reviews every piece, approved copy is never regenerated, and nothing ships without a human review.",
+ "impactPick": [
+  "email",
+  "podcast",
+  "selfserve",
+  "adsets"
+ ],
+ "impactNote": "(time savings are conservative estimates)",
+ "includeSystemsPage": false,
+ "jobBullets": {
+  "0": [
+   "Lead creative for two B2B SaaS brands through a full rebrand, across social (6 platforms), email, print and digital ads, web, tradeshows and an international customer conference (IC26).",
+   "Built an email production system (a Claude Project feeding ActiveCampaign) with tokenized HTML templates and a voice-and-messaging knowledge base. Copy has to be approved before any HTML is generated. Output went from about 10 emails a month to 30, in a quarter of the time.",
+   "Created two 360AI Meta ad concepts with our product manager and tested them head to head with our growth marketing manager. The cost-of-a-miss message drove 27 leads to the other's 0, and after launch the account's cost per lead fell 48% with 2.3× the leads per day.",
+   "Made content self-serve: template builders and a four-part training program let product and marketing colleagues produce near-final one-pagers and conference slides. Most come back 95–100% done on the first pass.",
+   "Built a machine-readable brand design system in Claude Code, version-controlled in GitHub, so slides, one-pagers and social start from the brand's rules instead of a blank page.",
+   "Run both brands' shared asset libraries (Google Drive plus Canva brand kits) with naming rules, guidelines, logos and photos.",
+   "Enforce AI guardrails: no invented stats or quotes, approved copy is never regenerated, and a person reviews before anything ships."
+  ]
+ },
+ "coverLetter": {
+  "re": "Re: Product Marketing Manager, broker channel, Point",
+  "greeting": "Dear Point Hiring Team,",
+  "paragraphs": [
+   "Your broker channel needs one person to write the story, arm the partners and turn every session and customer story into more content. That's the part of marketing I've done most: I write it, design it, film it and build the system that keeps it consistent.",
+   "At Point of Rental Software I create all of our ad creative. In one head-to-head Meta test, my concept drove 27 leads to the other's 0. I built an email system that only generates HTML from approved copy, which took us from about 10 emails a month to 30 in a quarter of the time. At Apptricity I built HubSpot drip campaigns, rebuilt the sales deck and demo, recorded 12 live product webinars with our product manager, and produced a 12-episode video podcast.",
+   "You may have seen my name for the Creative Director role. The broker channel fits a different side of my work: I draft with AI systems, have our content lead review every piece, design the webinar graphics, and turn each session into follow-up content. I've filmed, produced and shipped webinars myself.",
+   "Where I'm lighter: I haven't worked in mortgage or lending, and I haven't written under lending compliance. I'd learn the product from your guides and partner calls before writing anything new, and bring compliance in on the first draft, not the last.",
+   "I built a concept for the broker channel: an onboarding webinar with a storyboard, an LO nurture track, a message map and talk track, and a case study kit, using only facts from point.com. The QR code below opens it. I'd welcome a conversation."
+  ],
+  "signoff": "Thank you,"
+ },
+ "gaps": [
+  "B2B mortgage, lending or financial services: none. Named in the letter and on the page.",
+  "5+ years PMM/GTM: GTM work under creative and ops titles (sales deck and demo, drip campaigns, webinars, lead gen, leading sales). Don't call yourself a PMM.",
+  "Regulated writing: strict AI and approval guardrails, but not lending compliance. Say so.",
+  "Pay: Tier 3 (TX) tops at $131,250, just over the $130K floor. Ask which tier applies to Fort Worth.",
+  "Culture passes (checked for the CD role): Glassdoor 4.5, 89% recommend. Point screened you out of the CD role on Dec 13; the letter names it plainly.",
+  "Posted Nov 9, updated Dec 2: confirm it's still open when you apply."
+ ],
+ "portfolio": {
+  "url": "https://claude.ai/artifact/G5vjZYzu4MssjattY2wLw4",
+  "display": "https://ben-santiago.s.gy/point-brokers"
+ }
+}

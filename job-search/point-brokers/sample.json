@@ -1,0 +1,968 @@
+{
+ "pageTitle": "Point · Product Marketing Manager (Brokers) concept · Ben Santiago",
+ "signature": "Concept work for Point's broker channel",
+ "brand": {
+  "name": "Point",
+  "logo": "brand/logo-blue.svg",
+  "logoWhite": "brand/logo-white.svg",
+  "colors": {
+   "ink": "#3B3B3B",
+   "primary": "#01679A",
+   "accent": "#F4C65D",
+   "accentInk": "#3B3B3B",
+   "bg": "#FFFFFF",
+   "soft": "#F6F7F9",
+   "pageSoft": "#FAFAFA",
+   "line": "#E0E4EB",
+   "muted": "#707475",
+   "dark": "#36465A",
+   "onDark": "#FFFFFF",
+   "onDarkAccent": "#F4C65D"
+  },
+  "fonts": {
+   "head": {
+    "family": "Newsreader",
+    "fallback": "Georgia,serif",
+    "weight": 300,
+    "files": [
+     {
+      "file": "newsreader-latin-300-normal.woff2",
+      "weight": 300
+     },
+     {
+      "file": "newsreader-latin-400-normal.woff2",
+      "weight": 400
+     }
+    ]
+   },
+   "body": {
+    "family": "DM Sans",
+    "fallback": "system-ui,sans-serif",
+    "files": [
+     {
+      "file": "dm-sans-latin-400-normal.woff2",
+      "weight": 400
+     },
+     {
+      "file": "dm-sans-latin-500-normal.woff2",
+      "weight": 500
+     },
+     {
+      "file": "dm-sans-latin-700-normal.woff2",
+      "weight": 700
+     }
+    ]
+   }
+  },
+  "fontNote": "Point uses ITC Century (headlines) and Circular (text). Both are licensed, so this page uses close free matches: Newsreader and DM Sans.",
+  "highlight": "swoosh",
+  "imageShape": "house",
+  "radius": "14px",
+  "buttonRadius": "6px"
+ },
+ "hero": {
+  "eyebrow": "For Point · Product Marketing Manager, broker channel",
+  "title": "Helping brokers *say yes* to more clients.",
+  "intro": "Your broker channel is new, and the posting asks for one person to write the story, arm the partners and turn every webinar into more content. This page is a working sketch of that job: a partner-onboarding webinar with a storyboard, an LO nurture track and newsletter, a message map and talk track, and a case study kit. Product facts come only from point.com and are marked for compliance review.",
+  "meta": [
+   [
+    "Who",
+    "Ben Santiago, Creative Lead"
+   ],
+   [
+    "What this is",
+    "Concept work, made for this application"
+   ],
+   [
+    "Time to read",
+    "About 4 minutes"
+   ]
+  ]
+ },
+ "asks": {
+  "kicker": "The role",
+  "title": "What you asked for, and *what I'd bring*.",
+  "intro": "Straight from the posting, matched to work I've done or the samples below.",
+  "rows": [
+   [
+    "Full-funnel messaging for brokerages, loan officers and homeowners",
+    "A message map with one core idea and a version for each audience, so a brokerage owner, an LO and a homeowner each hear what matters to them. See Sample 03."
+   ],
+   [
+    "Demand gen copy: ads, landing pages, InMail, LO nurture, product emails, monthly newsletter",
+    "I create all of our ad creative and built an email system that took us from about 10 emails a month to 30. Sample 02 is a four-email LO nurture track plus a broker newsletter."
+   ],
+   [
+    "Turn case studies and testimonials into video scripts, blogs and white papers",
+    "A case study kit: interview guide, template and a 60-second script, with placeholders until real partners sign off. See Sample 04. I've shot, edited and produced a 12-episode video podcast."
+   ],
+   [
+    "Sales enablement: talk tracks, objection handling, FAQs, competitive intel",
+    "A talk track with objection handling against HELOCs and cash-out refis, written only from what point.com says. See Sample 03."
+   ],
+   [
+    "Webinar scripts and decks for partner onboarding, and helping host",
+    "A 45-minute onboarding webinar: script, run of show, slide outline and storyboard. I recorded 12 live product webinars with a product manager at Apptricity."
+   ],
+   [
+    "Content governance: compliance and brand review, tagging, audits",
+    "Approved copy is pasted in, never regenerated, and a person reviews everything before it ships. I run both of our brands' shared asset libraries today."
+   ]
+  ]
+ },
+ "samplesIntro": {
+  "kicker": "Samples",
+  "title": "What it could *look like*.",
+  "intro": "Four pieces for one launch moment: onboarding a new brokerage partner. Every product fact comes from point.com. Partner names, quotes and results are placeholders, never invented, and all copy would go through Point's compliance review."
+ },
+ "samples": [
+  {
+   "kind": "storyboard",
+   "title": "Partner onboarding webinar: script, run of show and storyboard",
+   "why": "The posting asks for webinar scripts and decks for partner onboarding. Here's a 45-minute session for new LOs, with AI storyboard frames for the promo cut and the clips that come after it.",
+   "tag": "Draft · product facts from point.com · for compliance review",
+   "frames": [
+    {
+     "image": "pb-sb-1",
+     "time": "0:00",
+     "title": "Cold open: the client you couldn't help",
+     "vo": "You've had this client. Plenty of equity, a real reason to need cash, and a no from the usual options.",
+     "screen": "Plenty of equity. Still told no."
+    },
+    {
+     "image": "pb-sb-2",
+     "time": "1:00",
+     "title": "Welcome and what you'll leave with",
+     "vo": "In 45 minutes you'll know who the HEI fits, how to talk about it, and how to submit your first deal.",
+     "screen": "Point for brokers · Partner onboarding"
+    },
+    {
+     "image": "pb-sb-3",
+     "time": "5:00",
+     "title": "Who it's for",
+     "vo": "Point's HEI is built for equity-rich homeowners entering a new phase of life, like retirement.",
+     "screen": "No monthly payments · No income requirements"
+    },
+    {
+     "image": "pb-sb-4",
+     "time": "12:00",
+     "title": "When income docs are the problem",
+     "vo": "Retired, self-employed and fixed-income homeowners who are turned away elsewhere can qualify on home equity alone.",
+     "screen": "Qualify on home equity"
+    },
+    {
+     "image": "pb-sb-5",
+     "time": "20:00",
+     "title": "Live: the partner portal",
+     "vo": "Model the scenario, track every update, and find the underwriting guides and sales FAQs in one place.",
+     "screen": "Demo · partner portal"
+    },
+    {
+     "image": "pb-sb-6",
+     "time": "35:00",
+     "title": "Live Q&A and your first deal",
+     "vo": "Bring us the client you couldn't help last quarter. We'll walk through it together.",
+     "screen": "Questions · Next step: submit your first scenario"
+    }
+   ],
+   "docs": {
+    "tabs": [
+     {
+      "label": "Script excerpt",
+      "title": "Point for brokers: *say yes* to more clients",
+      "blocks": [
+       {
+        "note": "Format: 45-minute live webinar for newly signed LOs and brokerage partners. Host from Point marketing, co-host from partnerships. Product lines below are from point.com and go to compliance before rehearsal."
+       },
+       {
+        "h": "Cold open (host, 60 sec)"
+       },
+       {
+        "p": "\"You've had this client. They've owned their home for years. They have plenty of equity and a real reason to need cash: a renovation, a small business, a gap after a job change. And the usual options said no, or said yes with a monthly payment they didn't want. Today is about that client.\""
+       },
+       {
+        "h": "Who it's for (co-host, 6 min)"
+       },
+       {
+        "p": "\"Point's Home Equity Investment is a cash solution for established homeowners who want equity access without a monthly payment. Point's site describes it as designed for equity-rich homeowners entering a new phase of life. The use cases we see on point.com: home improvement, retirement savings, small business, debt consolidation, education expenses and loss of income.\""
+       },
+       {
+        "h": "How it works (co-host, 8 min)"
+       },
+       {
+        "ul": [
+         "Homeowners get a lump sum with no monthly payments, up to $600k based on their equity.",
+         "There's no income requirement, and credit starts at 500.",
+         "They repay in one lump sum any time in the 30-year term, often through a sale or a refinance. No prepayment penalty.",
+         "Because Point invests in the home, the cost depends on the home's change in value. Point's share is capped by the Homeowner Protection Cap, and Point shares in a decline below the appreciation starting value."
+        ]
+       },
+       {
+        "h": "Your toolkit (host, live demo, 12 min)"
+       },
+       {
+        "p": "\"Point can sit in first, second or third lien position. Underwriting and eligibility guides, sales support materials and sales FAQs are in the partner portal. Let's open it together and model a scenario.\""
+       },
+       {
+        "h": "Close (host, 2 min)"
+       },
+       {
+        "p": "\"One ask before you go: think of the client you couldn't help last quarter, and bring that scenario to us this week.\""
+       }
+      ]
+     },
+     {
+      "label": "Run of show",
+      "title": "Run of *show*",
+      "blocks": [
+       {
+        "table": {
+         "head": [
+          "Time",
+          "Segment",
+          "Owner",
+          "On screen"
+         ],
+         "rows": [
+          [
+           "0:00",
+           "Cold open",
+           "Host",
+           "Title card, then camera"
+          ],
+          [
+           "1:00",
+           "Welcome, agenda, housekeeping",
+           "Host",
+           "Agenda slide, Q&A box pinned"
+          ],
+          [
+           "5:00",
+           "Who the HEI fits",
+           "Co-host",
+           "Use-case slide, one scenario"
+          ],
+          [
+           "12:00",
+           "How it works and what it costs",
+           "Co-host",
+           "Repayment and cap explainer"
+          ],
+          [
+           "20:00",
+           "Partner portal demo",
+           "Host + partnerships",
+           "Live screen share"
+          ],
+          [
+           "32:00",
+           "HEI vs HELOC vs cash-out refi",
+           "Co-host",
+           "Comparison slide from point.com FAQ"
+          ],
+          [
+           "35:00",
+           "Live Q&A",
+           "Both",
+           "Questions from chat"
+          ],
+          [
+           "43:00",
+           "First-deal ask and resources",
+           "Host",
+           "Resource Center QR, survey"
+          ]
+         ]
+        }
+       },
+       {
+        "note": "Rehearsal 48 hours before with compliance on the call. Questions we can't answer live go to a follow-up FAQ, not an improvised answer."
+       }
+      ]
+     },
+     {
+      "label": "Slide outline",
+      "title": "Slide *outline*",
+      "blocks": [
+       {
+        "ol": [
+         "Title: Point for brokers. Say yes to more clients.",
+         "What you'll leave with today (3 points)",
+         "The client you couldn't help (scenario)",
+         "Who the HEI fits: six use cases from point.com",
+         "How it works: lump sum, no monthly payments, 30-year term",
+         "What it costs: shared appreciation, Homeowner Protection Cap, shared decline",
+         "Who qualifies: no income requirement, credit from 500",
+         "Lien position: first, second or third",
+         "Partner portal tour (live)",
+         "HEI vs HELOC vs cash-out refi (point.com comparison)",
+         "When the HEI is not the right fit",
+         "Your first deal: next steps and Resource Center",
+         "Q&A"
+        ]
+       },
+       {
+        "note": "Built from a slide template so partnerships can reuse it for one-on-one onboarding without a designer."
+       }
+      ]
+     },
+     {
+      "label": "After the session",
+      "title": "One webinar, *ten pieces*",
+      "blocks": [
+       {
+        "p": "Every session becomes follow-up content within a week. This is the part I've done most: I design the webinar graphics and turn each session into content."
+       },
+       {
+        "table": {
+         "head": [
+          "Piece",
+          "For",
+          "From"
+         ],
+         "rows": [
+          [
+           "Recap email with replay",
+           "Registrants",
+           "Recording + slide 3"
+          ],
+          [
+           "3 short clips (30–60 sec)",
+           "LinkedIn, InMail follow-ups",
+           "Cold open, cost explainer, Q&A highlight"
+          ],
+          [
+           "Blog post: 6 questions LOs asked us",
+           "Broker Resource Center",
+           "Q&A transcript"
+          ],
+          [
+           "FAQ updates",
+           "Resource Center, sales team",
+           "Questions we deferred"
+          ],
+          [
+           "Newsletter feature",
+           "Monthly broker newsletter",
+           "Best Q&A answer"
+          ],
+          [
+           "Objection log",
+           "Product marketing, partnerships",
+           "Chat questions, tagged"
+          ]
+         ]
+        }
+       }
+      ]
+     }
+    ]
+   },
+   "note": "Storyboard frames are AI concept images for planning only."
+  },
+  {
+   "kind": "emails",
+   "title": "LO nurture track and the monthly broker newsletter",
+   "why": "Four emails that take a newly registered LO from sign-up to first submitted deal, plus the monthly newsletter. Each one has one job and one call to action.",
+   "items": [
+    {
+     "label": "1 · Welcome",
+     "subject": "Welcome to Point for brokers",
+     "preheader": "Your portal login, your partner contact, and one thing to do this week.",
+     "image": "pb-sb-2",
+     "headline": "You can say yes to *more clients* now.",
+     "body": "Point's Home Equity Investment gives equity-rich homeowners cash with no monthly payments. Your partner portal has the underwriting and eligibility guides, sales materials and FAQs. Start with the 45-minute onboarding webinar.",
+     "cta": "Save your webinar seat",
+     "why": "Day 0. One job: get them to the onboarding webinar, where activation starts."
+    },
+    {
+     "label": "2 · Who it fits",
+     "subject": "The client the usual options turned away",
+     "preheader": "Retired, self-employed, fixed income: who qualifies on home equity alone.",
+     "image": "point-lp-1",
+     "headline": "Think of the client you *couldn't help*.",
+     "body": "Retired, self-employed and fixed-income homeowners who are turned away elsewhere can qualify on home equity alone. There's no income requirement, and credit starts at 500. Here are six situations where the HEI fits.",
+     "cta": "See who it fits",
+     "why": "Day 3. Turns the product into a face the LO already knows from their pipeline."
+    },
+    {
+     "label": "3 · The comparison",
+     "subject": "HEI, HELOC or cash-out refi?",
+     "preheader": "A one-page comparison you can send to clients.",
+     "image": "point-ad-relief",
+     "headline": "Know *when it fits*, and when it doesn't.",
+     "body": "No monthly payments. Repay in one lump sum any time in the 30-year term. Point shares in the home's appreciation, up to a cap, and shares in a decline. Use the one-pager to walk a client through the trade-offs honestly.",
+     "cta": "Get the comparison one-pager",
+     "why": "Day 7. Arms the LO for the objection they'll hear first, with a co-brandable piece."
+    },
+    {
+     "label": "4 · First deal",
+     "subject": "Your first scenario, together",
+     "preheader": "Bring us one client and we'll model it with you.",
+     "image": "pb-sb-5",
+     "headline": "Let's model your *first scenario*.",
+     "body": "Point can take first, second or third lien position, and you'll see every update in one place as the deal moves. Bring one client scenario to your partner contact and we'll walk through it with you.",
+     "cta": "Book 15 minutes",
+     "why": "Day 14. Only sent if no deal is submitted yet. The goal metric is first submission."
+    },
+    {
+     "label": "Newsletter",
+     "subject": "Point for brokers · January",
+     "preheader": "New in the portal, a webinar replay, and the question LOs asked most.",
+     "image": "pb-sb-6",
+     "headline": "This month in the *broker channel*.",
+     "body": "New in the portal: [feature from product]. Replay: last month's onboarding session, with the 3 best questions. Partner spotlight: [approved partner story]. The question we heard most, answered in 90 seconds.",
+     "cta": "Read the full issue",
+     "why": "Monthly. A fixed format so it ships on time: one product update, one replay, one partner story, one answer. Brackets stay until a real item is approved."
+    }
+   ]
+  },
+  {
+   "kind": "docs",
+   "title": "Message map and talk track",
+   "why": "One core message, a version for each audience, and a talk track that handles the HELOC and cash-out refi objections using only what point.com says.",
+   "tag": "Draft · product facts from point.com · for compliance review",
+   "tabs": [
+    {
+     "label": "Message map",
+     "title": "One idea: *say yes* to more clients",
+     "blocks": [
+      {
+       "quote": "Core message: Point gives you one more answer for equity-rich clients, so you keep the relationship when the usual options say no."
+      },
+      {
+       "table": {
+        "head": [
+         "Audience",
+         "What they want",
+         "What we say",
+         "Proof from point.com",
+         "Ask"
+        ],
+        "rows": [
+         [
+          "Brokerage owner",
+          "More funded deals, no lost clients, low risk to the brand",
+          "Add an equity option that keeps clients in your shop when a HELOC or refi doesn't fit.",
+          "30,000+ homeowners funded, $2.5B+ in fundings, 4.7 out of 5 rating",
+          "Become a partner"
+         ],
+         [
+          "Loan officer",
+          "A yes for clients they'd otherwise turn away, and a deal that moves",
+          "When income or monthly payments are the problem, the HEI can still work. Track every update in one place.",
+          "No income requirement; credit from 500; first, second or third lien position",
+          "Model a scenario"
+         ],
+         [
+          "Homeowner",
+          "Cash without a new monthly payment, and no surprises",
+          "Get cash from your home equity with no monthly payments, and repay on your schedule.",
+          "Up to $600k; 30-year term; Homeowner Protection Cap",
+          "See what you can get"
+         ]
+        ]
+       }
+      },
+      {
+       "h": "Proof points (approved list, pasted, never rewritten)"
+      },
+      {
+       "ul": [
+        "No monthly payments",
+        "No income requirements",
+        "No need for perfect credit (500+)",
+        "Flexible 30-year term, no prepayment penalty",
+        "Point participates in both appreciation and depreciation",
+        "Point covers upfront application costs; some fees are reimbursed from the funded amount"
+       ]
+      },
+      {
+       "note": "Each line traces to a point.com page. Compliance approves the list once; ads, emails and scripts pull from it."
+      }
+     ]
+    },
+    {
+     "label": "Talk track",
+     "title": "LO talk *track*",
+     "blocks": [
+      {
+       "h": "Open with the client, not the product"
+      },
+      {
+       "p": "\"Do you have clients with a lot of equity who needed cash but didn't want, or couldn't get, a monthly payment?\""
+      },
+      {
+       "h": "Discovery"
+      },
+      {
+       "ul": [
+        "What does the client need the cash for, and when?",
+        "How long do they plan to stay in the home?",
+        "Is a monthly payment the problem, or qualifying for one?",
+        "How do they expect to repay: a sale, a refinance, other funds?"
+       ]
+      },
+      {
+       "h": "Position"
+      },
+      {
+       "p": "\"Point's Home Equity Investment gives them a lump sum with no monthly payments. Instead of interest, Point shares in the home's change in value, with a cap on what they'll owe. They repay any time in 30 years, usually when they sell or refinance.\""
+      },
+      {
+       "h": "When it's not the right fit"
+      },
+      {
+       "p": "Say it out loud. If the client can comfortably carry a payment and expects strong appreciation over a long hold, compare the costs carefully: the payback typically grows over time as the home appreciates. Being honest here is what makes the LO trust the next scenario."
+      }
+     ]
+    },
+    {
+     "label": "Objections",
+     "title": "Objection *handling*",
+     "blocks": [
+      {
+       "table": {
+        "head": [
+         "They say",
+         "Answer (draft, built on point.com facts)"
+        ],
+        "rows": [
+         [
+          "\"My client can just get a HELOC.\"",
+          "Maybe, and Point offers HELOCs too. A HELOC comes with a monthly payment. The HEI has no monthly payments and no income requirement, so it fits when either of those is the problem."
+         ],
+         [
+          "\"Isn't a cash-out refi simpler?\"",
+          "A cash-out refi replaces the client's current mortgage. The HEI can sit in first, second or third lien position, so a client with a mortgage they like can access equity without replacing it. [Compliance to confirm wording.]"
+         ],
+         [
+          "\"What will it cost my client?\"",
+          "It depends on the home's value when they repay. They pay back the original amount plus a share of appreciation, capped by the Homeowner Protection Cap. Use the cost estimator on point.com to show scenarios."
+         ],
+         [
+          "\"What if home prices drop?\"",
+          "Point shares in the decline below the appreciation starting value, so a client could repay less than they received. Point notes this is not typical."
+         ],
+         [
+          "\"Is this a loan?\"",
+          "Point describes it as an investment in the home: no interest and no monthly payments. The client keeps ownership and repays in one lump sum."
+         ],
+         [
+          "\"How fast does it close?\"",
+          "Prequalifying takes about 60 seconds, and motivated homeowners can close in as little as 3 weeks."
+         ]
+        ]
+       }
+      },
+      {
+       "note": "Competitive intel lines are drafts. In the role I'd check each against Point's legal guidance and the sales team's real call notes before it ships."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "docs",
+   "title": "Case study kit: from partner call to video, blog and white paper",
+   "why": "The posting asks to turn case studies and testimonials into scripts, blogs and white papers. This kit makes one interview feed all three, with placeholders until a real partner approves every word.",
+   "tag": "Template · placeholders only · no invented partners or results",
+   "tabs": [
+    {
+     "label": "Interview guide",
+     "title": "30-minute partner *interview*",
+     "blocks": [
+      {
+       "note": "Record with permission. Ask for specifics, never lead the answer. Results only go in if the partner confirms them in writing."
+      },
+      {
+       "h": "Before Point"
+      },
+      {
+       "ol": [
+        "Tell me about a client you couldn't help before you offered the HEI.",
+        "What did you say to clients when a HELOC or refi didn't fit?"
+       ]
+      },
+      {
+       "h": "First deal"
+      },
+      {
+       "ol": [
+        "What made you try it with that client?",
+        "What was the hardest part of explaining it? What helped?",
+        "What surprised you in the process?"
+       ]
+      },
+      {
+       "h": "Now"
+      },
+      {
+       "ol": [
+        "How has it changed the conversations you have with clients?",
+        "What would you tell an LO who's on the fence?",
+        "What should Point make easier?"
+       ]
+      },
+      {
+       "p": "The last question feeds the insights loop the posting describes, with the power-user group and Advisory Board."
+      }
+     ]
+    },
+    {
+     "label": "Case study template",
+     "title": "[Brokerage name]: *[one-line result in their words]*",
+     "blocks": [
+      {
+       "table": {
+        "rows": [
+         [
+          "Partner",
+          "[Brokerage, city, state] · [LO name, title]"
+         ],
+         [
+          "The client",
+          "[Situation in one sentence, no personal details]"
+         ],
+         [
+          "The problem",
+          "[Why the usual options didn't fit]"
+         ],
+         [
+          "What they did",
+          "[How the LO used the HEI, steps and timing]"
+         ],
+         [
+          "Result",
+          "[Only results the partner confirms in writing]"
+         ],
+         [
+          "Quote",
+          "[Approved quote, verbatim]"
+         ]
+        ]
+       }
+      },
+      {
+       "note": "Compliance and the partner both sign off before publishing. Homeowner details are changed or removed unless the homeowner gives written consent."
+      }
+     ]
+    },
+    {
+     "label": "60-second video",
+     "title": "60-second *partner story*",
+     "blocks": [
+      {
+       "table": {
+        "head": [
+         "Time",
+         "Picture",
+         "Sound"
+        ],
+        "rows": [
+         [
+          "0–5s",
+          "LO at their desk, natural light",
+          "\"[Approved line: the client they couldn't help]\""
+         ],
+         [
+          "5–20s",
+          "B-roll: the neighborhood, the office",
+          "LO describes the problem in their words"
+         ],
+         [
+          "20–40s",
+          "LO on camera, lower third with name and brokerage",
+          "How the HEI fit, in one or two sentences"
+         ],
+         [
+          "40–52s",
+          "LO with team or client (with release)",
+          "\"[Approved line: what changed]\""
+         ],
+         [
+          "52–60s",
+          "End card: Point for brokers",
+          "\"Say yes to more clients.\" Partner page URL, disclosures"
+         ]
+        ]
+       }
+      },
+      {
+       "p": "Cut down from the same interview: a 15-second version for paid social and a 90-second version for the Resource Center."
+      }
+     ]
+    },
+    {
+     "label": "Blog + white paper",
+     "title": "One interview, *three formats*",
+     "blocks": [
+      {
+       "table": {
+        "head": [
+         "Format",
+         "Angle",
+         "Length"
+        ],
+        "rows": [
+         [
+          "Blog",
+          "\"How [brokerage] keeps clients when the usual options say no\"",
+          "700–900 words"
+         ],
+         [
+          "White paper",
+          "\"Equity-rich and turned away: a guide for brokers\" (3–4 partner stories, point.com product facts, a comparison table)",
+          "6–8 pages"
+         ],
+         [
+          "Sales one-pager",
+          "Co-branded version for the brokerage to share",
+          "1 page"
+         ]
+        ]
+       }
+      },
+      {
+       "note": "Tagged by audience, use case and approval date in the Resource Center so old claims get audited and retired on schedule."
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "measure": {
+  "kicker": "Measurement",
+  "title": "How I'd know it's *working*.",
+  "intro": "In a new channel, the content's job is to move a partner from signed up to first deal, and to keep them sending deals. Here's the loop and what I'd watch.",
+  "loop": [
+   "Hear it on broker calls and in the power-user group",
+   "Write the message and run it past compliance once",
+   "Ship it as webinar, email and enablement",
+   "Track partner activation",
+   "Read what moved deals, and what didn't",
+   "Update the message map and the FAQ"
+  ],
+  "metrics": [
+   [
+    "Webinar to first deal",
+    "Share of attendees who submit a scenario within 30 days"
+   ],
+   [
+    "Time to first deal",
+    "Days from partner sign-up to first submitted scenario"
+   ],
+   [
+    "Nurture engagement",
+    "Opens and clicks per email, and which email precedes a submission"
+   ],
+   [
+    "Resource Center use",
+    "Which assets partners download and reuse"
+   ],
+   [
+    "Sales feedback",
+    "Objections heard on calls, tagged weekly"
+   ],
+   [
+    "First-pass compliance approval",
+    "Share of drafts approved without rewrites"
+   ],
+   [
+    "Time to ship",
+    "Brief to live for each piece"
+   ]
+  ],
+  "note": "Targets come from Point's real baselines in the first 30 days. I won't guess them from the outside."
+ },
+ "gaps": {
+  "kicker": "Honest gaps",
+  "title": "Where I'm *lighter*, and how I'd close it.",
+  "intro": "You asked for B2B mortgage experience. I don't have it, so here it is plainly.",
+  "cols": [
+   "You ask for",
+   "Where I am today",
+   "How I close it"
+  ],
+  "rows": [
+   [
+    "B2B mortgage, lending or financial services",
+    "None. My B2B work is SaaS: rental software and supply chain.",
+    "Learn the product from your guides and partner calls first. Shadow partnerships for two weeks before writing anything new."
+   ],
+   [
+    "5+ years in product marketing or GTM",
+    "Marketing and GTM work under creative and ops titles: sales decks and demos, HubSpot drip campaigns, webinars, lead generation, and leading a sales team.",
+    "Pair with your PMM lead on positioning, and own the content and enablement I've done before."
+   ],
+   [
+    "Writing for a regulated category",
+    "I write under strict guardrails (approved copy, no invented claims), but not under lending rules.",
+    "Compliance on the first draft, not the last. A pre-approved proof-point list that every piece pulls from."
+   ]
+  ]
+ },
+ "plan": {
+  "kicker": "30 · 60 · 90",
+  "title": "My first *90 days*.",
+  "intro": "Learn the channel, ship the core kit, then build the rhythm. Tap a phase to see the steps.",
+  "phases": [
+   {
+    "days": "30",
+    "title": "Learn the channel",
+    "goal": "Know the product, the partners and the rules before writing.",
+    "items": [
+     "Sit in on broker calls and the power-user group",
+     "Read the underwriting guides and sales FAQs",
+     "Meet compliance and agree on a review lane",
+     "Audit what's in the Broker Resource Center today"
+    ]
+   },
+   {
+    "days": "60",
+    "title": "Ship the core kit",
+    "goal": "Give every new partner the same strong start.",
+    "items": [
+     "Message map and proof-point list, approved",
+     "Onboarding webinar script and deck, first session live",
+     "LO nurture track live and measured",
+     "Talk track and objection FAQ for partnerships"
+    ]
+   },
+   {
+    "days": "90",
+    "title": "Build the rhythm",
+    "goal": "Turn each session and story into more content.",
+    "items": [
+     "Monthly newsletter on a fixed format",
+     "First partner case study, from interview to video",
+     "Webinar-to-content routine (clips, recap, blog)",
+     "Readout: what moved first deals, and what's next"
+    ]
+   }
+  ]
+ },
+ "ai": {
+  "kicker": "AI, with judgment",
+  "title": "Where AI helps, and where it *doesn't*.",
+  "intro": "The posting asks for daily, responsible AI use. I draft with AI systems, our content lead reviews every piece, and in a regulated category the rules matter as much as the speed.",
+  "helps": [
+   "First drafts of emails, scripts and FAQs from an approved brief",
+   "Turning one webinar into clips, a recap and a blog outline",
+   "Resizing and versioning co-branded collateral",
+   "Tagging and auditing content in the Resource Center"
+  ],
+  "craft": [
+   "The message and the story",
+   "Every product claim, rate and disclosure: approved copy is pasted in, never regenerated",
+   "Partner quotes and results: only what the partner approves",
+   "Anything a regulator, a broker or a homeowner will read closely"
+  ]
+ },
+ "proof": {
+  "kicker": "Proof",
+  "title": "What this looks like *in practice*.",
+  "intro": "I create all of our ad creative and build the systems behind our content. Here's one real head-to-head test, then the production speed that makes a steady content rhythm possible.",
+  "rows": [
+   2,
+   0,
+   1,
+   3,
+   5
+  ]
+ },
+ "test": {
+  "title": "One ad test, *start to finish*.",
+  "meta": "Record360 · Meta · EMEA lookalike audience · Nov 18 – Dec 11, 2026 · same ad set, so the creative was the only variable",
+  "role": "I made both ads with our product manager. Our growth marketing manager ran the media. Results pulled from Meta Ads.",
+  "ads": [
+   {
+    "img": "r360-test-winner",
+    "tag": "Winner",
+    "name": "“Missed damage costs you.”",
+    "angle": "Cost of a miss · “See it in action” CTA",
+    "stats": [
+     [
+      "Leads",
+      "27"
+     ],
+     [
+      "Click-through",
+      "1.86%"
+     ],
+     [
+      "Budget share",
+      "89%"
+     ]
+    ]
+   },
+   {
+    "img": "r360-test-under",
+    "tag": "Underperformed",
+    "name": "“The chip your inspector missed.”",
+    "angle": "Human oversight · “Get a demo” CTA",
+    "stats": [
+     [
+      "Leads",
+      "0"
+     ],
+     [
+      "Click-through",
+      "1.58%"
+     ],
+     [
+      "Budget share",
+      "11%"
+     ]
+    ]
+   }
+  ],
+  "spendNote": "The winner received about 8× the budget as the test ran, so read the other ad's zero as a clear signal, not a final verdict. Both got clicks; only the cost-of-a-miss message turned them into leads.",
+  "accountTitle": "Across the Record360 account, after this campaign launched",
+  "account": [
+   [
+    "Leads per day",
+    "",
+    "2.3×",
+    "vs. the 6 days before launch"
+   ],
+   [
+    "Average cost per lead",
+    "",
+    "−48%",
+    "vs. the 6 days before launch"
+   ],
+   [
+    "Blended click-through",
+    "3.78%",
+    "2.98%",
+    "dipped as spend moved to broader placements"
+   ]
+  ],
+  "next": "What I'd test next: the two ads changed both the message and the CTA, so the test can't say which one did the work. The next round keeps the oversight message and swaps in “See it in action” to isolate it. That's the loop I'd bring to the broker channel: read the result, name what it can't tell you, and design the next test to answer it."
+ },
+ "cta": {
+  "kicker": "Next step",
+  "title": "Let's *talk it through*.",
+  "text": "This is a sketch from the outside, and I know the broker channel has rules I'd learn first. I'd love to hear what partners are asking for and pressure-test this with you.",
+  "email": "bensantiagophotography@gmail.com",
+  "subject": "Point Product Marketing Manager (brokers): let's talk",
+  "linkedin": "linkedin.com/in/ben-santiago",
+  "who": "Creative Lead · B2B Content & Video · Fort Worth, TX"
+ },
+ "disclaimer": "Concept work by Ben Santiago to show how I'd approach the Product Marketing Manager role for Point's broker channel. Not affiliated with or approved by Point. Point's name, logo and brand elements belong to Point and appear only inside sample mockups. Product facts are taken from point.com as of December 2026 and would go through Point's compliance review. Partner names, quotes and results are placeholders. Storyboard frames are AI concept images. No numbers on this page are Point's results except those quoted from point.com. Fonts are close free matches to Point's licensed typefaces.",
+ "imagePrompts": {
+  "point-ad-relief": "Warm natural-light lifestyle photo, square. A homeowner in their late 50s at a kitchen table with paperwork and a mug, looking relieved and calm, soft smile. Cozy, lived-in American home, warm yellow and soft blue tones. Real, unposed, documentary feel. No text, no logos, no visible money.",
+  "point-ad-curious": "Warm lifestyle photo, square. A woman in her 60s on her front porch with a tablet, smiling at the screen, a dog at her feet, a well-kept modest suburban home behind her. Golden hour. Candid and real. No text or logos, screen not legible.",
+  "point-lp-1": "Portrait 4:5 lifestyle photo. Retired man gardening in his backyard, sun hat, content expression. Warm, natural, candid.",
+  "point-lp-2": "Portrait 4:5 lifestyle photo. Young family at a kitchen island, parent helping a child with homework, warm evening light. Candid.",
+  "r360-test-winner": "(copied from the Point CD build)",
+  "r360-test-under": "(copied from the Point CD build)",
+  "pb-sb-1": "Cinematic 16:9 video still, warm yellow and soft blue tones, candid, no text or logos. Loan officer on a video call at a home-office desk.",
+  "pb-sb-2": "Cinematic 16:9 video still, warm yellow and soft blue tones, candid, no text or logos. Webinar host in a bright studio, soft blue backdrop.",
+  "pb-sb-3": "Cinematic 16:9 video still, warm yellow and soft blue tones, candid, no text or logos. Retired couple with a loan officer at their kitchen table.",
+  "pb-sb-4": "Cinematic 16:9 video still, warm yellow and soft blue tones, candid, no text or logos. Self-employed woman in her home workshop.",
+  "pb-sb-5": "Cinematic 16:9 video still, warm yellow and soft blue tones, candid, no text or logos. Over-the-shoulder shot of an LO at a laptop dashboard.",
+  "pb-sb-6": "Cinematic 16:9 video still, warm yellow and soft blue tones, candid, no text or logos. Two presenters in a live Q&A."
+ }
+}

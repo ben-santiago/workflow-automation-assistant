@@ -2,7 +2,7 @@
 //   node job-search/sample.js job-search/<slug>
 // Reads <slug>/sample.json (+ <slug>/images/*, <slug>/brand/logo files) and
 // writes <slug>/page/ (index.html, fonts/, img/), ready to preview or upload.
-// Sample kinds: adset, postcard, landing, brandsheet, emails, deck.
+// Sample kinds: adset, postcard, landing, brandsheet, emails, deck, docs, storyboard, widget, model3d.
 const fs = require('fs');
 const path = require('path');
 
@@ -171,6 +171,21 @@ const render = {
         <div class="mail-body">${brandMark(false)}${v.image ? img(v.image) : ''}<h4>${hi(v.headline)}</h4><p>${esc(v.body)}</p><span class="btn">${esc(v.cta)}</span></div></div>`).join('');
     const notes = s.items.map((v, i) => `<div class="vnote${i ? '' : ' on'}" data-i="${i}"><b>${esc(v.label)}</b><p>${esc(v.why)}</p></div>`).join('');
     return `<div class="adset"><div class="tabs">${tabs}</div><div class="ad-wrap"><div class="inbox">${mails}</div><div class="vnotes">${notes}</div></div></div>`;
+  },
+  // Tabbed working documents (message map, talk track, kits). Blocks: h, p, ul, ol, table{head,rows}, note, quote.
+  docs(s) {
+    const blk = b => b.h ? `<h5>${esc(b.h)}</h5>` : b.p ? `<p>${esc(b.p)}</p>` : b.note ? `<p class="dnote">${esc(b.note)}</p>`
+      : b.quote ? `<blockquote>${esc(b.quote)}</blockquote>`
+      : b.ul ? `<ul>${b.ul.map(x => `<li>${esc(x)}</li>`).join('')}</ul>` : b.ol ? `<ol>${b.ol.map(x => `<li>${esc(x)}</li>`).join('')}</ol>`
+      : b.table ? `<div class="dtable"><table>${b.table.head ? `<thead><tr>${b.table.head.map(x => `<th>${esc(x)}</th>`).join('')}</tr></thead>` : ''}<tbody>${b.table.rows.map(r => `<tr>${r.map((x, j) => j ? `<td${b.table.head ? ` data-l="${esc(b.table.head[j])}"` : ''}>${esc(x)}</td>` : `<th>${esc(x)}</th>`).join('')}</tr>`).join('')}</tbody></table></div>` : '';
+    const tabs = s.tabs.map((t, i) => `<button class="tab${i ? '' : ' on'}" data-i="${i}">${esc(t.label)}</button>`).join('');
+    const panes = s.tabs.map((t, i) => `<div class="dpane${i ? '' : ' on'}" data-i="${i}"><div class="dpaper"><div class="dtop">${brandMark(false)}<small>${esc(t.tag || s.tag || 'Draft · for compliance review')}</small></div>${t.title ? `<h4>${hi(t.title)}</h4>` : ''}${t.blocks.map(blk).join('')}</div></div>`).join('');
+    return `<div class="adset docset"><div class="tabs">${tabs}</div>${panes}</div>${s.note ? `<p class="fine">${esc(s.note)}</p>` : ''}`;
+  },
+  // Video or webinar storyboard: frames (image, time, title, vo, screen), then optional docs tabs (run of show, slides).
+  storyboard(s) {
+    const frames = s.frames.map((f, i) => `<figure class="frame">${f.image ? img(f.image, 'wide') : ''}<figcaption><small>${esc(f.time || '')} · ${String(i + 1).padStart(2, '0')}</small><b>${esc(f.title)}</b>${f.vo ? `<p><i>VO</i> ${esc(f.vo)}</p>` : ''}${f.screen ? `<p><i>ON SCREEN</i> ${esc(f.screen)}</p>` : ''}</figcaption></figure>`).join('');
+    return `<div class="board">${frames}</div>${s.docs ? `<div class="board-docs">${render.docs(Object.assign({ tag: s.tag }, s.docs))}</div>` : ''}${s.note && !s.docs ? `<p class="fine">${esc(s.note)}</p>` : ''}`;
   },
   deck(s) {
     return `<div class="deck">${s.slides.map(sl => `<div class="slide"><small>${esc(sl.kicker)}</small><h4>${hi(sl.title)}</h4><p>${esc(sl.text)}</p></div>`).join('')}</div>`;
@@ -434,6 +449,22 @@ ${B.highlight === 'swoosh' ? '' : `.close .hl,.slide .hl{color:${C.onDarkAccent 
 .mail-head{padding:14px 18px;border-bottom:1px solid #eee;font-size:14px;line-height:1.35}.mail-head small{display:block;color:#888}
 .mail-body{padding:24px}.mail-body .logo{margin-bottom:18px}.mail-body .img{aspect-ratio:16/9;border-radius:8px;margin-bottom:18px}
 .mail-body h4{font-size:26px;margin-bottom:10px}.mail-body p{font-size:15px;margin-bottom:18px}
+.dpane{display:none}.dpane.on{display:block}
+.dpaper{background:#fff;color:#222;border-radius:12px;box-shadow:0 18px 50px rgba(0,0,0,.10);padding:32px 36px;max-width:860px;margin:0 auto}
+.dtop{display:flex;justify-content:space-between;align-items:center;gap:12px;border-bottom:1px solid var(--line);padding-bottom:14px;margin-bottom:20px}.dtop .logo{height:22px;width:auto}.dtop small{font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);text-align:right}
+.dpaper h4{font-size:28px;margin-bottom:14px}.dpaper h5{font-family:var(--body);font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--primary);margin:22px 0 8px}
+.dpaper p,.dpaper li{font-size:15.5px;line-height:1.55}.dpaper p{margin-bottom:10px}.dpaper ul,.dpaper ol{padding-left:20px;margin-bottom:10px}.dpaper li{margin-bottom:6px}
+.dnote{background:var(--soft);border-left:3px solid var(--accent);padding:10px 14px;border-radius:6px;font-size:14px!important}
+.dpaper blockquote{border-left:3px solid var(--primary);padding:4px 0 4px 16px;margin:10px 0 14px;font-size:16px;font-style:italic}
+.dtable{overflow-x:auto;margin:8px 0 14px}.dtable table{border-collapse:collapse;width:100%;font-size:14px;line-height:1.45}
+.dtable th,.dtable td{text-align:left;vertical-align:top;padding:10px 12px;border-bottom:1px solid var(--line)}.dtable thead th{font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}.dtable tbody th{font-weight:700;min-width:120px}
+.board{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.frame{background:#fff;border-radius:12px;overflow:hidden;box-shadow:0 10px 30px rgba(0,0,0,.08);margin:0}
+.frame .img{aspect-ratio:16/9;border-radius:0}.frame figcaption{padding:14px 16px 16px;font-size:14px;line-height:1.45;color:#222}
+.frame small{display:block;font-size:11px;letter-spacing:.08em;color:var(--muted);margin-bottom:4px}.frame b{display:block;font-size:16px;margin-bottom:6px}
+.frame p{margin-bottom:6px}.frame i{font-style:normal;font-size:10.5px;font-weight:700;letter-spacing:.08em;color:var(--primary);margin-right:4px}
+.board-docs{margin-top:32px}
+@media (max-width:820px){.dtable thead{display:none}.dtable tr{display:block;border-bottom:1px solid var(--line);padding:10px 0}.dtable th,.dtable td{display:block;border:0;padding:3px 0}.dtable td[data-l]::before{content:attr(data-l);display:block;font-size:10.5px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);margin-top:6px}.board{grid-template-columns:1fr}.dpaper{padding:22px 18px}.dpaper h4{font-size:23px}}
 .deck{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}
 .slide{aspect-ratio:16/9;background:var(--dark);color:var(--on-dark);border-radius:10px;padding:22px;display:flex;flex-direction:column;justify-content:flex-end}
 .slide small{opacity:.7;font-size:11px;letter-spacing:.1em;text-transform:uppercase}.slide h4{font-size:22px;margin:6px 0}.slide p{font-size:13px;opacity:.85}

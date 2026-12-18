@@ -34,8 +34,9 @@
   "re": "Re: Product Marketing Manager, broker channel, Point",
   "greeting": "Dear Point Hiring Team,",
   "paragraphs": [
-   "Your broker channel needs one person to write the story, arm the partners and turn every session and customer story into more content. That's the part of marketing I've done most: I write it, design it, film it and build the system that keeps it consistent.",
-   "At Point of Rental Software I create all of our ad creative. In one head-to-head Meta test, my concept drove 27 leads to the other's 0. I built an email system that only generates HTML from approved copy, which took us from about 10 emails a month to 30 in a quarter of the time. At Apptricity I built HubSpot drip campaigns, rebuilt the sales deck and demo, recorded 12 live product webinars with our product manager, and produced a 12-episode video podcast.",
+   "Your broker channel needs someone to write the story, arm the partners and turn every session into more content. That's the marketing I've done most: I write it, design it, film it and build the system that keeps it consistent.",
+   "At Point of Rental Software I create all of our ad creative. In one head-to-head Meta test, my concept drove 27 leads to the other's 0. My email system took us from about 10 emails a month to 30 in a quarter of the time. At Apptricity I built HubSpot drip campaigns and recorded 12 live product webinars with our product manager.",
+   "At Torch Runner Books I built a writer summit as a lead magnet: eight recorded interviews with authors and organization leaders, a gated landing page, and the thank-you emails and automations. A small Meta campaign took signups from about 100 to 200, and it still brings in leads.",
    "You may have seen my name for the Creative Director role. The broker channel fits a different side of my work: I draft with AI systems, have our content lead review every piece, design the webinar graphics, and turn each session into follow-up content. I've filmed, produced and shipped webinars myself.",
    "Where I'm lighter: I haven't worked in mortgage or lending, and I haven't written under lending compliance. I'd learn the product from your guides and partner calls before writing anything new, and bring compliance in on the first draft, not the last.",
    "I built a concept for the broker channel: an onboarding webinar with a storyboard, an LO nurture track, a message map and talk track, and a case study kit, using only facts from point.com. The QR code below opens it. I'd welcome a conversation."
@@ -53,5 +54,19 @@
  "portfolio": {
   "url": "https://claude.ai/artifact/G5vjZYzu4MssjattY2wLw4",
   "display": "https://ben-santiago.s.gy/point-brokers"
- }
+ },
+ "additional": [
+  {
+   "title": "COO (1-year contract),",
+   "org": "Torch Runner Books",
+   "dates": "May 2024 – May 2025",
+   "text": "Launched the imprint's website, newsletter and blog. Built a writer summit lead magnet: 8 recorded interviews with authors and organization leaders, a gated landing page, thank-you emails and automations. A small Meta campaign took signups from about 100 to 200; it still brings in leads."
+  },
+  {
+   "title": "Live Broadcast Coordinator,",
+   "org": "The Creek Church",
+   "dates": "Jan 2021 – May 2022",
+   "text": "Built and trained a team of 12+ volunteer videographers, most with little or no prior experience."
+  }
+ ]
 }

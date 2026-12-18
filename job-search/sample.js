@@ -465,6 +465,13 @@ ${B.highlight === 'swoosh' ? '' : `.close .hl,.slide .hl{color:${C.onDarkAccent 
 .frame p{margin-bottom:6px}.frame i{font-style:normal;font-size:10.5px;font-weight:700;letter-spacing:.08em;color:var(--primary);margin-right:4px}
 .board-docs{margin-top:32px}
 @media (max-width:820px){.dtable thead{display:none}.dtable tr{display:block;border-bottom:1px solid var(--line);padding:10px 0}.dtable th,.dtable td{display:block;border:0;padding:3px 0}.dtable td[data-l]::before{content:attr(data-l);display:block;font-size:10.5px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);margin-top:6px}.board{grid-template-columns:1fr}.dpaper{padding:22px 18px}.dpaper h4{font-size:23px}}
+.story-steps{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin:28px 0}
+.story-step{background:var(--soft);border-radius:var(--radius,14px);padding:20px 22px}.story-step small{display:block;font-size:12px;font-weight:700;letter-spacing:.1em;color:var(--primary);margin-bottom:6px}
+.story-step b{display:block;font-size:17px;margin-bottom:6px}.story-step p{font-size:15px;line-height:1.5}
+.story-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-bottom:22px}.story-stats div{border-top:2px solid var(--accent);padding-top:12px}
+.story-stats b{display:block;font-family:var(--head);font-weight:var(--hw);font-size:40px;line-height:1.1;margin-bottom:4px}.story-stats span{font-size:15px;color:var(--muted)}
+.story-link{background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:16px 20px;font-size:16px;line-height:1.5}
+@media (max-width:820px){.story-steps,.story-stats{grid-template-columns:1fr}}
 .deck{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}
 .slide{aspect-ratio:16/9;background:var(--dark);color:var(--on-dark);border-radius:10px;padding:22px;display:flex;flex-direction:column;justify-content:flex-end}
 .slide small{opacity:.7;font-size:11px;letter-spacing:.1em;text-transform:uppercase}.slide h4{font-size:22px;margin:6px 0}.slide p{font-size:13px;opacity:.85}
@@ -585,6 +592,11 @@ ${section('plan', d.plan.kicker, d.plan.title, `<p class="lede">${esc(d.plan.int
 ${section('ai', d.ai.kicker, d.ai.title, `<p class="lede">${esc(d.ai.intro)}</p>
   <div class="two"><div class="card"><h4>${esc(d.ai.helpsTitle || 'Where AI helps')}</h4><ul>${d.ai.helps.map(x => `<li>${esc(x)}</li>`).join('')}</ul></div>
   <div class="card"><h4>${esc(d.ai.craftTitle || 'Where craft and review win')}</h4><ul>${d.ai.craft.map(x => `<li>${esc(x)}</li>`).join('')}</ul></div></div>`)}
+
+${d.story ? section('story', d.story.kicker, d.story.title, `<p class="lede">${esc(d.story.intro)}</p>
+  <div class="story-steps">${d.story.steps.map((x, i) => `<div class="story-step"><small>${String(i + 1).padStart(2, '0')}</small><b>${esc(x[0])}</b><p>${esc(x[1])}</p></div>`).join('')}</div>
+  <div class="story-stats">${d.story.stats.map(x => `<div><b>${esc(x[0])}</b><span>${esc(x[1])}</span></div>`).join('')}</div>
+  ${d.story.link ? `<p class="story-link"><b>${esc(d.story.link[0])}</b> ${esc(d.story.link[1])}</p>` : ''}${d.story.note ? `<p class="fine">${esc(d.story.note)}</p>` : ''}`) : ''}
 
 ${section('proof', d.proof.kicker, d.proof.title, `<p class="lede">${esc(d.proof.intro)}</p>
   ${testBlock()}

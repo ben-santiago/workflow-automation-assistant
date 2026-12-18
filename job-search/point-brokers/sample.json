@@ -90,7 +90,7 @@
    ],
    [
     "Demand gen copy: ads, landing pages, InMail, LO nurture, product emails, monthly newsletter",
-    "I create all of our ad creative and built an email system that took us from about 10 emails a month to 30. Sample 02 is a four-email LO nurture track plus a broker newsletter."
+    "I create all of our ad creative and built an email system that took us from about 10 emails a month to 30. At Torch Runner Books, a gated summit plus automated emails and a small Meta campaign doubled signups. Sample 02 is a four-email LO nurture track plus a broker newsletter."
    ],
    [
     "Turn case studies and testimonials into video scripts, blogs and white papers",
@@ -102,7 +102,7 @@
    ],
    [
     "Webinar scripts and decks for partner onboarding, and helping host",
-    "A 45-minute onboarding webinar: script, run of show, slide outline and storyboard. I recorded 12 live product webinars with a product manager at Apptricity."
+    "A 45-minute onboarding webinar: script, run of show, slide outline and storyboard. I recorded 12 live product webinars with a product manager at Apptricity, and built an 8-speaker writer summit at Torch Runner Books."
    ],
    [
     "Content governance: compliance and brand review, tagging, audits",
@@ -964,5 +964,54 @@
   "pb-sb-4": "Cinematic 16:9 video still, warm yellow and soft blue tones, candid, no text or logos. Self-employed woman in her home workshop.",
   "pb-sb-5": "Cinematic 16:9 video still, warm yellow and soft blue tones, candid, no text or logos. Over-the-shoulder shot of an LO at a laptop dashboard.",
   "pb-sb-6": "Cinematic 16:9 video still, warm yellow and soft blue tones, candid, no text or logos. Two presenters in a live Q&A."
+ },
+ "story": {
+  "kicker": "Done before",
+  "title": "A summit that *still brings in leads*.",
+  "intro": "Before Point of Rental, I was COO on a one-year contract at Torch Runner Books, a publishing imprint. I built a writer summit as a lead magnet, end to end. It's the same shape as the broker channel's webinar and case study work: interview people, record it, gate it, follow up automatically and promote it.",
+  "steps": [
+   [
+    "Booked and interviewed 8 speakers",
+    "Authors and leaders of organizations, each interviewed and recorded."
+   ],
+   [
+    "Built the gated landing page",
+    "Sign up to watch. The sessions live behind the form."
+   ],
+   [
+    "Wrote the follow-up",
+    "Thank-you emails and the automations behind them, so every signup gets the next step without anyone touching it."
+   ],
+   [
+    "Promoted it with a small Meta campaign",
+    "A modest budget, aimed at the people the imprint wanted to reach."
+   ],
+   [
+    "Doubled the signups",
+    "From about 100 to about 200 after the campaign."
+   ],
+   [
+    "Left it running",
+    "The organization still uses it as a lead magnet today."
+   ]
+  ],
+  "stats": [
+   [
+    "8",
+    "speakers interviewed and recorded"
+   ],
+   [
+    "2×",
+    "signups after a small Meta campaign"
+   ],
+   [
+    "Still live",
+    "a lead magnet that keeps working after launch"
+   ]
+  ],
+  "link": [
+   "How it maps to Point:",
+   "the onboarding webinar in Sample 01 and the case study kit in Sample 04 work the same way. Record once, gate or share it, follow up automatically, and turn each recording into more content."
+  ]
  }
 }

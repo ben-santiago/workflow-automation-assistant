@@ -30,6 +30,13 @@ for (const role of ['head', 'body', 'mono']) {
     faces.push(`@font-face{font-family:"${B.fonts[role].family}";src:url(fonts/${f.file}) format("woff2");font-weight:${f.weight};font-style:${f.style || 'normal'};font-display:swap}`);
   }
 }
+// Extra families a widget needs (e.g. sub-brands): fonts.extras = [{family, files}].
+for (const x of (B.fonts.extras || [])) {
+  for (const f of x.files) {
+    fs.copyFileSync(path.join(__dirname, 'sample/fonts', f.file), path.join(out, 'fonts', f.file));
+    faces.push(`@font-face{font-family:"${x.family}";src:url(fonts/${f.file}) format("woff2");font-weight:${f.weight};font-style:${f.style || 'normal'};font-display:swap}`);
+  }
+}
 // Images and logos.
 const copyImg = rel => {
   if (!rel) return null;
@@ -175,6 +182,7 @@ const render = {
     const cfg = Object.assign({}, s.config || {});
     if (cfg.photos) cfg.photos = cfg.photos.map(p => Object.assign({}, p, { src: copyImg('images/' + p.id + '.jpg') }));
     if (cfg.logo === 'white') cfg.logo = logoWhite; else if (cfg.logo === 'dark') cfg.logo = logo;
+  if (cfg.assets) cfg.assets = Object.fromEntries(Object.entries(cfg.assets).map(([k, rel]) => [k, copyImg(rel)]));
     s = Object.assign({}, s, { config: cfg });
     return `<div class="wdg" data-auto data-config="${JSON.stringify(s.config || {}).replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/</g, '&lt;')}"></div>${s.note ? `<p class="fine">${esc(s.note)}</p>` : ''}`;
   },

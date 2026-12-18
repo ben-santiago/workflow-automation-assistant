@@ -1,0 +1,114 @@
+{
+  "title": "Kaleno | Your apartment search, handled",
+  "backgroundsByArea": [
+    {
+      "value": "#FCFAF6",
+      "weight": 2178960
+    },
+    {
+      "value": "#E5E3DF",
+      "weight": 575952
+    },
+    {
+      "value": "#FFFFFF",
+      "weight": 189413
+    },
+    {
+      "value": "#94A89F",
+      "weight": 22464
+    },
+    {
+      "value": "#3C6052",
+      "weight": 12960
+    },
+    {
+      "value": "#F5F5F5",
+      "weight": 9807
+    }
+  ],
+  "textColors": [
+    {
+      "value": "#3C6052",
+      "weight": 12
+    },
+    {
+      "value": "#110E06",
+      "weight": 6
+    },
+    {
+      "value": "#8B8B8B",
+      "weight": 3
+    },
+    {
+      "value": "#FFFFFF",
+      "weight": 2
+    },
+    {
+      "value": "#000000",
+      "weight": 2
+    }
+  ],
+  "fontsByUse": [
+    {
+      "value": "Poppins",
+      "weight": 23
+    },
+    {
+      "value": "Roboto",
+      "weight": 2
+    }
+  ],
+  "typeRoles": {
+    "button": {
+      "font": "Poppins",
+      "weight": "500",
+      "size": "16px",
+      "color": "#3C6052",
+      "bg": null
+    },
+    "a": {
+      "font": "Poppins",
+      "weight": "500",
+      "size": "16px",
+      "color": "#3C6052",
+      "bg": null
+    },
+    "other": {
+      "font": "Poppins",
+      "weight": "400",
+      "size": "13px",
+      "color": "#8B8B8B",
+      "bg": null
+    },
+    "p": {
+      "font": "Poppins",
+      "weight": "400",
+      "size": "16px",
+      "color": "#110E06",
+      "bg": null
+    }
+  },
+  "cssVariables": {
+    "--swiper-theme-color": "#007aff"
+  },
+  "loadedFontFaces": [
+    "Google Sans 400 unloaded",
+    "Google Sans 500 unloaded",
+    "Google Sans 700 unloaded",
+    "Google Sans Text 400 unloaded",
+    "Google Sans Text 500 unloaded",
+    "Google Sans Text 700 unloaded",
+    "Roboto 300 unloaded",
+    "Roboto 400 unloaded",
+    "Roboto 400 loaded",
+    "Roboto 500 unloaded",
+    "Roboto 700 unloaded",
+    "Poppins 400 loaded",
+    "Poppins 500 loaded",
+    "Poppins 600 loaded",
+    "Poppins 700 unloaded"
+  ],
+  "logo": [],
+  "url": "https://kaleno.com",
+  "capturedAt": "2026-12-18T03:44:51.786Z"
+}

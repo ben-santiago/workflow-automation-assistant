@@ -1,0 +1,397 @@
+{
+  "pageTitle": "Apartment List · Director, Brand & Creative concept · Ben Santiago",
+  "signature": "Concept work for Apartment List",
+  "brand": {
+    "name": "Apartment List",
+    "logo": "brand/logo-al.svg",
+    "logoWhite": "brand/logo-al-white.svg",
+    "colors": {
+      "ink": "#210D36",
+      "primary": "#6105C4",
+      "accent": "#6105C4",
+      "accentInk": "#FFFFFF",
+      "highlight": "#6105C4",
+      "bg": "#FFFFFF",
+      "soft": "#F5F2ED",
+      "pageSoft": "#FAF8FF",
+      "line": "#E6E1D9",
+      "muted": "#5E5A66",
+      "dark": "#210D36",
+      "onDark": "#FFFFFF",
+      "onDarkAccent": "#E6D4FF"
+    },
+    "fonts": {
+      "head": {
+        "family": "Anton",
+        "fallback": "Impact,sans-serif",
+        "weight": 400,
+        "files": [
+          {
+            "file": "anton-latin-400-normal.woff2",
+            "weight": 400
+          }
+        ]
+      },
+      "body": {
+        "family": "Figtree",
+        "fallback": "system-ui,sans-serif",
+        "files": [
+          {
+            "file": "figtree-latin-400-normal.woff2",
+            "weight": 400
+          },
+          {
+            "file": "figtree-latin-600-normal.woff2",
+            "weight": 600
+          },
+          {
+            "file": "figtree-latin-700-normal.woff2",
+            "weight": 700
+          }
+        ]
+      },
+      "extras": [
+        {
+          "family": "Poppins",
+          "files": [
+            {
+              "file": "poppins-latin-400-normal.woff2",
+              "weight": 400
+            },
+            {
+              "file": "poppins-latin-500-normal.woff2",
+              "weight": 500
+            },
+            {
+              "file": "poppins-latin-600-normal.woff2",
+              "weight": 600
+            },
+            {
+              "file": "poppins-latin-700-normal.woff2",
+              "weight": 700
+            }
+          ]
+        }
+      ]
+    },
+    "fontNote": "Apartment List sets its big headlines in Thunder, a tall condensed face, and text in Haffer. Both are licensed, so this page uses close open stand-ins: Anton and Figtree. Sunny and Kaleno use Poppins, which is open, so the demo uses it as is.",
+    "highlight": "color",
+    "imageShape": "rounded",
+    "imageRatio": "4/5",
+    "radius": "16px",
+    "buttonRadius": "999px",
+    "css": "h1{text-transform:uppercase;font-weight:400;letter-spacing:.005em;line-height:.95}h2,h3,h4{font-family:var(--body);font-weight:600;letter-spacing:-.02em;text-transform:none}.kicker{color:#6105C4;font-weight:700}.btn{font-weight:700}.sample-head h3{font-family:var(--body);font-weight:600;letter-spacing:-.02em}"
+  },
+  "hero": {
+    "eyebrow": "For Apartment List · Director, Brand & Creative",
+    "title": "More creative. *Less waiting.*",
+    "intro": "Your posting asks for a working leader who builds an AI-native production engine, keeps three brands sharp, and is measured on growth as much as craft. That's the job I've been doing for the past year, at a smaller scale. This page shows how I'd bring it to Apartment List: a working engine that turns one approved brief into test cells for Apartment List, Sunny and Kaleno in every paid format, with the brand checks built in.",
+    "meta": [
+      [
+        "Who",
+        "Ben Santiago, Creative Lead"
+      ],
+      [
+        "What this is",
+        "Concept work, made for this application"
+      ]
+    ]
+  },
+  "asks": {
+    "kicker": "The role",
+    "title": "What you asked for, and *what I've built*.",
+    "intro": "Six lines from the posting, matched to work I've already shipped. Where I fall short, it's further down the page.",
+    "rows": [
+      [
+        "Build the creative engine that scales paid growth",
+        "I create all of our ad creative. Ad sets went from ~2 days to 1–2 hours, and social carousels from 45+ minutes each to a batch of 50–70 in a ~20-minute session."
+      ],
+      [
+        "Creative testing at volume, read from the data",
+        "In one head-to-head Meta test, my concept drove 27 leads to 0. The proof section shows the test, what it can't tell us, and what I'd test next."
+      ],
+      [
+        "Build the AI-native production model, and measure it",
+        "A machine-readable brand system in Claude Code, versioned in GitHub, feeds the templates and tools. Email output went from ~10 a month to 30 in a quarter of the time."
+      ],
+      [
+        "One creative queue, brand review and pre-approved templates",
+        "Template builders and a four-part training program let colleagues ship one-pagers and slides that are 95–100% done on the first pass, so review is light edits, not rework."
+      ],
+      [
+        "Set brand direction across three brands",
+        "I led two B2B SaaS brands through a full rebrand at once, each with its own system and the same rules underneath."
+      ],
+      [
+        "Stay hands-on in the files",
+        "I design, write, shoot and edit. The engine on this page was built for this application."
+      ]
+    ]
+  },
+  "samplesIntro": {
+    "kicker": "Sample",
+    "title": "One brief. Three brands. *Nine variants.*",
+    "intro": "The posting asks for creative at volume without losing the brand. Here's how I'd build it: approved lines go in, test-ready variants come out, and a person signs off before anything runs. Pick a brand, a test cell and a photo, then try editing the headline."
+  },
+  "samples": [
+    {
+      "kind": "widget",
+      "title": "The creative engine",
+      "why": "Each brand's approved hooks become three test cells, rendered in Meta feed, Reels/TikTok and YouTube at once. The template locks each brand's logo, colors and type. The checks catch length in every format, figures without a source, off-voice words and another brand's line. Anything new goes to a designer before Paid can launch it.",
+      "script": "widget/engine.js",
+      "config": {
+        "photos": [
+          {
+            "id": "al-a",
+            "alt": "Renter unpacking in a new apartment"
+          },
+          {
+            "id": "al-b",
+            "alt": "Friends on moving day"
+          },
+          {
+            "id": "al-c",
+            "alt": "Renter in an empty new apartment"
+          }
+        ],
+        "assets": {
+          "al": "brand/logo-al.svg",
+          "alWhite": "brand/logo-al-white.svg",
+          "sunny": "brand/logo-sunny-dark.svg",
+          "sunnyWhite": "brand/logo-sunny-white.svg",
+          "kaleno": "brand/logo-kaleno.svg",
+          "kalenoWhite": "brand/logo-kaleno-white.svg"
+        }
+      },
+      "note": "Every approved hook comes from the brand's own site or Apartment List's product updates; the source shows in the checks. Photos are AI-generated concepts. In production a model would draft new cells from the approved brief, and those would go through the same checks and a designer."
+    }
+  ],
+  "measure": {
+    "kicker": "The engine",
+    "title": "How creative production *runs*.",
+    "intro": "Your posting names what success looks like. Here's the loop I'd build to get there, with a person owning every gate.",
+    "loop": [
+      "Approved brief + claims, per brand",
+      "People pick the idea and hooks",
+      "AI drafts cells, formats and sizes",
+      "Checks, then a designer approves",
+      "Paid launches the test",
+      "Read results with Paid, feed the next brief"
+    ],
+    "metrics": [
+      [
+        "Brief to live",
+        "Days from request to running, per asset type, trending down by day 60"
+      ],
+      [
+        "Output per person",
+        "Assets shipped per person once the AI model is in place"
+      ],
+      [
+        "Cost per asset",
+        "Within benchmark, with a clear view of where AI helps and craft leads"
+      ],
+      [
+        "Test wins",
+        "Creative contributing to ROAS, CPA and conversion lift, read with Paid Discovery"
+      ],
+      [
+        "Queue",
+        "SLAs met on one intake and a quarterly priority list"
+      ],
+      [
+        "Brand",
+        "Guidelines in use, pre-ship review on every launch, brand tracker"
+      ]
+    ],
+    "note": "These are the measures from your posting. Targets get set from Apartment List's own baselines in the first 30 days; they're what I'd track, not promised results."
+  },
+  "gaps": {
+    "kicker": "Honest gaps",
+    "title": "Where I *fall short*.",
+    "intro": "The posting is specific, so I'll be too. Here's where my experience is lighter than the list, and how I'd close each gap.",
+    "cols": [
+      "You asked for",
+      "Where I am today",
+      "How I'd close it"
+    ],
+    "rows": [
+      [
+        "10+ years, several leading teams",
+        "I've led a two-person creative and marketing team and trained 12+ volunteer videographers. I haven't led a creative department.",
+        "Start as the player-coach the posting describes: build the engine with the current team, then hire against what it shows we need."
+      ],
+      [
+        "Paid creative at consumer-marketplace scale",
+        "My paid work is Meta, for B2B SaaS, with lean budgets. I haven't run TikTok, YouTube or CTV at scale.",
+        "Learn the channels with Paid Discovery in the first month, starting from your test history, before changing the mix."
+      ],
+      [
+        "Content that performs in LLM answers",
+        "I've built a machine-readable brand system, but I haven't owned SEO, AEO or LLM-citation strategy.",
+        "Partner with AI & Search Visibility on what to build, and own the standards for how it's produced."
+      ],
+      [
+        "Three distinct brands at once",
+        "I've run two B2B brands side by side, not three consumer brands.",
+        "Write each brand's rules into one source, so the engine keeps them apart by design."
+      ]
+    ]
+  },
+  "plan": {
+    "kicker": "30 · 60 · 90",
+    "title": "My first *90 days*.",
+    "intro": "Listen first, build second, prove it third. Tap a phase to see the steps.",
+    "phases": [
+      {
+        "days": "30",
+        "title": "Listen and baseline",
+        "goal": "Learn the brands, the queue and the numbers before changing anything.",
+        "items": [
+          "Time with Paid Discovery, the performance team, Strategic Communications and the creative team",
+          "Map every recurring asset: who asks, who makes it, who approves",
+          "Baseline brief-to-live time, output per person and cost per asset",
+          "Agree on claims and review rules for each brand"
+        ]
+      },
+      {
+        "days": "60",
+        "title": "Build the engine",
+        "goal": "One source of brand rules that people and tools both use.",
+        "items": [
+          "Brand rules, templates and prompt library for all three brands in one versioned source",
+          "Cells, formats and sizes drafted from approved briefs for the top two paid channels",
+          "Brand checks plus designer approval with an SLA, so testing isn't slowed",
+          "One creative queue with intake and a quarterly priority list"
+        ]
+      },
+      {
+        "days": "90",
+        "title": "Prove it",
+        "goal": "Show the gains in speed, cost and test results.",
+        "items": [
+          "A full test cycle run through the engine with Paid",
+          "Before-and-after on brief-to-live, output and cost per asset",
+          "Contractors working from the same templates",
+          "A read-out that feeds the next quarter's briefs"
+        ]
+      }
+    ]
+  },
+  "ai": {
+    "kicker": "AI and craft",
+    "title": "Where AI speeds it up, *and where craft leads*.",
+    "intro": "Your posting asks for exactly this line. Here's where I'd draw it.",
+    "helpsTitle": "Where AI drafts",
+    "helps": [
+      "Test cells, formats and resizes from an approved idea",
+      "Variations of approved hooks, for a person to pick",
+      "Alt text, tagging and metadata",
+      "Checks against each brand's rules before a person looks"
+    ],
+    "craftTitle": "Where people decide",
+    "craft": [
+      "The idea, the story and the headline",
+      "Which hooks get tested, and what we learned",
+      "Whether a person or home looks real and right",
+      "Every claim, and final approval on anything that runs"
+    ]
+  },
+  "proof": {
+    "kicker": "Proof",
+    "title": "What this looks like *in practice*.",
+    "intro": "I create all of our ad creative. Here's one real head-to-head test from that work, then the before-and-after results from the systems behind it. Toggle to compare.",
+    "rows": [
+      5,
+      2,
+      3,
+      0,
+      7
+    ]
+  },
+  "test": {
+    "title": "One ad test, *start to finish*.",
+    "meta": "Record360 · Meta · EMEA lookalike audience · Nov 18 – Dec 11, 2026 · same ad set, so the creative was the only variable",
+    "role": "I made both ads with our product manager. Our growth marketing manager ran the media. Results pulled from Meta Ads.",
+    "ads": [
+      {
+        "img": "r360-test-winner",
+        "tag": "Winner",
+        "name": "“Missed damage costs you.”",
+        "angle": "Cost of a miss · “See it in action” CTA",
+        "stats": [
+          [
+            "Leads",
+            "27"
+          ],
+          [
+            "Click-through",
+            "1.86%"
+          ],
+          [
+            "Budget share",
+            "89%"
+          ]
+        ]
+      },
+      {
+        "img": "r360-test-under",
+        "tag": "Underperformed",
+        "name": "“The chip your inspector missed.”",
+        "angle": "Human oversight · “Get a demo” CTA",
+        "stats": [
+          [
+            "Leads",
+            "0"
+          ],
+          [
+            "Click-through",
+            "1.58%"
+          ],
+          [
+            "Budget share",
+            "11%"
+          ]
+        ]
+      }
+    ],
+    "spendNote": "The winner received about 8× the budget as the test ran, so read the other ad's zero as a clear signal, not a final verdict. Both got clicks; only the cost-of-a-miss message turned them into leads.",
+    "accountTitle": "Across the Record360 account, after this campaign launched",
+    "account": [
+      [
+        "Leads per day",
+        "",
+        "2.3×",
+        "vs. the 6 days before launch"
+      ],
+      [
+        "Average cost per lead",
+        "",
+        "−48%",
+        "vs. the 6 days before launch"
+      ],
+      [
+        "Blended click-through",
+        "3.78%",
+        "2.98%",
+        "dipped as spend moved to broader placements"
+      ]
+    ],
+    "next": "What I'd test next: the two ads changed both the message and the CTA, so the test can't say which one did the work. The next round keeps the oversight message and swaps in “See it in action” to isolate it. That's the habit I'd build into Apartment List's creative engine: read the result, name what it can't tell you, and feed it into the next brief."
+  },
+  "cta": {
+    "kicker": "Next step",
+    "title": "Let's *talk it through*.",
+    "text": "This is a sketch from the outside. I'd love to hear how creative production works across Apartment List, Sunny and Kaleno today, and where an engine like this would help first.",
+    "email": "bensantiagophotography@gmail.com",
+    "subject": "Apartment List Director, Brand & Creative: let's talk",
+    "linkedin": "linkedin.com/in/ben-santiago",
+    "who": "Creative Lead · AI Creative Systems · Fort Worth, TX"
+  },
+  "disclaimer": "Concept work by Ben Santiago to show how I'd approach the Director, Brand & Creative role. Not affiliated with or endorsed by Apartment List, Sunny or Kaleno. Logos and brand elements are my read of apartmentlist.com, sunny.com and kaleno.com; headline type uses open stand-ins for Apartment List's licensed fonts. Every hook in the demo is taken from those sites or Apartment List's product updates. Photos are AI-generated concepts.",
+  "imagePrompts": {
+    "al-a": "Warm, natural lifestyle photograph, candid and unposed, not stock. A renter in his late twenties sits cross-legged on the floor of his new, sunlit apartment among a few half-unpacked cardboard boxes, laughing while looking at his phone. Big window, many green houseplants, a deep purple throw blanket and purple cushions on a grey sofa behind him, warm afternoon light, real skin texture, casual clothes. He is in the right half of the frame; the left third is a calm, softly lit wall with empty space. No legible text, no logos, no readable screens.",
+    "al-b": "Warm, natural lifestyle photograph, candid and unposed, not stock. Two friends in their thirties carry a large potted plant and a box up the front steps of a brick apartment building on moving day, mid-laugh. Golden late-afternoon light, a real city street, real skin texture, casual clothes; one wears a purple sweatshirt. Subjects in the right half of the frame; the left third is open sky and soft brick with empty space. No legible text, no logos, no street signs.",
+    "al-c": "Calm, natural documentary photograph, candid, not stock. A woman in her forties stands by the window of an empty, freshly painted apartment with warm wood floors, holding her phone loosely at her side and looking around the room with a relaxed, satisfied expression, as if picturing her furniture there. Soft morning daylight, cream walls, one large green plant by the window, real skin texture, simple clothes in muted green and cream. She is in the right half of the frame; the left third is a calm cream wall with empty space. No legible text, no logos, no readable screens."
+  }
+}

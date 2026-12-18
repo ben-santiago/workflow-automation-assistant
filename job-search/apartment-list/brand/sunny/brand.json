@@ -1,0 +1,162 @@
+{
+  "title": "Sunny | The apartment search that pays you back",
+  "backgroundsByArea": [
+    {
+      "value": "#0B0C10",
+      "weight": 8787824
+    },
+    {
+      "value": "#DEEEFF",
+      "weight": 1760804
+    },
+    {
+      "value": "#FFFFFF",
+      "weight": 614496
+    },
+    {
+      "value": "#000000",
+      "weight": 286899
+    },
+    {
+      "value": "#15171D",
+      "weight": 46024
+    },
+    {
+      "value": "#DEF7EB",
+      "weight": 19841
+    },
+    {
+      "value": "#EFFE53",
+      "weight": 11705
+    },
+    {
+      "value": "#3D95CE",
+      "weight": 793
+    },
+    {
+      "value": "#0A4B95",
+      "weight": 504
+    }
+  ],
+  "textColors": [
+    {
+      "value": "#0B0C10",
+      "weight": 35
+    },
+    {
+      "value": "#FFFFFF",
+      "weight": 23
+    },
+    {
+      "value": "#000000",
+      "weight": 18
+    },
+    {
+      "value": "#F4F5F7",
+      "weight": 12
+    },
+    {
+      "value": "#A3A9B6",
+      "weight": 7
+    },
+    {
+      "value": "#117A22",
+      "weight": 6
+    },
+    {
+      "value": "#0A4B95",
+      "weight": 2
+    },
+    {
+      "value": "#EFFE53",
+      "weight": 2
+    },
+    {
+      "value": "#A3A3A3",
+      "weight": 1
+    }
+  ],
+  "fontsByUse": [
+    {
+      "value": "Poppins",
+      "weight": 109
+    }
+  ],
+  "typeRoles": {
+    "a": {
+      "font": "Poppins",
+      "weight": "700",
+      "size": "18px",
+      "color": "#FFFFFF",
+      "bg": null
+    },
+    "h1": {
+      "font": "Poppins",
+      "weight": "700",
+      "size": "72px",
+      "color": "#F4F5F7",
+      "bg": null
+    },
+    "p": {
+      "font": "Poppins",
+      "weight": "400",
+      "size": "18px",
+      "color": "#A3A9B6",
+      "bg": null
+    },
+    "button": {
+      "font": "Poppins",
+      "weight": "600",
+      "size": "16px",
+      "color": "#FFFFFF",
+      "bg": "#000000"
+    },
+    "other": {
+      "font": "Poppins",
+      "weight": "600",
+      "size": "12px",
+      "color": "#0A4B95",
+      "bg": null
+    },
+    "li": {
+      "font": "Poppins",
+      "weight": "600",
+      "size": "16px",
+      "color": "#0B0C10",
+      "bg": null
+    },
+    "h2": {
+      "font": "Poppins",
+      "weight": "700",
+      "size": "60px",
+      "color": "#0B0C10",
+      "bg": null
+    },
+    "h3": {
+      "font": "Poppins",
+      "weight": "700",
+      "size": "24px",
+      "color": "#F4F5F7",
+      "bg": null
+    }
+  },
+  "cssVariables": {},
+  "loadedFontFaces": [
+    "Poppins 300 unloaded",
+    "Poppins 400 unloaded",
+    "Poppins 400 loaded",
+    "Poppins 500 unloaded",
+    "Poppins 500 loaded",
+    "Poppins 600 unloaded",
+    "Poppins 600 loaded",
+    "Poppins 700 unloaded",
+    "Poppins 700 loaded"
+  ],
+  "logo": [
+    "inline svg",
+    "inline svg",
+    "inline svg"
+  ],
+  "url": "https://sunny.com",
+  "capturedAt": "2026-12-18T03:44:32.432Z"
+}

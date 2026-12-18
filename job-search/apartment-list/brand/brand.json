@@ -1,0 +1,172 @@
+{
+  "title": "Apartment List - More than 7 Million Apartments for Rent",
+  "backgroundsByArea": [
+    {
+      "value": "#F5F2ED",
+      "weight": 9827432
+    },
+    {
+      "value": "#E6E6E6",
+      "weight": 6480000
+    },
+    {
+      "value": "#333333",
+      "weight": 1346818
+    },
+    {
+      "value": "#FFFFFF",
+      "weight": 1040029
+    },
+    {
+      "value": "#FAF8FF",
+      "weight": 697163
+    },
+    {
+      "value": "#6105C4",
+      "weight": 681301
+    },
+    {
+      "value": "#F5F2FF",
+      "weight": 1764
+    }
+  ],
+  "textColors": [
+    {
+      "value": "#333333",
+      "weight": 84
+    },
+    {
+      "value": "#696969",
+      "weight": 32
+    },
+    {
+      "value": "#FFFFFF",
+      "weight": 18
+    },
+    {
+      "value": "#15803D",
+      "weight": 3
+    },
+    {
+      "value": "#6105C4",
+      "weight": 1
+    },
+    {
+      "value": "#8434D6",
+      "weight": 1
+    }
+  ],
+  "fontsByUse": [
+    {
+      "value": "haffer",
+      "weight": 138
+    },
+    {
+      "value": "thunder",
+      "weight": 1
+    }
+  ],
+  "typeRoles": {
+    "a": {
+      "font": "haffer",
+      "weight": "600",
+      "size": "16px",
+      "color": "#6105C4",
+      "bg": null
+    },
+    "h1": {
+      "font": "thunder",
+      "weight": "400",
+      "size": "96px",
+      "color": "#FFFFFF",
+      "bg": null
+    },
+    "h2": {
+      "font": "haffer",
+      "weight": "400",
+      "size": "28px",
+      "color": "#FFFFFF",
+      "bg": null
+    },
+    "button": {
+      "font": "haffer",
+      "weight": "400",
+      "size": "14px",
+      "color": "#333333",
+      "bg": null
+    },
+    "li": {
+      "font": "haffer",
+      "weight": "600",
+      "size": "16px",
+      "color": "#333333",
+      "bg": null
+    },
+    "h3": {
+      "font": "haffer",
+      "weight": "500",
+      "size": "36px",
+      "color": "#333333",
+      "bg": null
+    },
+    "p": {
+      "font": "haffer",
+      "weight": "400",
+      "size": "16px",
+      "color": "#333333",
+      "bg": null
+    },
+    "other": {
+      "font": "haffer",
+      "weight": "600",
+      "size": "12px",
+      "color": "#FFFFFF",
+      "bg": "#6105C4"
+    }
+  },
+  "cssVariables": {
+    "--background": "#fff",
+    "--foreground": "#030712",
+    "--card": "#fff",
+    "--card-foreground": "#030712",
+    "--popover": "#fff",
+    "--popover-foreground": "#030712",
+    "--primary": "#101828",
+    "--primary-foreground": "#f9fafb",
+    "--secondary": "#f3f4f6",
+    "--secondary-foreground": "#101828",
+    "--muted": "#f3f4f6",
+    "--accent": "#f3f4f6",
+    "--accent-foreground": "#101828",
+    "--destructive": "#e40014",
+    "--border": "#e5e7eb",
+    "--input": "#e5e7eb",
+    "--chart-1": "#f05100",
+    "--chart-2": "#009588",
+    "--chart-3": "#104e64",
+    "--chart-4": "#fcbb00",
+    "--chart-5": "#f99c00",
+    "--sidebar": "#f9fafb",
+    "--sidebar-foreground": "#030712",
+    "--sidebar-primary": "#101828",
+    "--sidebar-primary-foreground": "#f9fafb",
+    "--sidebar-accent": "#f3f4f6",
+    "--sidebar-accent-foreground": "#101828",
+    "--sidebar-border": "#e5e7eb",
+    "--sidebar-ring": "#99a1af",
+    "--color-pink-nashville": "#f7d8fd"
+  },
+  "loadedFontFaces": [
+    "haffer 400 900 loaded",
+    "haffer Fallback normal error",
+    "thunder normal loaded",
+    "thunder Fallback normal unloaded"
+  ],
+  "logo": [
+    "https://www.apartmentlist.com/_next/static/media/Logo.0di1huislc1gt.svg",
+    "inline svg",
+    "inline svg"
+  ],
+  "url": "https://www.apartmentlist.com",
+  "capturedAt": "2026-12-18T03:45:08.898Z"
+}

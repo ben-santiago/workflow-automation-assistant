@@ -18,7 +18,7 @@ fs.mkdirSync(path.join(out, 'img'), { recursive: true });
 const B = d.brand, C = B.colors;
 const textcheck = require('./textcheck');
 const esc = s => textcheck.tie(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
-// *words* become the brand's highlight (swoosh underline or italic accent).
+// *words* become the brand's highlight (swoosh or brush underline, or italic accent).
 const hi = s => esc(s).replace(/\*(.+?)\*/g, '<span class="hl">$1</span>');
 
 // Fonts: copy only the files this brand uses.
@@ -265,7 +265,9 @@ section{padding:88px 0;border-top:1px solid var(--line)}
 .lede{font-size:19px;max-width:720px;color:var(--ink)}
 .muted{color:var(--muted)}
 .fine{font-size:12.5px;color:var(--muted);line-height:1.45;margin-top:10px}
-${B.highlight === 'swoosh'
+${B.highlight === 'brush'
+  ? `.hl{background:url("data:image/svg+xml,${encodeURIComponent(fs.readFileSync(path.join(__dirname, 'sample/brush-underline.svg'), 'utf8').replace('COLOR', C.accent))}") no-repeat 0 92%/100% .3em;padding-bottom:.12em;-webkit-box-decoration-break:clone;box-decoration-break:clone}`
+  : B.highlight === 'swoosh'
   ? `.hl{background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 12' preserveAspectRatio='none'%3E%3Cpath d='M2 9 C 50 3, 120 2, 198 6' stroke='${encodeURIComponent(C.accent)}' stroke-width='4' fill='none' stroke-linecap='round'/%3E%3C/svg%3E") no-repeat bottom/100% .28em;padding-bottom:.08em}`
   : `.hl{${B.highlight === 'color' ? '' : 'font-style:italic;'}color:var(--hl-color,${C.highlight || C.accent})}`}
 .btn{display:inline-block;background:var(--accent);color:var(--accent-ink);font-weight:700;border-radius:${B.buttonRadius || '6px'};padding:10px 18px;font-size:15px;white-space:nowrap}
@@ -289,7 +291,7 @@ ${B.imageShape === 'house'
 .hero .meta{display:flex;gap:28px;flex-wrap:wrap;margin-top:36px;font-size:14px;color:var(--muted)}
 .hero .meta b{display:block;color:var(--ink);font-size:15px}
 ${B.heroGradient ? `.hero{background:${B.heroGradient};color:var(--on-dark)}.hero .kicker,.hero .meta b,.hero .lede{color:var(--on-dark)}.hero .meta{color:color-mix(in srgb,var(--on-dark) 70%,transparent)}.hero .hl{color:${C.onDarkAccent || C.accent}}` : ''}
-${B.highlight === 'swoosh' ? '' : `.close .hl,.slide .hl{color:${C.onDarkAccent || C.accent}}`}
+${['swoosh','brush'].includes(B.highlight) ? '' : `.close .hl,.slide .hl{color:${C.onDarkAccent || C.accent}}`}
 /* asks table */
 .asks{margin-top:28px;border-top:1px solid var(--line)}
 .ask{display:grid;grid-template-columns:1fr 1.25fr;gap:32px;padding:20px 0;border-bottom:1px solid var(--line)}
@@ -338,7 +340,7 @@ ${B.highlight === 'swoosh' ? '' : `.close .hl,.slide .hl{color:${C.onDarkAccent 
 .cr-tl{left:7cqw;top:7cqw}.cr-tc{left:7cqw;right:7cqw;top:8cqw;max-width:none;text-align:center}.cr-bl{left:7cqw;bottom:8cqw}
 .cr-copy small{display:block;font-size:3cqw;font-weight:600;letter-spacing:.12em;text-transform:uppercase;opacity:.85;margin-bottom:2.6cqw}
 .cr-copy h5{font-family:var(--head);font-weight:var(--hw,400);font-size:8.6cqw;line-height:1.04;letter-spacing:-.01em;text-wrap:balance}
-.cr-copy h5 .hl{color:${B.highlight === 'swoosh' ? 'inherit' : (C.onDarkAccent || C.accent)}}
+.cr-copy h5 .hl{color:${['swoosh','brush'].includes(B.highlight) ? 'inherit' : (C.onDarkAccent || C.accent)}}
 .img.adsq{border-radius:var(--r)}
 .ad-flat{display:none;width:calc(100% - 32px);margin:0 16px;height:auto;border-radius:var(--r)}
 @media(max-width:760px){.ad-media.has-flat .img.cr{display:none}.ad-media .ad-flat{display:block}}

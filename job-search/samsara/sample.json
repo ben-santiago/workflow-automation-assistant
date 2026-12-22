@@ -22,12 +22,12 @@
     },
     "fonts": {
       "head": {
-        "family": "Archivo",
-        "fallback": "system-ui,sans-serif",
-        "weight": 700,
+        "family": "Inter Display",
+        "fallback": "Inter,system-ui,sans-serif",
+        "weight": 750,
         "files": [
           {
-            "file": "archivo-latin-standard-normal.woff2",
+            "file": "inter-display-latin-opsz-normal.woff2",
             "weight": "100 900"
           }
         ]
@@ -61,13 +61,13 @@
         ]
       }
     },
-    "fontNote": "Samsara uses Samsara Sans, FK Grotesk and FK Grotesk Mono. All are licensed, so this page stands in Archivo (expanded for the display line), Inter and IBM Plex Mono.",
-    "highlight": "swoosh",
+    "fontNote": "Samsara uses Samsara Sans, FK Grotesk and FK Grotesk Mono. All are licensed, so this page stands in Inter Display (heavy, for headlines), Inter and IBM Plex Mono.",
+    "highlight": "brush",
     "imageShape": "rounded",
     "imageRatio": "4/5",
     "radius": "6px",
     "buttonRadius": "4px",
-    "css": ".hero h1{font-size:clamp(22px,6.2vw,64px);max-width:1000px;text-transform:uppercase;font-variation-settings:'wdth' 125;font-weight:850;letter-spacing:0;line-height:1.02}.hero h1 .hl{background:none;color:#FEAE0F;display:block}.kicker,.cr-copy small,.cr-card small,.slide small,.gap-h,.rules h5,.t-tag{font-family:'IBM Plex Mono',monospace;letter-spacing:.08em}.cr-card small{color:#FEAE0F}.cr-acts .go{background:#FEAE0F;border-color:#FEAE0F;color:#1C1917}.btn{font-family:var(--body)}h2,h4,.cr-copy h5{letter-spacing:-.02em}.cr-card:not(.cr-card-light){background:rgba(28,25,23,.58);border-color:rgba(255,255,255,.22)}"
+    "css": ".hero h1{font-size:clamp(26px,6.4vw,70px);max-width:1000px;text-transform:uppercase;font-weight:850;letter-spacing:-.01em;line-height:1.02}h1,h2,h4,.t-head,.cr-copy h5{font-variation-settings:'opsz' 32}.hero h1 .hl{background:none;color:#FEAE0F;display:block}.kicker,.cr-copy small,.cr-card small,.slide small,.gap-h,.rules h5,.t-tag{font-family:'IBM Plex Mono',monospace;letter-spacing:.08em}.cr-card small{color:#FEAE0F}.cr-acts .go{background:#FEAE0F;border-color:#FEAE0F;color:#1C1917}.btn{font-family:var(--body)}h2,h4,.cr-copy h5{letter-spacing:-.02em}.cr-card:not(.cr-card-light){background:rgba(28,25,23,.58);border-color:rgba(255,255,255,.22)}"
   },
   "hero": {
     "eyebrow": "[ For Samsara's brand team · Creative Director ]",
@@ -159,7 +159,7 @@
       ],
       "type": [
         {
-          "role": "Display, expanded caps (Samsara uses Samsara Sans)",
+          "role": "Display, heavy grotesk (Samsara uses Samsara Sans)",
           "cls": "t-head",
           "sample": "Proven *where it counts.*",
           "note": "Short, declarative, confident. One amber underline per headline, never on a whole line."

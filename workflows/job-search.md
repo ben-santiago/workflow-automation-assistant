@@ -15,6 +15,12 @@ update it unless Ben asks for an export.
    Director of Brand/Creative, and Principal roles. Keep a role if the top of its posted base
    range is $130K+ (Ben lowered it from $150K on Dec 17 to find better cultures) (no posted salary = "unknown", kept). Remote US, or hybrid/on-site DFW.
    Score fit 0-100 and give an A/B/C priority, same as earlier rows.
+   **Second lane (Ben, Dec 22): content- and enablement-heavy product marketing.** Also search
+   Product Marketing Manager (when the posting is mostly content, webinars, enablement),
+   Partner/Channel Marketing, Sales Enablement and Content Marketing Lead roles. Pay floor for
+   this lane is **$150K+** (top of the posted range). Same fit floor and culture bar. Skip
+   strategy-heavy PMM (pricing, research, technical/dev audiences) and roles asking 8+ years in
+   a specific industry. Tag board rows `lane: "Product marketing / content"`.
    **Fit floor: 70.** Anything scored under 70 is set to Closed on the board (Ben's rule, Dec 10). Roles below the pay floor are marked
    "Below pay floor". Add each role to the board
    (stage "found").

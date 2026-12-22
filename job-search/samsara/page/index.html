@@ -135,7 +135,9 @@ section{padding:88px 0;border-top:1px solid var(--line)}
 .cr-logo-bl{left:7cqw;bottom:7cqw}.cr-logo-br{right:7cqw;bottom:7cqw}.cr-logo-tl{left:7cqw;top:7cqw}
 .ad-foot{display:flex;justify-content:space-between;align-items:center;gap:10px;background:#f4f4f4;margin:12px 16px 0;padding:12px;border-radius:10px;font-size:14px;line-height:1.3}
 .ad-foot small{display:block;color:#888;font-size:11.5px;text-transform:uppercase}
-.ad-foot .btn{font-size:13px;padding:8px 12px}
+.ad-foot>div{min-width:0;flex:1}.ad-foot b{display:block;text-wrap:balance}
+.ad-foot .btn{font-size:13px;padding:8px 12px;flex-shrink:0}
+@media (max-width:520px){.ad-foot{flex-direction:column;align-items:stretch;gap:10px}.ad-foot .btn{display:block;text-align:center;padding:10px 12px;font-size:14px}}
 .ad .fine{padding:0 16px}
 .vnotes b{font-family:var(--head);font-weight:var(--hw);font-size:24px;display:block;margin-bottom:8px}
 .vnotes p{font-size:17px}
